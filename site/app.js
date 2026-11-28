@@ -488,8 +488,8 @@ function renderSourcesModal() {
                   <a class="source-row-name" href="${escapeHtml(s.siteUrl)}" target="_blank" rel="noopener noreferrer">
                     ${escapeHtml(s.name)} ↗
                   </a>
-                  <span class="status-dot ${s.ok ? "ok" : "fail"}">
-                    ${s.ok ? `✓ ${s.count} 篇` : "× 抓取失败"}
+                  <span class="status-dot ${s.ok ? "ok" : s.count > 0 ? "cached" : "fail"}">
+                    ${s.ok ? `✓ ${s.count} 篇` : s.count > 0 ? `缓存 ${s.count} 篇` : "× 暂不可达"}
                   </span>
                 </div>
                 <p class="source-row-desc">${escapeHtml(s.description || "")}</p>

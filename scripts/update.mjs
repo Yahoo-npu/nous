@@ -136,7 +136,7 @@ async function main() {
   const prevById = new Map((previousLatest?.items || []).map((it) => [it.id, it]));
 
   console.log(`📡 开始抓取 ${config.sources.length} 个精选信源...`);
-  const feedResults = await fetchAllFeeds(config.sources, { concurrency: 6 });
+  const feedResults = await fetchAllFeeds(config.sources, { concurrency: 3 });
 
   const sourceHealth = [];
   const freshItems = [];

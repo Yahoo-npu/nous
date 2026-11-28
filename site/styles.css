@@ -930,6 +930,16 @@ code {
   color: var(--accent);
 }
 
+.status-dot.cached {
+  background: rgba(180, 125, 24, 0.12);
+  color: #9e6b10;
+}
+
+[data-theme="dark"] .status-dot.cached {
+  background: rgba(224, 178, 86, 0.16);
+  color: #e2b85c;
+}
+
 .source-row-desc {
   margin: 0;
   font-size: 0.79rem;

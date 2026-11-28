@@ -288,45 +288,67 @@ export function parseFeedXml(xml, source) {
     .slice(0, source.maxItems || 10);
 }
 
-export async function fetchFeed(source, { timeoutMs = 15000 } = {}) {
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+export async function fetchFeed(source, { timeoutMs = 15000, maxRetries = 2 } = {}) {
   const startedAt = Date.now();
-  try {
-    const res = await fetch(source.feedUrl, {
-      headers: {
-        "User-Agent": "AI-Signal-Horizon/1.0 (+https://github.com/ai-signal-horizon)",
-        Accept: "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
-      },
-      redirect: "follow",
-      signal: AbortSignal.timeout(timeoutMs),
-    });
+  let lastErr = null;
 
-    if (!res.ok) {
-      throw new Error(`HTTP ${res.status} ${res.statusText}`);
+  for (let attempt = 0; attempt <= maxRetries; attempt++) {
+    try {
+      if (attempt > 0) {
+        await sleep(1800 * attempt + Math.floor(Math.random() * 600));
+      }
+
+      const res = await fetch(source.feedUrl, {
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (compatible; NousReader/1.0; +https://github.com/yahoo-npu/nous)",
+          Accept:
+            "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
+          "Accept-Language": "en-US,en;q=0.9,zh-CN;q=0.8",
+        },
+        redirect: "follow",
+        signal: AbortSignal.timeout(timeoutMs),
+      });
+
+      if (!res.ok) {
+        const err = new Error(`HTTP ${res.status} ${res.statusText}`);
+        const retryable = res.status === 429 || res.status === 403 || res.status >= 500;
+        if (retryable && attempt < maxRetries) {
+          lastErr = err;
+          continue;
+        }
+        throw err;
+      }
+
+      const xml = await res.text();
+      const items = parseFeedXml(xml, source);
+      return {
+        sourceId: source.id,
+        ok: true,
+        count: items.length,
+        durationMs: Date.now() - startedAt,
+        items,
+        error: null,
+      };
+    } catch (err) {
+      lastErr = err;
+      if (attempt < maxRetries) continue;
     }
-
-    const xml = await res.text();
-    const items = parseFeedXml(xml, source);
-    return {
-      sourceId: source.id,
-      ok: true,
-      count: items.length,
-      durationMs: Date.now() - startedAt,
-      items,
-      error: null,
-    };
-  } catch (err) {
-    return {
-      sourceId: source.id,
-      ok: false,
-      count: 0,
-      durationMs: Date.now() - startedAt,
-      items: [],
-      error: err?.message || String(err),
-    };
   }
+
+  return {
+    sourceId: source.id,
+    ok: false,
+    count: 0,
+    durationMs: Date.now() - startedAt,
+    items: [],
+    error: lastErr?.message || String(lastErr),
+  };
 }
 
-export async function fetchAllFeeds(sources, { concurrency = 5 } = {}) {
+export async function fetchAllFeeds(sources, { concurrency = 3 } = {}) {
   const results = new Array(sources.length);
   let cursor = 0;
 
@@ -334,6 +356,9 @@ export async function fetchAllFeeds(sources, { concurrency = 5 } = {}) {
     while (cursor < sources.length) {
       const idx = cursor++;
       results[idx] = await fetchFeed(sources[idx]);
+      if (cursor < sources.length) {
+        await sleep(220 + Math.floor(Math.random() * 250));
+      }
     }
   }
 
