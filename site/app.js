@@ -92,10 +92,7 @@ function getDomainClass(domain = "") {
 }
 
 const SUBSTACK_SOURCE_IDS = new Set([
-  "epoch-ai",
   "semianalysis",
-  "import-ai",
-  "the-zvi",
   "one-useful-thing",
   "exponential-view",
   "noahpinion",
@@ -103,7 +100,6 @@ const SUBSTACK_SOURCE_IDS = new Set([
   "astral-codex-ten",
   "gary-marcus",
   "interconnects",
-  "derek-thompson",
 ]);
 
 const MAGAZINE_SOURCE_LABELS = {
@@ -111,6 +107,7 @@ const MAGAZINE_SOURCE_LABELS = {
   "the-new-atlantis": "New Atlantis",
   "asterisk-mag": "Asterisk",
   "mit-tr-ai": "MIT TR",
+  "derek-thompson": "The Atlantic",
   aeon: "Aeon",
   "quanta-magazine": "Quanta",
 };

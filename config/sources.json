@@ -29,7 +29,7 @@
       "lang": "en",
       "authority": 95,
       "strictFilter": false,
-      "feedUrl": "https://epochai.substack.com/feed",
+      "feedUrl": "https://epoch.ai/atom.xml",
       "siteUrl": "https://epoch.ai",
       "description": "全球最严谨的 AI 趋势研究机构，用硬数据追踪算力、瓶颈与经济影响",
       "maxItems": 6
@@ -71,8 +71,8 @@
       "lang": "en",
       "authority": 92,
       "strictFilter": false,
-      "feedUrl": "https://importai.substack.com/feed",
-      "siteUrl": "https://importai.substack.com",
+      "feedUrl": "https://jack-clark.net/feed/",
+      "siteUrl": "https://jack-clark.net",
       "description": "Anthropic 联创周报：前沿趋势、全球治理与 AI 未来微科幻",
       "maxItems": 6
     },
@@ -211,7 +211,7 @@
       "lang": "en",
       "authority": 91,
       "strictFilter": true,
-      "feedUrl": "https://asteriskmag.substack.com/feed",
+      "feedUrl": "https://asteriskmag.com/feed",
       "siteUrl": "https://asteriskmag.com",
       "description": "硅谷思想圈深度长文刊物，专注 AI、技术进步、制度设计与人类未来",
       "maxItems": 12
@@ -421,8 +421,8 @@
       "lang": "en",
       "authority": 89,
       "strictFilter": false,
-      "feedUrl": "https://thezvi.substack.com/feed",
-      "siteUrl": "https://thezvi.substack.com",
+      "feedUrl": "https://thezvi.wordpress.com/feed/",
+      "siteUrl": "https://thezvi.wordpress.com",
       "description": "高密度 AI 个人博客，每周深度拆解行业演进与社会博弈",
       "maxItems": 6
     },
@@ -491,8 +491,8 @@
       "lang": "en",
       "authority": 90,
       "strictFilter": true,
-      "feedUrl": "https://derekthompson.substack.com/feed",
-      "siteUrl": "https://derekthompson.substack.com",
+      "feedUrl": "https://www.theatlantic.com/feed/author/derek-thompson/",
+      "siteUrl": "https://www.theatlantic.com/author/derek-thompson/",
       "description": "知名科技与文化专栏作家，深入解析 AI、宏观经济与社会文化变迁",
       "maxItems": 12
     },
