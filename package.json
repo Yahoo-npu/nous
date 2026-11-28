@@ -1,0 +1,14 @@
+{
+  "name": "ai-signal-horizon",
+  "version": "1.0.0",
+  "description": "AI 前沿趋势、哲学思辨与经济社会影响每日情报站（静态托管 + GitHub Actions 自动更新 + 大模型中文摘要）",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "update": "node scripts/update.mjs",
+    "update:no-ai": "LLM_DISABLED=1 node scripts/update.mjs",
+    "preview": "npx --yes serve site -l 4173"
+  }
+}
