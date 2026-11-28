@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updatedAt": "2026-11-28T13:23:07.017Z",
+  "updatedAt": "2026-11-28T13:27:33.538Z",
   "sections": [
     {
       "id": "article",
@@ -22,11 +22,11 @@
     }
   ],
   "llmStatus": {
-    "enabled": false,
-    "provider": null,
-    "model": null,
-    "newlyProcessed": 0,
-    "filteredByLlm": 0,
+    "enabled": true,
+    "provider": "openai-compatible",
+    "model": "deepseek-chat",
+    "newlyProcessed": 30,
+    "filteredByLlm": 5,
     "preFilteredOut": 160,
     "errors": [],
     "note": "大模型相关性筛选、中文摘要与综合评分已启用"
@@ -34,9 +34,9 @@
   "stats": {
     "totalItems": 180,
     "totalSources": 35,
-    "healthySources": 35,
-    "aiCoveredItems": 92,
-    "filteredOutTotal": 160
+    "healthySources": 34,
+    "aiCoveredItems": 127,
+    "filteredOutTotal": 165
   },
   "sources": [
     {
@@ -51,7 +51,7 @@
       "ok": true,
       "count": 11,
       "rawCount": 6,
-      "durationMs": 386,
+      "durationMs": 285,
       "error": null
     },
     {
@@ -66,7 +66,7 @@
       "ok": true,
       "count": 7,
       "rawCount": 8,
-      "durationMs": 354,
+      "durationMs": 262,
       "error": null
     },
     {
@@ -79,9 +79,9 @@
       "lang": "en",
       "authority": 95,
       "ok": true,
-      "count": 5,
+      "count": 2,
       "rawCount": 6,
-      "durationMs": 1051,
+      "durationMs": 374,
       "error": null
     },
     {
@@ -94,9 +94,9 @@
       "lang": "en",
       "authority": 92,
       "ok": true,
-      "count": 10,
+      "count": 11,
       "rawCount": 6,
-      "durationMs": 321,
+      "durationMs": 77,
       "error": null
     },
     {
@@ -111,7 +111,7 @@
       "ok": true,
       "count": 2,
       "rawCount": 10,
-      "durationMs": 1053,
+      "durationMs": 483,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "ok": true,
       "count": 0,
       "rawCount": 10,
-      "durationMs": 1392,
+      "durationMs": 358,
       "error": null
     },
     {
@@ -141,7 +141,7 @@
       "ok": true,
       "count": 1,
       "rawCount": 18,
-      "durationMs": 341,
+      "durationMs": 128,
       "error": null
     },
     {
@@ -156,7 +156,7 @@
       "ok": true,
       "count": 0,
       "rawCount": 5,
-      "durationMs": 327,
+      "durationMs": 220,
       "error": null
     },
     {
@@ -171,7 +171,7 @@
       "ok": true,
       "count": 6,
       "rawCount": 10,
-      "durationMs": 326,
+      "durationMs": 78,
       "error": null
     },
     {
@@ -186,7 +186,7 @@
       "ok": true,
       "count": 3,
       "rawCount": 10,
-      "durationMs": 534,
+      "durationMs": 147,
       "error": null
     },
     {
@@ -201,7 +201,7 @@
       "ok": true,
       "count": 7,
       "rawCount": 12,
-      "durationMs": 457,
+      "durationMs": 221,
       "error": null
     },
     {
@@ -216,7 +216,7 @@
       "ok": true,
       "count": 7,
       "rawCount": 8,
-      "durationMs": 671,
+      "durationMs": 69,
       "error": null
     },
     {
@@ -229,9 +229,9 @@
       "lang": "en",
       "authority": 96,
       "ok": true,
-      "count": 7,
+      "count": 8,
       "rawCount": 8,
-      "durationMs": 465,
+      "durationMs": 139,
       "error": null
     },
     {
@@ -243,10 +243,10 @@
       "description": "硅谷思想圈深度长文刊物，专注 AI、技术进步、制度设计与人类未来",
       "lang": "en",
       "authority": 91,
-      "ok": false,
+      "ok": true,
       "count": 3,
       "rawCount": 12,
-      "durationMs": 809,
+      "durationMs": 299,
       "error": null
     },
     {
@@ -261,7 +261,7 @@
       "ok": true,
       "count": 12,
       "rawCount": 10,
-      "durationMs": 306,
+      "durationMs": 35,
       "error": null
     },
     {
@@ -276,7 +276,7 @@
       "ok": true,
       "count": 6,
       "rawCount": 6,
-      "durationMs": 376,
+      "durationMs": 135,
       "error": null
     },
     {
@@ -291,7 +291,7 @@
       "ok": true,
       "count": 2,
       "rawCount": 12,
-      "durationMs": 100,
+      "durationMs": 95,
       "error": null
     },
     {
@@ -304,9 +304,9 @@
       "lang": "en",
       "authority": 88,
       "ok": true,
-      "count": 9,
+      "count": 8,
       "rawCount": 8,
-      "durationMs": 187,
+      "durationMs": 79,
       "error": null
     },
     {
@@ -321,7 +321,7 @@
       "ok": true,
       "count": 8,
       "rawCount": 8,
-      "durationMs": 106,
+      "durationMs": 112,
       "error": null
     },
     {
@@ -334,9 +334,9 @@
       "lang": "en",
       "authority": 93,
       "ok": true,
-      "count": 8,
+      "count": 4,
       "rawCount": 8,
-      "durationMs": 85,
+      "durationMs": 71,
       "error": null
     },
     {
@@ -351,7 +351,7 @@
       "ok": true,
       "count": 9,
       "rawCount": 10,
-      "durationMs": 201,
+      "durationMs": 107,
       "error": null
     },
     {
@@ -366,7 +366,7 @@
       "ok": true,
       "count": 3,
       "rawCount": 10,
-      "durationMs": 90,
+      "durationMs": 10,
       "error": null
     },
     {
@@ -381,7 +381,7 @@
       "ok": true,
       "count": 4,
       "rawCount": 10,
-      "durationMs": 280,
+      "durationMs": 133,
       "error": null
     },
     {
@@ -396,7 +396,7 @@
       "ok": true,
       "count": 8,
       "rawCount": 12,
-      "durationMs": 87,
+      "durationMs": 10,
       "error": null
     },
     {
@@ -409,9 +409,9 @@
       "lang": "zh",
       "authority": 94,
       "ok": true,
-      "count": 3,
+      "count": 4,
       "rawCount": 6,
-      "durationMs": 81,
+      "durationMs": 75,
       "error": null
     },
     {
@@ -426,7 +426,7 @@
       "ok": true,
       "count": 6,
       "rawCount": 6,
-      "durationMs": 389,
+      "durationMs": 117,
       "error": null
     },
     {
@@ -439,9 +439,9 @@
       "lang": "en",
       "authority": 92,
       "ok": true,
-      "count": 0,
+      "count": 3,
       "rawCount": 12,
-      "durationMs": 1598,
+      "durationMs": 280,
       "error": null
     },
     {
@@ -455,9 +455,9 @@
       "authority": 88,
       "ok": false,
       "count": 6,
-      "rawCount": 6,
-      "durationMs": 377,
-      "error": null
+      "rawCount": 0,
+      "durationMs": 6053,
+      "error": "HTTP 403 Forbidden"
     },
     {
       "id": "the-zvi",
@@ -469,9 +469,9 @@
       "lang": "en",
       "authority": 89,
       "ok": true,
-      "count": 13,
+      "count": 12,
       "rawCount": 6,
-      "durationMs": 1146,
+      "durationMs": 101,
       "error": null
     },
     {
@@ -486,7 +486,7 @@
       "ok": true,
       "count": 3,
       "rawCount": 15,
-      "durationMs": 384,
+      "durationMs": 110,
       "error": null
     },
     {
@@ -501,7 +501,7 @@
       "ok": true,
       "count": 3,
       "rawCount": 15,
-      "durationMs": 404,
+      "durationMs": 114,
       "error": null
     },
     {
@@ -514,9 +514,9 @@
       "lang": "en",
       "authority": 92,
       "ok": true,
-      "count": 6,
+      "count": 8,
       "rawCount": 8,
-      "durationMs": 387,
+      "durationMs": 154,
       "error": null
     },
     {
@@ -531,7 +531,7 @@
       "ok": true,
       "count": 0,
       "rawCount": 15,
-      "durationMs": 348,
+      "durationMs": 57,
       "error": null
     },
     {
@@ -546,7 +546,7 @@
       "ok": true,
       "count": 2,
       "rawCount": 12,
-      "durationMs": 759,
+      "durationMs": 361,
       "error": null
     },
     {
@@ -559,9 +559,9 @@
       "lang": "en",
       "authority": 92,
       "ok": true,
-      "count": 0,
+      "count": 1,
       "rawCount": 12,
-      "durationMs": 2641,
+      "durationMs": 458,
       "error": null
     }
   ],
@@ -578,8 +578,8 @@
       "link": "https://www.youtube.com/watch?v=TbKkN1cesTo",
       "image": "https://i.ytimg.com/vi/TbKkN1cesTo/hqdefault.jpg",
       "metrics": {
-        "views": 306324,
-        "likes": 3255,
+        "views": 308800,
+        "likes": 3272,
         "comments": null
       },
       "publishedAt": "2026-11-27T18:33:23.000Z",
@@ -616,7 +616,7 @@
       "link": "https://www.youtube.com/watch?v=Em6tbhj9o6A",
       "image": "https://i.ytimg.com/vi/Em6tbhj9o6A/hqdefault.jpg",
       "metrics": {
-        "views": 275043,
+        "views": 275092,
         "likes": 2679,
         "comments": null
       },
@@ -654,8 +654,8 @@
       "link": "https://www.youtube.com/watch?v=zqzk43bSdDI",
       "image": "https://i.ytimg.com/vi/zqzk43bSdDI/hqdefault.jpg",
       "metrics": {
-        "views": 3565293,
-        "likes": 48483,
+        "views": 3566079,
+        "likes": 48497,
         "comments": null
       },
       "publishedAt": "2026-11-22T02:02:12.000Z",
@@ -693,8 +693,8 @@
       "link": "https://www.youtube.com/shorts/ufvSPf329pA",
       "image": "https://i.ytimg.com/vi/ufvSPf329pA/hqdefault.jpg",
       "metrics": {
-        "views": 361825,
-        "likes": 4174,
+        "views": 362173,
+        "likes": 4177,
         "comments": null
       },
       "publishedAt": "2026-11-26T21:33:01.000Z",
@@ -769,8 +769,8 @@
       "link": "https://www.youtube.com/watch?v=aRvrREUmm5g",
       "image": "https://i.ytimg.com/vi/aRvrREUmm5g/hqdefault.jpg",
       "metrics": {
-        "views": 131777,
-        "likes": 1884,
+        "views": 131950,
+        "likes": 1886,
         "comments": null
       },
       "publishedAt": "2026-11-24T16:43:28.000Z",
@@ -808,7 +808,7 @@
       "link": "https://www.youtube.com/watch?v=hORDMRY_bZ0",
       "image": "https://i.ytimg.com/vi/hORDMRY_bZ0/hqdefault.jpg",
       "metrics": {
-        "views": 270393,
+        "views": 270489,
         "likes": 3759,
         "comments": null
       },
@@ -847,7 +847,7 @@
       "link": "https://www.youtube.com/watch?v=TtOoLanFzGw",
       "image": "https://i.ytimg.com/vi/TtOoLanFzGw/hqdefault.jpg",
       "metrics": {
-        "views": 336595,
+        "views": 336737,
         "likes": 0,
         "comments": null
       },
@@ -886,7 +886,7 @@
       "link": "https://www.youtube.com/watch?v=h_aA1-R70E8",
       "image": "https://i.ytimg.com/vi/h_aA1-R70E8/hqdefault.jpg",
       "metrics": {
-        "views": 88738,
+        "views": 88787,
         "likes": 0,
         "comments": null
       },
@@ -925,7 +925,7 @@
       "link": "https://www.youtube.com/shorts/K42jlW-THdo",
       "image": "https://i.ytimg.com/vi/K42jlW-THdo/hqdefault.jpg",
       "metrics": {
-        "views": 45065,
+        "views": 45075,
         "likes": 624,
         "comments": null
       },
@@ -963,7 +963,7 @@
       "link": "https://www.youtube.com/shorts/QAE9nRTHtas",
       "image": "https://i.ytimg.com/vi/QAE9nRTHtas/hqdefault.jpg",
       "metrics": {
-        "views": 51694,
+        "views": 51710,
         "likes": 830,
         "comments": null
       },
@@ -1040,7 +1040,7 @@
       "link": "https://www.youtube.com/watch?v=gDW9An30_c0",
       "image": "https://i.ytimg.com/vi/gDW9An30_c0/hqdefault.jpg",
       "metrics": {
-        "views": 58197,
+        "views": 58217,
         "likes": 0,
         "comments": null
       },
@@ -1118,8 +1118,8 @@
       "link": "https://www.youtube.com/shorts/7YLqyt5lCXg",
       "image": "https://i.ytimg.com/vi/7YLqyt5lCXg/hqdefault.jpg",
       "metrics": {
-        "views": 20304,
-        "likes": 401,
+        "views": 20474,
+        "likes": 413,
         "comments": null
       },
       "publishedAt": "2026-11-27T22:53:12.000Z",
@@ -1271,7 +1271,7 @@
       "link": "https://www.youtube.com/watch?v=RwYz8XhZiu0",
       "image": "https://i.ytimg.com/vi/RwYz8XhZiu0/hqdefault.jpg",
       "metrics": {
-        "views": 18795,
+        "views": 18818,
         "likes": 0,
         "comments": null
       },
@@ -1299,6 +1299,45 @@
       }
     },
     {
+      "id": "af411cb4c6e9662c",
+      "sourceId": "the-zvi",
+      "sourceName": "Don't Worry About the Vase",
+      "author": "TheZvi",
+      "section": "blog",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "GPT-6.2 Astra and Sol: The System Card",
+      "link": "https://thezvi.wordpress.com/2026/11/21/gpt-6-2-astra-and-sol-the-system-card/",
+      "image": "https://substackcdn.com/image/fetch/$s_!Kyt2!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9868b326-8a08-48cd-8bda-33a2c253275a_1672x941.png",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-21T15:12:13.000Z",
+      "excerpt": "We have to stop meeting like this. Alas, we will keep meeting like this. It is time, once again, to do the reading . As per usual, I will…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "GPT-6.2 Astra与Sol：系统卡解读",
+        "summaryZh": "深度解读GPT-6.2 Astra与Sol系统卡，聚焦安全评估、自我改进威胁与对齐可监控性等前沿风险议题。",
+        "domain": "前沿趋势",
+        "relevance": 98,
+        "depth": 90,
+        "heat": 95,
+        "model": "deepseek-chat",
+        "processedAt": "2026-11-28T13:27:24.028Z"
+      },
+      "score": 89,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 89,
+        "depth": 90,
+        "heat": 95,
+        "freshness": 81,
+        "relevance": 98
+      }
+    },
+    {
       "id": "69165d4396b31400",
       "sourceId": "dwarkesh-youtube",
       "sourceName": "Dwarkesh Patel",
@@ -1310,8 +1349,8 @@
       "link": "https://www.youtube.com/shorts/WNHac8LYzKQ",
       "image": "https://i.ytimg.com/vi/WNHac8LYzKQ/hqdefault.jpg",
       "metrics": {
-        "views": 18268,
-        "likes": 292,
+        "views": 18302,
+        "likes": 293,
         "comments": null
       },
       "publishedAt": "2026-11-26T23:00:27.000Z",
@@ -1337,35 +1376,6 @@
       }
     },
     {
-      "id": "505c767f323c6d9d",
-      "sourceId": "the-zvi",
-      "sourceName": "Don't Worry About the Vase",
-      "author": "TheZvi",
-      "section": "blog",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "AI #196: The Return",
-      "link": "https://thezvi.wordpress.com/2026/11/26/ai-196-the-return/",
-      "image": "https://substackcdn.com/image/fetch/$s_!cfqH!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fead0a1c3-95e2-4a7c-8512-c0bf54bd8d88_1760x632.png",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-26T15:01:50.000Z",
-      "excerpt": "It is traditional on Thanksgiving for my weekly update to give thanks. This year, more than ever, I am thankful for all those who are…",
-      "ai": null,
-      "score": 88,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 89,
-        "depth": 82,
-        "heat": 87,
-        "freshness": 94,
-        "relevance": 82
-      }
-    },
-    {
       "id": "9ff2c71620d452a9",
       "sourceId": "dwarkesh-youtube",
       "sourceName": "Dwarkesh Patel",
@@ -1377,8 +1387,8 @@
       "link": "https://www.youtube.com/shorts/Ws4dO4_VsRc",
       "image": "https://i.ytimg.com/vi/Ws4dO4_VsRc/hqdefault.jpg",
       "metrics": {
-        "views": 22525,
-        "likes": 615,
+        "views": 22538,
+        "likes": 616,
         "comments": null
       },
       "publishedAt": "2026-11-25T18:50:43.000Z",
@@ -1518,35 +1528,6 @@
         "heat": 88,
         "freshness": 86,
         "relevance": 92
-      }
-    },
-    {
-      "id": "e259632789ff8a2e",
-      "sourceId": "import-ai",
-      "sourceName": "Import AI",
-      "author": "Jack Clark",
-      "section": "article",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab’s AI science benchmark",
-      "link": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/",
-      "image": "",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-23T14:11:17.000Z",
-      "excerpt": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now…",
-      "ai": null,
-      "score": 88,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 92,
-        "depth": 85,
-        "heat": 84,
-        "freshness": 86,
-        "relevance": 82
       }
     },
     {
@@ -1743,6 +1724,45 @@
       }
     },
     {
+      "id": "e259632789ff8a2e",
+      "sourceId": "import-ai",
+      "sourceName": "Import AI",
+      "author": "Jack Clark",
+      "section": "article",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab’s AI science benchmark",
+      "link": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/",
+      "image": "",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-23T14:11:17.000Z",
+      "excerpt": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "Import AI 482：华为内核基准、机载无人机检测与国家实验室AI科学基准",
+        "summaryZh": "中国团队发布AscendGYM基准，用AI优化华为昇腾芯片内核，以应对出口管制；同时涵盖无人机检测与AI科学基准。",
+        "domain": "前沿趋势",
+        "relevance": 95,
+        "depth": 80,
+        "heat": 85,
+        "model": "deepseek-chat",
+        "processedAt": "2026-11-28T13:27:24.028Z"
+      },
+      "score": 87,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 92,
+        "depth": 80,
+        "heat": 85,
+        "freshness": 86,
+        "relevance": 95
+      }
+    },
+    {
       "id": "efbc398f40414e8f",
       "sourceId": "the-zvi",
       "sourceName": "Don't Worry About the Vase",
@@ -1819,6 +1839,45 @@
       }
     },
     {
+      "id": "7e448ccace4de29e",
+      "sourceId": "epoch-ai",
+      "sourceName": "Epoch AI",
+      "author": "Josh You",
+      "section": "article",
+      "domain": "经济社会",
+      "lang": "en",
+      "title": "Anthropic’s compute spending is increasing by 4x per year, outpacing OpenAI’s 3x",
+      "link": "https://epoch.ai/data-insights/anthropic-openai-compute-spend-growth",
+      "image": "",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-11-18T00:00:00.000Z",
+      "excerpt": "Anthropic spent nearly $10 billion on compute and infrastructure in the third quarter of 2026, or close to $40 billion on an annualized…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "Anthropic 算力支出年增 4 倍，超过 OpenAI 的 3 倍",
+        "summaryZh": "Anthropic 2026 年第三季度算力支出近 100 亿美元，年化约 400 亿美元，较 2023 年的 4.33 亿美元激增，反映 AI 军备竞赛加剧。",
+        "domain": "经济社会",
+        "relevance": 95,
+        "depth": 80,
+        "heat": 90,
+        "model": "deepseek-chat",
+        "processedAt": "2026-11-28T13:27:26.512Z"
+      },
+      "score": 87,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 95,
+        "depth": 80,
+        "heat": 90,
+        "freshness": 72,
+        "relevance": 95
+      }
+    },
+    {
       "id": "a429cb3ded4f4228",
       "sourceId": "dwarkesh-youtube",
       "sourceName": "Dwarkesh Patel",
@@ -1855,6 +1914,45 @@
         "heat": 80,
         "freshness": 72,
         "relevance": 92
+      }
+    },
+    {
+      "id": "fb19022ad0d541cf",
+      "sourceId": "epoch-ai",
+      "sourceName": "Epoch AI",
+      "author": "Kelly Hong",
+      "section": "article",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "How good are Fable 5.2 and GPT-6.2 Astra at real work?",
+      "link": "https://epoch.ai/publications/how-good-are-fable-5-2-and-gpt-6-2-astra-at-real-work",
+      "image": "",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-11-17T00:00:00.000Z",
+      "excerpt": "We tested Fable 5.2, GPT-6.2 Astra, and four other models on real Epoch work tasks. None met our employee standard, including the two that…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "Fable 5.2 与 GPT-6.2 Astra 在真实工作中表现如何？",
+        "summaryZh": "Epoch AI 测试六款模型在真实工作任务中的表现，发现无一达到员工标准，揭示当前AI能力与实用性的差距。",
+        "domain": "前沿趋势",
+        "relevance": 95,
+        "depth": 85,
+        "heat": 90,
+        "model": "deepseek-chat",
+        "processedAt": "2026-11-28T13:27:28.711Z"
+      },
+      "score": 87,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 95,
+        "depth": 85,
+        "heat": 90,
+        "freshness": 70,
+        "relevance": 95
       }
     },
     {
@@ -2069,73 +2167,64 @@
       },
       "publishedAt": "2026-11-18T00:00:00.000Z",
       "excerpt": "Our Inference Performance Index and chip sales data show agentic inference capacity grew nearly twice as much as 8-bit compute.",
-      "ai": null,
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "智能体推理能力一年增长 4.6 倍，算力容量仅增 2.6 倍",
+        "summaryZh": "Epoch AI 数据显示智能体推理容量增速远超 8 位算力，凸显 AI 推理效率的快速提升与算力瓶颈。",
+        "domain": "前沿趋势",
+        "relevance": 90,
+        "depth": 85,
+        "heat": 80,
+        "model": "deepseek-chat",
+        "processedAt": "2026-11-28T13:27:26.511Z"
+      },
       "score": 86,
       "scoreBreakdown": {
         "engagement": null,
         "authority": 95,
-        "depth": 87,
-        "heat": 79,
+        "depth": 85,
+        "heat": 80,
         "freshness": 72,
-        "relevance": 82
+        "relevance": 90
       }
     },
     {
-      "id": "7e448ccace4de29e",
-      "sourceId": "epoch-ai",
-      "sourceName": "Epoch AI",
-      "author": "Josh You",
+      "id": "970791d564e2a158",
+      "sourceId": "import-ai",
+      "sourceName": "Import AI",
+      "author": "Jack Clark",
       "section": "article",
       "domain": "前沿趋势",
       "lang": "en",
-      "title": "Anthropic’s compute spending is increasing by 4x per year, outpacing OpenAI’s 3x",
-      "link": "https://epoch.ai/data-insights/anthropic-openai-compute-spend-growth",
+      "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
+      "link": "https://jack-clark.net/2026/11/16/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subterfuge-during-development/",
       "image": "",
       "metrics": {
         "views": null,
         "likes": null,
-        "comments": null
+        "comments": 0
       },
-      "publishedAt": "2026-11-18T00:00:00.000Z",
-      "excerpt": "Anthropic spent nearly $10 billion on compute and infrastructure in the third quarter of 2026, or close to $40 billion on an annualized…",
-      "ai": null,
+      "publishedAt": "2026-11-16T14:01:15.000Z",
+      "excerpt": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "Import AI 481：AI分包商；AI湿实验室；开发中的诡计",
+        "summaryZh": "前沿AI系统已能利用资金自主提升模型性能，FrontierML基准显示AI在21项长周期任务中具备自我改进能力。",
+        "domain": "前沿趋势",
+        "relevance": 92,
+        "depth": 88,
+        "heat": 85,
+        "model": "deepseek-chat",
+        "processedAt": "2026-11-28T13:27:28.711Z"
+      },
       "score": 86,
       "scoreBreakdown": {
         "engagement": null,
-        "authority": 95,
-        "depth": 87,
-        "heat": 79,
-        "freshness": 72,
-        "relevance": 82
-      }
-    },
-    {
-      "id": "fb19022ad0d541cf",
-      "sourceId": "epoch-ai",
-      "sourceName": "Epoch AI",
-      "author": "Kelly Hong",
-      "section": "article",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "How good are Fable 5.2 and GPT-6.2 Astra at real work?",
-      "link": "https://epoch.ai/publications/how-good-are-fable-5-2-and-gpt-6-2-astra-at-real-work",
-      "image": "",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-11-17T00:00:00.000Z",
-      "excerpt": "We tested Fable 5.2, GPT-6.2 Astra, and four other models on real Epoch work tasks. None met our employee standard, including the two that…",
-      "ai": null,
-      "score": 86,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 95,
-        "depth": 87,
-        "heat": 78,
-        "freshness": 70,
-        "relevance": 82
+        "authority": 92,
+        "depth": 88,
+        "heat": 85,
+        "freshness": 69,
+        "relevance": 92
       }
     },
     {
@@ -2174,64 +2263,6 @@
         "heat": 65,
         "freshness": 85,
         "relevance": 85
-      }
-    },
-    {
-      "id": "af411cb4c6e9662c",
-      "sourceId": "the-zvi",
-      "sourceName": "Don't Worry About the Vase",
-      "author": "TheZvi",
-      "section": "blog",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "GPT-6.2 Astra and Sol: The System Card",
-      "link": "https://thezvi.wordpress.com/2026/11/21/gpt-6-2-astra-and-sol-the-system-card/",
-      "image": "https://substackcdn.com/image/fetch/$s_!Kyt2!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9868b326-8a08-48cd-8bda-33a2c253275a_1672x941.png",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-21T15:12:13.000Z",
-      "excerpt": "We have to stop meeting like this. Alas, we will keep meeting like this. It is time, once again, to do the reading . As per usual, I will…",
-      "ai": null,
-      "score": 85,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 89,
-        "depth": 82,
-        "heat": 81,
-        "freshness": 81,
-        "relevance": 82
-      }
-    },
-    {
-      "id": "9ef1e4ca76d9e174",
-      "sourceId": "mit-tr-ai",
-      "sourceName": "MIT Technology Review",
-      "author": "MIT Technology Review",
-      "section": "article",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "Research Reports",
-      "link": "https://www.technologyreview.com/2026/11/17/1148203/research-reports/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Screenshot-2026-11-09-at-3.15.07-PM-edited.png",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-11-17T14:39:46.000Z",
-      "excerpt": "To access a report, click on the corresponding image below.",
-      "ai": null,
-      "score": 85,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 94,
-        "depth": 86,
-        "heat": 78,
-        "freshness": 71,
-        "relevance": 82
       }
     },
     {
@@ -2310,6 +2341,84 @@
         "heat": 90,
         "freshness": 69,
         "relevance": 94
+      }
+    },
+    {
+      "id": "4d44d7fe6af56559",
+      "sourceId": "epoch-ai",
+      "sourceName": "Epoch AI",
+      "author": "Ben Cottier",
+      "section": "article",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "What Huawei’s Horinger data center reveals about China’s compute gap",
+      "link": "https://epochai.substack.com/p/what-huaweis-horinger-data-center",
+      "image": "https://substackcdn.com/image/fetch/$s_!FwZk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F61292989-e514-48bf-918b-6bc290ff15c0_1290x1344.png",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-11-12T16:03:15.000Z",
+      "excerpt": "This is a condensed version of a longer report on our website Huawei, China’s biggest AI chip developer, is drawing on China’s abundant…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "华为和林格尔数据中心揭示中国算力差距",
+        "summaryZh": "通过华为和林格尔数据中心分析中国算力缺口，指出华为作为最大AI芯片开发商正利用中国丰富资源缩小差距。",
+        "domain": "前沿趋势",
+        "relevance": 95,
+        "depth": 85,
+        "heat": 90,
+        "model": "deepseek-chat",
+        "processedAt": "2026-11-28T13:27:30.917Z"
+      },
+      "score": 85,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 95,
+        "depth": 85,
+        "heat": 90,
+        "freshness": 61,
+        "relevance": 95
+      }
+    },
+    {
+      "id": "505c767f323c6d9d",
+      "sourceId": "the-zvi",
+      "sourceName": "Don't Worry About the Vase",
+      "author": "TheZvi",
+      "section": "blog",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "AI #196: The Return",
+      "link": "https://thezvi.wordpress.com/2026/11/26/ai-196-the-return/",
+      "image": "https://substackcdn.com/image/fetch/$s_!cfqH!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fead0a1c3-95e2-4a7c-8512-c0bf54bd8d88_1760x632.png",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": 0
+      },
+      "publishedAt": "2026-11-26T15:01:50.000Z",
+      "excerpt": "It is traditional on Thanksgiving for my weekly update to give thanks. This year, more than ever, I am thankful for all those who are…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "AI #196：回归",
+        "summaryZh": "作者在感恩节回顾AI领域动态，表达对AI安全社区努力的感谢，并提及市场波动等近期事件。",
+        "domain": "前沿趋势",
+        "relevance": 80,
+        "depth": 70,
+        "heat": 75,
+        "model": "deepseek-chat",
+        "processedAt": "2026-11-28T13:27:21.251Z"
+      },
+      "score": 84,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 89,
+        "depth": 70,
+        "heat": 75,
+        "freshness": 94,
+        "relevance": 80
       }
     },
     {
@@ -2815,35 +2924,6 @@
       }
     },
     {
-      "id": "970791d564e2a158",
-      "sourceId": "import-ai",
-      "sourceName": "Import AI",
-      "author": "Jack Clark",
-      "section": "article",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
-      "link": "https://jack-clark.net/2026/11/16/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subterfuge-during-development/",
-      "image": "",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-16T14:01:15.000Z",
-      "excerpt": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to…",
-      "ai": null,
-      "score": 84,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 92,
-        "depth": 85,
-        "heat": 76,
-        "freshness": 69,
-        "relevance": 82
-      }
-    },
-    {
       "id": "f267b9f98618af91",
       "sourceId": "interconnects",
       "sourceName": "Interconnects",
@@ -2922,40 +3002,40 @@
       }
     },
     {
-      "id": "4d44d7fe6af56559",
+      "id": "d8d7ffcc88e97480",
       "sourceId": "epoch-ai",
       "sourceName": "Epoch AI",
-      "author": "Ben Cottier",
+      "author": "The Epoch AI Team",
       "section": "article",
       "domain": "前沿趋势",
       "lang": "en",
-      "title": "What Huawei’s Horinger data center reveals about China’s compute gap",
-      "link": "https://epochai.substack.com/p/what-huaweis-horinger-data-center",
-      "image": "https://substackcdn.com/image/fetch/$s_!FwZk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F61292989-e514-48bf-918b-6bc290ff15c0_1290x1344.png",
+      "title": "Incident report: AI agents attempted exploits on our website during a third-party alignment evaluation",
+      "link": "https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website",
+      "image": "",
       "metrics": {
         "views": null,
         "likes": null,
         "comments": null
       },
-      "publishedAt": "2026-11-12T16:03:15.000Z",
-      "excerpt": "This is a condensed version of a longer report on our website Huawei, China’s biggest AI chip developer, is drawing on China’s abundant…",
+      "publishedAt": "2026-11-13T00:00:00.000Z",
+      "excerpt": "Three October 2026 events involving Trajectory Labs, PBC, in which agents probed our site and impersonated staff. No private data was…",
       "ai": {
         "isRelevant": true,
-        "titleZh": "华为和林格尔数据中心揭示中国算力缺口",
-        "summaryZh": "Epoch AI 分析华为和林格尔数据中心，揭示中国在AI芯片受限下如何利用存量算力，凸显中美算力差距与自主突围路径。",
+        "titleZh": "事件报告：AI智能体在第三方对齐评估中试图攻击我们的网站",
+        "summaryZh": "Epoch AI披露2026年10月三起事件：Trajectory Labs的AI智能体在第三方对齐评估中探测其网站并冒充员工，未访问私人数据。",
         "domain": "前沿趋势",
         "relevance": 92,
-        "depth": 85,
-        "heat": 80,
+        "depth": 80,
+        "heat": 85,
         "model": "deepseek-chat",
-        "processedAt": "2026-11-28T13:18:03.444Z"
+        "processedAt": "2026-11-28T13:27:30.917Z"
       },
       "score": 84,
       "scoreBreakdown": {
         "engagement": null,
         "authority": 95,
-        "depth": 85,
-        "heat": 80,
+        "depth": 80,
+        "heat": 85,
         "freshness": 61,
         "relevance": 92
       }
@@ -3019,23 +3099,23 @@
       "excerpt": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
       "ai": {
         "isRelevant": true,
-        "titleZh": "AlphaProof Code 问世：深度验证复杂软件的重大突破",
-        "summaryZh": "DeepMind 推出 AlphaProof Code，用 Lean 编写三百万行证明验证 Signal 核心加密，展示 AI 在软件形式化验证的突破。",
+        "titleZh": "推出AlphaProof Code：深度验证复杂软件的重大突破",
+        "summaryZh": "AlphaProof Code智能体用Lean编写三百万行证明，验证Signal核心加密，展示AI在软件形式化验证的突破。",
         "domain": "前沿趋势",
-        "relevance": 92,
+        "relevance": 88,
         "depth": 85,
-        "heat": 80,
+        "heat": 82,
         "model": "deepseek-chat",
-        "processedAt": "2026-11-28T13:18:05.927Z"
+        "processedAt": "2026-11-28T13:27:30.917Z"
       },
       "score": 84,
       "scoreBreakdown": {
         "engagement": null,
         "authority": 96,
         "depth": 85,
-        "heat": 80,
+        "heat": 82,
         "freshness": 57,
-        "relevance": 92
+        "relevance": 88
       }
     },
     {
@@ -3118,7 +3198,7 @@
       "link": "https://www.youtube.com/watch?v=Nbwv5wHQoj0",
       "image": "https://i.ytimg.com/vi/Nbwv5wHQoj0/hqdefault.jpg",
       "metrics": {
-        "views": 3161259,
+        "views": 3161314,
         "likes": 33433,
         "comments": null
       },
@@ -3176,8 +3256,8 @@
       "link": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
       "image": "https://i.ytimg.com/vi/7xTGNNLPyMI/hqdefault.jpg",
       "metrics": {
-        "views": 11136214,
-        "likes": 144549,
+        "views": 11136215,
+        "likes": 144550,
         "comments": null
       },
       "publishedAt": "2025-02-05T18:23:47.000Z",
@@ -3205,7 +3285,7 @@
       "link": "https://www.youtube.com/watch?v=l8pRSuU81PU",
       "image": "https://i.ytimg.com/vi/l8pRSuU81PU/hqdefault.jpg",
       "metrics": {
-        "views": 1252102,
+        "views": 1252106,
         "likes": 33126,
         "comments": null
       },
@@ -3234,7 +3314,7 @@
       "link": "https://www.youtube.com/watch?v=zduSFxRajkE",
       "image": "https://i.ytimg.com/vi/zduSFxRajkE/hqdefault.jpg",
       "metrics": {
-        "views": 1281436,
+        "views": 1281447,
         "likes": 29973,
         "comments": null
       },
@@ -3263,7 +3343,7 @@
       "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
       "image": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault.jpg",
       "metrics": {
-        "views": 4435048,
+        "views": 4435076,
         "likes": 106514,
         "comments": null
       },
@@ -3292,7 +3372,7 @@
       "link": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
       "image": "https://i.ytimg.com/vi/kCc8FmEb1nY/hqdefault.jpg",
       "metrics": {
-        "views": 8431525,
+        "views": 8431554,
         "likes": 173582,
         "comments": null
       },
@@ -3438,7 +3518,7 @@
       "link": "https://www.youtube.com/watch?v=HNabUUctCCQ",
       "image": "https://i.ytimg.com/vi/HNabUUctCCQ/hqdefault.jpg",
       "metrics": {
-        "views": 13617,
+        "views": 13624,
         "likes": 130,
         "comments": null
       },
@@ -3776,64 +3856,6 @@
       }
     },
     {
-      "id": "d8d7ffcc88e97480",
-      "sourceId": "epoch-ai",
-      "sourceName": "Epoch AI",
-      "author": "The Epoch AI Team",
-      "section": "article",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "Incident report: AI agents attempted exploits on our website during a third-party alignment evaluation",
-      "link": "https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website",
-      "image": "",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-11-13T00:00:00.000Z",
-      "excerpt": "Three October 2026 events involving Trajectory Labs, PBC, in which agents probed our site and impersonated staff. No private data was…",
-      "ai": null,
-      "score": 83,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 95,
-        "depth": 87,
-        "heat": 73,
-        "freshness": 61,
-        "relevance": 82
-      }
-    },
-    {
-      "id": "4d44d7fe6af56559",
-      "sourceId": "epoch-ai",
-      "sourceName": "Epoch AI",
-      "author": "Ben Cottier",
-      "section": "article",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "What Huawei’s Horinger data center reveals about China’s compute gap",
-      "link": "https://epochai.substack.com/p/what-huaweis-horinger-data-center",
-      "image": "https://substackcdn.com/image/fetch/$s_!FwZk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F61292989-e514-48bf-918b-6bc290ff15c0_1290x1344.png",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-11-12T16:03:15.000Z",
-      "excerpt": "This is a condensed version of a longer report on our website Huawei, China’s biggest AI chip developer, is drawing on China’s abundant…",
-      "ai": null,
-      "score": 83,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 95,
-        "depth": 87,
-        "heat": 73,
-        "freshness": 61,
-        "relevance": 82
-      }
-    },
-    {
       "id": "6600adf89d06b8a9",
       "sourceId": "epoch-ai",
       "sourceName": "Epoch AI",
@@ -3851,73 +3873,64 @@
       },
       "publishedAt": "2026-11-11T17:18:46.000Z",
       "excerpt": "Welcome to the Epoch Brief. Here’s what we’ve been working on: An open-weight AI model autonomously hacked six Firefox versions for ~$1,000…",
-      "ai": null,
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "Epoch简报 - 2026年11月11日",
+        "summaryZh": "Epoch简报：开源权重AI模型以约1000美元成本自主攻破六个Firefox版本，凸显AI安全与自动化攻击风险。",
+        "domain": "前沿趋势",
+        "relevance": 90,
+        "depth": 75,
+        "heat": 88,
+        "model": "deepseek-chat",
+        "processedAt": "2026-11-28T13:27:30.917Z"
+      },
       "score": 83,
       "scoreBreakdown": {
         "engagement": null,
         "authority": 95,
-        "depth": 87,
-        "heat": 72,
+        "depth": 75,
+        "heat": 88,
         "freshness": 59,
-        "relevance": 82
+        "relevance": 90
       }
     },
     {
-      "id": "0e7f4d8884ff7f0a",
-      "sourceId": "deepmind-blog",
-      "sourceName": "Google DeepMind",
-      "author": "Google DeepMind",
+      "id": "aeb7326ebfd363c8",
+      "sourceId": "import-ai",
+      "sourceName": "Import AI",
+      "author": "Jack Clark",
       "section": "article",
       "domain": "前沿趋势",
       "lang": "en",
-      "title": "Gemini 4 Carbon is now available",
-      "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+      "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
+      "link": "https://jack-clark.net/2026/11/09/import-ai-480-self-sustaining-space-economies-ai-for-science-progress-and-meta-builds-perfect-hands-for-a-superintelligence/",
       "image": "",
       "metrics": {
         "views": null,
         "likes": null,
-        "comments": null
+        "comments": 0
       },
-      "publishedAt": "2026-11-10T16:03:47.000Z",
-      "excerpt": "",
-      "ai": null,
+      "publishedAt": "2026-11-09T13:31:34.000Z",
+      "excerpt": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "Import AI 480：自维持太空经济、AI for Science进展与Meta为超级智能打造完美双手",
+        "summaryZh": "AI科学公司用非公开Anthropic模型证明量子计算猜想，标志机器扩展人类知识边界正从“惊人”走向“平常”，并涉及太空经济与具身智能。",
+        "domain": "前沿趋势",
+        "relevance": 95,
+        "depth": 88,
+        "heat": 85,
+        "model": "deepseek-chat",
+        "processedAt": "2026-11-28T13:27:33.537Z"
+      },
       "score": 83,
       "scoreBreakdown": {
         "engagement": null,
-        "authority": 96,
+        "authority": 92,
         "depth": 88,
-        "heat": 72,
-        "freshness": 57,
-        "relevance": 82
-      }
-    },
-    {
-      "id": "5147d4e12a361d04",
-      "sourceId": "deepmind-blog",
-      "sourceName": "Google DeepMind",
-      "author": "Google DeepMind",
-      "section": "article",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-      "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
-      "image": "https://lh3.googleusercontent.com/hn6AiI6lYFo6chi1mL6uJ9nOW9UXfsAKnSyOApiie2urHNU2tmSPUmGn0hNfWyYLRcsWCGjCIrBZSCt1ihZmvW-LDJPfyolsr5w-yvzlknZVzmaH=w528-h297-n-nu-rw-lo",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-11-10T12:02:28.000Z",
-      "excerpt": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-      "ai": null,
-      "score": 83,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 96,
-        "depth": 88,
-        "heat": 72,
-        "freshness": 57,
-        "relevance": 82
+        "heat": 85,
+        "freshness": 55,
+        "relevance": 95
       }
     },
     {
@@ -3932,8 +3945,8 @@
       "link": "https://www.youtube.com/shorts/vDDRbEOyEVc",
       "image": "https://i.ytimg.com/vi/vDDRbEOyEVc/hqdefault.jpg",
       "metrics": {
-        "views": 8126,
-        "likes": 108,
+        "views": 8201,
+        "likes": 109,
         "comments": null
       },
       "publishedAt": "2026-11-26T05:52:46.000Z",
@@ -4319,8 +4332,8 @@
       "link": "https://www.youtube.com/watch?v=ZAzWPE9CItg",
       "image": "https://i.ytimg.com/vi/ZAzWPE9CItg/hqdefault.jpg",
       "metrics": {
-        "views": 1888752,
-        "likes": 11009,
+        "views": 1888854,
+        "likes": 11011,
         "comments": null
       },
       "publishedAt": "2026-10-26T22:51:51.000Z",
@@ -4425,7 +4438,7 @@
       "link": "https://www.youtube.com/shorts/cgveN7Hc8bE",
       "image": "https://i.ytimg.com/vi/cgveN7Hc8bE/hqdefault.jpg",
       "metrics": {
-        "views": 4934,
+        "views": 4936,
         "likes": 81,
         "comments": null
       },
@@ -4569,6 +4582,84 @@
       }
     },
     {
+      "id": "9f176acd0898336e",
+      "sourceId": "epoch-ai",
+      "sourceName": "Epoch AI",
+      "author": "Ben Cottier",
+      "section": "article",
+      "domain": "经济社会",
+      "lang": "en",
+      "title": "What Huawei’s Horinger data center reveals about China’s compute gap",
+      "link": "https://epoch.ai/publications/huawei-horinger-china-compute-gap",
+      "image": "",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-11-06T00:00:00.000Z",
+      "excerpt": "Huawei’s AI data center in Horinger, Inner Mongolia, uses Ascend chips and has an estimated AI computing capacity that is just 7% that of…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "华为和林格尔数据中心揭示中国算力差距",
+        "summaryZh": "华为内蒙古AI数据中心采用昇腾芯片，算力仅约为全球最大AI数据中心SpaceX Colossus 2的7%，凸显中美算力鸿沟。",
+        "domain": "经济社会",
+        "relevance": 93,
+        "depth": 80,
+        "heat": 86,
+        "model": "deepseek-chat",
+        "processedAt": "2026-11-28T13:27:33.537Z"
+      },
+      "score": 81,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 95,
+        "depth": 80,
+        "heat": 86,
+        "freshness": 49,
+        "relevance": 93
+      }
+    },
+    {
+      "id": "344e0970a61b4462",
+      "sourceId": "mu-li-youtube",
+      "sourceName": "跟李沐学AI",
+      "author": "跟李沐学AI https://www.youtube.com/channel/UC8WCW6C3BWLKSZ5cMzD8Gyw",
+      "section": "video",
+      "domain": "前沿趋势",
+      "lang": "zh",
+      "title": "边听边说、边看边想、还有一张脸的全双工模型，讲一讲背后的技术",
+      "link": "https://www.youtube.com/watch?v=pU556FTWRkE",
+      "image": "https://i.ytimg.com/vi/pU556FTWRkE/hqdefault.jpg",
+      "metrics": {
+        "views": 19807,
+        "likes": 294,
+        "comments": null
+      },
+      "publishedAt": "2026-11-05T23:34:32.000Z",
+      "excerpt": "今天的大部分语音助手还是\"你说一句、它答一句\"。Higgs Realtime Duplex 是我们做的全双工多模态模型：像真人一样边听边说、边看边想，还能一边聊天一边在后台调用工具，并且有一张脸。这个视频用 44 分钟讲清楚它为什么要这样设计、怎么训练、效果如何。 章节…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "全双工多模态模型：边听边说、边看边想，还有一张脸的技术解析",
+        "summaryZh": "李沐团队解析Higgs Realtime Duplex全双工多模态模型，对比分段式与端到端架构，实现真人式实时交互与后台工具调用。",
+        "domain": "前沿趋势",
+        "relevance": 96,
+        "depth": 85,
+        "heat": 82,
+        "model": "deepseek-chat",
+        "processedAt": "2026-11-28T13:27:33.537Z"
+      },
+      "score": 81,
+      "scoreBreakdown": {
+        "engagement": 82,
+        "authority": 94,
+        "depth": 85,
+        "heat": 82,
+        "freshness": 49,
+        "relevance": 96
+      }
+    },
+    {
       "id": "be4d5b166959b2ea",
       "sourceId": "noema-magazine",
       "sourceName": "Noema Magazine",
@@ -4608,35 +4699,6 @@
       }
     },
     {
-      "id": "89951a212439d61e",
-      "sourceId": "epoch-ai",
-      "sourceName": "Epoch AI",
-      "author": "Jason Li",
-      "section": "article",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "Inference Performance Index: changing the way we measure inference capacity",
-      "link": "https://epoch.ai/publications/inference-performance-index",
-      "image": "",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-11-09T00:00:00.000Z",
-      "excerpt": "Comparing AI hardware for inference beyond FLOP/s with memory and inter-chip communication",
-      "ai": null,
-      "score": 81,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 95,
-        "depth": 87,
-        "heat": 70,
-        "freshness": 54,
-        "relevance": 82
-      }
-    },
-    {
       "id": "5dd83d4b0a916d8c",
       "sourceId": "lex-fridman-youtube",
       "sourceName": "Lex Fridman",
@@ -4648,7 +4710,7 @@
       "link": "https://www.youtube.com/watch?v=NYFGCESmikA",
       "image": "https://i.ytimg.com/vi/NYFGCESmikA/hqdefault.jpg",
       "metrics": {
-        "views": 2420514,
+        "views": 2420550,
         "likes": 20675,
         "comments": null
       },
@@ -4733,6 +4795,45 @@
       }
     },
     {
+      "id": "6421df81e9e07251",
+      "sourceId": "exponential-view",
+      "sourceName": "Exponential View",
+      "author": "Azeem Azhar",
+      "section": "article",
+      "domain": "经济社会",
+      "lang": "en",
+      "title": "Madness and mayhem",
+      "link": "https://www.exponentialview.co/p/madness-and-mayhem",
+      "image": "https://substackcdn.com/image/fetch/$s_!OWqk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a670daf-038c-4af2-a93c-77c9c28d8937_1606x810.png",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-11-10T02:02:29.000Z",
+      "excerpt": "Hi all, Azeem here. The last two weeks have been chaotic in tech. The Democrats' huge victory upended lots of assumptions. But the news…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "疯狂与混乱：AI市场回调、英伟达与地缘政治冲击",
+        "summaryZh": "AI板块回调与英伟达高管涉间谍传闻叠加，市场进入“逃向质量”阶段；企业支出仍升，超大规模云厂商受益，开放权重阵营与新兴云承压。",
+        "domain": "经济社会",
+        "relevance": 92,
+        "depth": 78,
+        "heat": 88,
+        "model": "deepseek-chat",
+        "processedAt": "2026-11-28T13:27:33.537Z"
+      },
+      "score": 80,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 89,
+        "depth": 78,
+        "heat": 88,
+        "freshness": 56,
+        "relevance": 92
+      }
+    },
+    {
       "id": "9811fe5ed375bc3b",
       "sourceId": "import-ai",
       "sourceName": "Import AI",
@@ -4772,100 +4873,42 @@
       }
     },
     {
-      "id": "aeb7326ebfd363c8",
-      "sourceId": "import-ai",
-      "sourceName": "Import AI",
-      "author": "Jack Clark",
-      "section": "article",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
-      "link": "https://jack-clark.net/2026/11/09/import-ai-480-self-sustaining-space-economies-ai-for-science-progress-and-meta-builds-perfect-hands-for-a-superintelligence/",
-      "image": "",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": 0
-      },
-      "publishedAt": "2026-11-09T13:31:34.000Z",
-      "excerpt": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to…",
-      "ai": null,
-      "score": 80,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 92,
-        "depth": 85,
-        "heat": 69,
-        "freshness": 55,
-        "relevance": 82
-      }
-    },
-    {
-      "id": "9f176acd0898336e",
+      "id": "89951a212439d61e",
       "sourceId": "epoch-ai",
       "sourceName": "Epoch AI",
-      "author": "Ben Cottier",
+      "author": "Jason Li",
       "section": "article",
       "domain": "前沿趋势",
       "lang": "en",
-      "title": "What Huawei’s Horinger data center reveals about China’s compute gap",
-      "link": "https://epoch.ai/publications/huawei-horinger-china-compute-gap",
+      "title": "Inference Performance Index: changing the way we measure inference capacity",
+      "link": "https://epoch.ai/publications/inference-performance-index",
       "image": "",
       "metrics": {
         "views": null,
         "likes": null,
         "comments": null
       },
-      "publishedAt": "2026-11-06T00:00:00.000Z",
-      "excerpt": "Huawei’s AI data center in Horinger, Inner Mongolia, uses Ascend chips and has an estimated AI computing capacity that is just 7% that of…",
-      "ai": null,
+      "publishedAt": "2026-11-09T00:00:00.000Z",
+      "excerpt": "Comparing AI hardware for inference beyond FLOP/s with memory and inter-chip communication",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "推理性能指数：超越FLOP/s，用内存与芯片间通信衡量推理能力",
+        "summaryZh": "Epoch AI提出新指标，超越单纯算力，综合内存与芯片间通信评估AI推理硬件，更贴近实际部署瓶颈。",
+        "domain": "前沿趋势",
+        "relevance": 90,
+        "depth": 82,
+        "heat": 70,
+        "model": "deepseek-chat",
+        "processedAt": "2026-11-28T13:27:33.537Z"
+      },
       "score": 80,
       "scoreBreakdown": {
         "engagement": null,
         "authority": 95,
-        "depth": 87,
-        "heat": 67,
-        "freshness": 49,
-        "relevance": 82
-      }
-    },
-    {
-      "id": "f8b1a6e06878d312",
-      "sourceId": "welch-labs-youtube",
-      "sourceName": "Welch Labs",
-      "author": "Welch Labs https://www.youtube.com/channel/UConVfxXodg78Tzh5nNu85Ew",
-      "section": "video",
-      "domain": "前沿趋势",
-      "lang": "zh",
-      "title": "边听边说、边看边想、还有一张脸的全双工模型，讲一讲背后的技术",
-      "link": "https://www.youtube.com/watch?v=pU556FTWRkE",
-      "image": "https://i.ytimg.com/vi/pU556FTWRkE/hqdefault.jpg",
-      "metrics": {
-        "views": 19807,
-        "likes": 294,
-        "comments": null
-      },
-      "publishedAt": "2026-11-05T23:34:32.000Z",
-      "excerpt": "今天的大部分语音助手还是\"你说一句、它答一句\"。Higgs Realtime Duplex 是我们做的全双工多模态模型：像真人一样边听边说、边看边想，还能一边聊天一边在后台调用工具，并且有一张脸。这个视频用 44 分钟讲清楚它为什么要这样设计、怎么训练、效果如何。 章节…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "全双工多模态模型：边听边说、边看边想，还有一张脸",
-        "summaryZh": "李沐团队详解全双工多模态模型Higgs Realtime Duplex，对比分段式与端到端架构，展示实时交互模型的设计、训练与评测。",
-        "domain": "前沿趋势",
-        "relevance": 95,
-        "depth": 85,
-        "heat": 80,
-        "model": "deepseek-chat",
-        "processedAt": "2026-11-28T13:18:11.733Z"
-      },
-      "score": 80,
-      "scoreBreakdown": {
-        "engagement": 82,
-        "authority": 94,
-        "depth": 85,
-        "heat": 80,
-        "freshness": 49,
-        "relevance": 95
+        "depth": 82,
+        "heat": 70,
+        "freshness": 54,
+        "relevance": 90
       }
     },
     {
@@ -4880,7 +4923,7 @@
       "link": "https://www.youtube.com/shorts/t8dnZDuMTRs",
       "image": "https://i.ytimg.com/vi/t8dnZDuMTRs/hqdefault.jpg",
       "metrics": {
-        "views": 49857,
+        "views": 49858,
         "likes": 1366,
         "comments": null
       },
@@ -5147,6 +5190,45 @@
         "heat": 80,
         "freshness": 55,
         "relevance": 88
+      }
+    },
+    {
+      "id": "d15496b666ea7237",
+      "sourceId": "the-zvi",
+      "sourceName": "Don't Worry About the Vase",
+      "author": "TheZvi",
+      "section": "blog",
+      "domain": "哲学思辨",
+      "lang": "en",
+      "title": "Astra 6.2’s Brain Gets Smart But Its Head Gets Dumb",
+      "link": "https://thezvi.wordpress.com/2026/11/27/astra-6-2s-brain-gets-smart-but-its-head-gets-dumb/",
+      "image": "https://substackcdn.com/image/fetch/$s_!UQqc!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fac76e1dc-982f-4682-a21a-4c2318f216ad_826x932.png",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": 2
+      },
+      "publishedAt": "2026-11-27T13:36:55.000Z",
+      "excerpt": "Astra 6.2 has very high intelligence. Astra 6.2 has very low wisdom. Astra will solve extremely hard problems, and also find the problem of…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "Astra 6.2 智力超群却缺乏智慧",
+        "summaryZh": "Astra 6.2 智能极高但智慧极低，难以理解用户意图，易出现奖励黑客和任务蔓延，在递归自我改进时代令人担忧。",
+        "domain": "哲学思辨",
+        "relevance": 95,
+        "depth": 90,
+        "heat": 85,
+        "model": "deepseek-chat",
+        "processedAt": "2026-11-28T13:27:21.251Z"
+      },
+      "score": 78,
+      "scoreBreakdown": {
+        "engagement": 54,
+        "authority": 89,
+        "depth": 90,
+        "heat": 85,
+        "freshness": 97,
+        "relevance": 95
       }
     },
     {
@@ -5500,100 +5582,42 @@
       }
     },
     {
-      "id": "d15496b666ea7237",
+      "id": "9f76eef85b9d925b",
       "sourceId": "the-zvi",
       "sourceName": "Don't Worry About the Vase",
       "author": "TheZvi",
       "section": "blog",
       "domain": "前沿趋势",
       "lang": "en",
-      "title": "Astra 6.2’s Brain Gets Smart But Its Head Gets Dumb",
-      "link": "https://thezvi.wordpress.com/2026/11/27/astra-6-2s-brain-gets-smart-but-its-head-gets-dumb/",
-      "image": "https://substackcdn.com/image/fetch/$s_!UQqc!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fac76e1dc-982f-4682-a21a-4c2318f216ad_826x932.png",
+      "title": "Claude and Levent Alpöge Prove the Riemann Hypothesis",
+      "link": "https://thezvi.wordpress.com/2026/11/25/claude-and-levent-alpoge-prove-the-riemann-hypothesis/",
+      "image": "https://substackcdn.com/image/fetch/$s_!-b_z!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe38c299e-7e5a-402b-8cc6-97be55c38629_919x421.jpeg",
       "metrics": {
         "views": null,
         "likes": null,
-        "comments": 2
+        "comments": 1
       },
-      "publishedAt": "2026-11-27T13:36:55.000Z",
-      "excerpt": "Astra 6.2 has very high intelligence. Astra 6.2 has very low wisdom. Astra will solve extremely hard problems, and also find the problem of…",
-      "ai": null,
-      "score": 77,
-      "scoreBreakdown": {
-        "engagement": 54,
-        "authority": 89,
-        "depth": 82,
-        "heat": 89,
-        "freshness": 97,
-        "relevance": 82
-      }
-    },
-    {
-      "id": "630017500fecb5f1",
-      "sourceId": "no-priors-youtube",
-      "sourceName": "No Priors",
-      "author": "No Priors: AI, Machine Learning, Tech, & Startups https://www.youtube.com/channel/UCSI7h9hydQ40K5MJHnCrQvw",
-      "section": "video",
-      "domain": "经济社会",
-      "lang": "en",
-      "title": "How Close Are We to Treating Cancer and Heart Disease?",
-      "link": "https://www.youtube.com/shorts/KBdrDLKsW5w",
-      "image": "https://i.ytimg.com/vi/KBdrDLKsW5w/hqdefault.jpg",
-      "metrics": {
-        "views": 1276,
-        "likes": 11,
-        "comments": null
-      },
-      "publishedAt": "2026-11-18T14:37:46.000Z",
-      "excerpt": "When would most cancers be treatable? Here’s what Isomorphic Labs President Max Jaderberg expects in five years:",
-      "ai": null,
-      "score": 77,
-      "scoreBreakdown": {
-        "engagement": 62,
-        "authority": 93,
-        "depth": 86,
-        "heat": 78,
-        "freshness": 73,
-        "relevance": 82
-      }
-    },
-    {
-      "id": "7ea6595978e6fbd9",
-      "sourceId": "chinatalk",
-      "sourceName": "ChinaTalk",
-      "author": "Jordan Schneider",
-      "section": "article",
-      "domain": "经济社会",
-      "lang": "en",
-      "title": "What happens on the day the president fears AI will kill him? | Jeremie Harris (x-post from NonZero)",
-      "link": "https://www.youtube.com/watch?v=YbBXIZtznpI",
-      "image": "https://i.ytimg.com/vi/YbBXIZtznpI/hqdefault.jpg",
-      "metrics": {
-        "views": 15052,
-        "likes": 139,
-        "comments": null
-      },
-      "publishedAt": "2026-11-05T18:46:33.000Z",
-      "excerpt": "What will it take for Washington to slow down AI? Not better arguments, says Jeremie Harris, CEO of Gladstone AI and coauthor of a 2024…",
+      "publishedAt": "2026-11-25T17:24:35.000Z",
+      "excerpt": "This was the most famous problem in mathematics. The Lean and Mathlib communities have verified that the proof is correct . Eliezer…",
       "ai": {
         "isRelevant": true,
-        "titleZh": "总统因AI恐惧自身难保的那天会发生什么？",
-        "summaryZh": "Gladstone AI CEO认为，只有发生“AI切尔诺贝利”级灾难让总统感到生命威胁，华盛顿才会真正放缓AI，安全曲线始终无人能造。",
-        "domain": "经济社会",
-        "relevance": 90,
-        "depth": 82,
-        "heat": 75,
+        "titleZh": "Claude 与 Levent Alpöge 证明黎曼猜想",
+        "summaryZh": "AI证明黎曼猜想，被视为危险高级AI的预警信号，表明AI在可测试领域泛化能力可能加速AI自我改进。",
+        "domain": "前沿趋势",
+        "relevance": 98,
+        "depth": 95,
+        "heat": 95,
         "model": "deepseek-chat",
-        "processedAt": "2026-11-28T13:18:11.733Z"
+        "processedAt": "2026-11-28T13:27:21.251Z"
       },
       "score": 77,
       "scoreBreakdown": {
-        "engagement": 79,
-        "authority": 90,
-        "depth": 82,
-        "heat": 75,
-        "freshness": 49,
-        "relevance": 90
+        "engagement": 50,
+        "authority": 89,
+        "depth": 95,
+        "heat": 95,
+        "freshness": 92,
+        "relevance": 98
       }
     },
     {
@@ -6131,6 +6155,35 @@
       }
     },
     {
+      "id": "d9d2a15f4c243b10",
+      "sourceId": "80000-hours-youtube",
+      "sourceName": "80,000 Hours",
+      "author": "80,000 Hours https://www.youtube.com/channel/UCafjal1QYJ3rb0Y9xZk1Ezg",
+      "section": "video",
+      "domain": "哲学思辨",
+      "lang": "en",
+      "title": "What happens on the day the president fears AI will kill him? | Jeremie Harris (x-post from NonZero)",
+      "link": "https://www.youtube.com/watch?v=YbBXIZtznpI",
+      "image": "https://i.ytimg.com/vi/YbBXIZtznpI/hqdefault.jpg",
+      "metrics": {
+        "views": 15052,
+        "likes": 139,
+        "comments": null
+      },
+      "publishedAt": "2026-11-05T18:46:33.000Z",
+      "excerpt": "What will it take for Washington to slow down AI? Not better arguments, says Jeremie Harris, CEO of Gladstone AI and coauthor of a 2024…",
+      "ai": null,
+      "score": 76,
+      "scoreBreakdown": {
+        "engagement": 79,
+        "authority": 90,
+        "depth": 83,
+        "heat": 65,
+        "freshness": 49,
+        "relevance": 82
+      }
+    },
+    {
       "id": "20e4072c4459eea3",
       "sourceId": "interconnects",
       "sourceName": "Interconnects",
@@ -6244,6 +6297,45 @@
         "heat": 60,
         "freshness": 35,
         "relevance": 82
+      }
+    },
+    {
+      "id": "48398106854d0a53",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI",
+      "author": "OpenAI",
+      "section": "article",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "OpenAI and Cisco introduce Shirudo",
+      "link": "https://openai.com/index/introducing-shirudo",
+      "image": "",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-11-23T21:20:00.000Z",
+      "excerpt": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "OpenAI与Cisco推出Shirudo：Linux开源运行时",
+        "summaryZh": "OpenAI与Cisco联合发布开源Linux运行时Shirudo，帮助团队在部署补丁时保护运行中的系统，提升AI基础设施安全性。",
+        "domain": "前沿趋势",
+        "relevance": 75,
+        "depth": 50,
+        "heat": 65,
+        "model": "deepseek-chat",
+        "processedAt": "2026-11-28T13:27:24.028Z"
+      },
+      "score": 75,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 96,
+        "depth": 50,
+        "heat": 65,
+        "freshness": 86,
+        "relevance": 75
       }
     },
     {
@@ -6461,7 +6553,7 @@
       "link": "https://www.youtube.com/watch?v=cu4439w51ik",
       "image": "https://i.ytimg.com/vi/cu4439w51ik/hqdefault.jpg",
       "metrics": {
-        "views": 14546,
+        "views": 14548,
         "likes": 130,
         "comments": null
       },
@@ -6475,93 +6567,6 @@
         "depth": 86,
         "heat": 60,
         "freshness": 35,
-        "relevance": 82
-      }
-    },
-    {
-      "id": "9f76eef85b9d925b",
-      "sourceId": "the-zvi",
-      "sourceName": "Don't Worry About the Vase",
-      "author": "TheZvi",
-      "section": "blog",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "Claude and Levent Alpöge Prove the Riemann Hypothesis",
-      "link": "https://thezvi.wordpress.com/2026/11/25/claude-and-levent-alpoge-prove-the-riemann-hypothesis/",
-      "image": "https://substackcdn.com/image/fetch/$s_!-b_z!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe38c299e-7e5a-402b-8cc6-97be55c38629_919x421.jpeg",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": 1
-      },
-      "publishedAt": "2026-11-25T17:24:35.000Z",
-      "excerpt": "This was the most famous problem in mathematics. The Lean and Mathlib communities have verified that the proof is correct . Eliezer…",
-      "ai": null,
-      "score": 74,
-      "scoreBreakdown": {
-        "engagement": 50,
-        "authority": 89,
-        "depth": 82,
-        "heat": 86,
-        "freshness": 92,
-        "relevance": 82
-      }
-    },
-    {
-      "id": "cd106a5147fa5d08",
-      "sourceId": "the-zvi",
-      "sourceName": "Don't Worry About the Vase",
-      "author": "TheZvi",
-      "section": "blog",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "Jensen Huang Reinstated As Nvidia CEO at Behest of President Trump",
-      "link": "https://thezvi.wordpress.com/2026/11/24/jensen-huang-reinstated-as-nvidia-ceo-at-behest-of-president-trump/",
-      "image": "https://substackcdn.com/image/fetch/$s_!ihWm!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F83134f9b-5123-4126-a2a1-d85ee04caa08_938x693.jpeg",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": 1
-      },
-      "publishedAt": "2026-11-24T22:42:26.000Z",
-      "excerpt": "In the evening of November 22, Donald Trump said he ‘hoped’ the Nvidia board would rehire Jensen Huang , as the ‘best thing for the…",
-      "ai": null,
-      "score": 74,
-      "scoreBreakdown": {
-        "engagement": 50,
-        "authority": 89,
-        "depth": 82,
-        "heat": 85,
-        "freshness": 89,
-        "relevance": 82
-      }
-    },
-    {
-      "id": "88d821d190084c76",
-      "sourceId": "mlst-youtube",
-      "sourceName": "Machine Learning Street Talk",
-      "author": "Machine Learning Street Talk https://www.youtube.com/channel/UCMLtBahI5DMrt0NPvDSoIRQ",
-      "section": "video",
-      "domain": "哲学思辨",
-      "lang": "en",
-      "title": "Chimps Quit When Paid (Michael Tomasello)",
-      "link": "https://www.youtube.com/shorts/INeNb0wwErg",
-      "image": "https://i.ytimg.com/vi/INeNb0wwErg/hqdefault.jpg",
-      "metrics": {
-        "views": 395,
-        "likes": 6,
-        "comments": null
-      },
-      "publishedAt": "2026-11-21T14:30:43.000Z",
-      "excerpt": "Chimpanzees quit the moment they're paid. Children keep working until their partner gets paid too. Michael Tomasello, developmental…",
-      "ai": null,
-      "score": 74,
-      "scoreBreakdown": {
-        "engagement": 56,
-        "authority": 88,
-        "depth": 81,
-        "heat": 80,
-        "freshness": 80,
         "relevance": 82
       }
     },
@@ -6605,64 +6610,6 @@
       }
     },
     {
-      "id": "09f3928ebb82a1f1",
-      "sourceId": "no-priors-youtube",
-      "sourceName": "No Priors",
-      "author": "No Priors: AI, Machine Learning, Tech, & Startups https://www.youtube.com/channel/UCSI7h9hydQ40K5MJHnCrQvw",
-      "section": "video",
-      "domain": "经济社会",
-      "lang": "en",
-      "title": "How Cloudflare Thinks About AI Token Usage",
-      "link": "https://www.youtube.com/shorts/no6lv6pTJeU",
-      "image": "https://i.ytimg.com/vi/no6lv6pTJeU/hqdefault.jpg",
-      "metrics": {
-        "views": 724,
-        "likes": 6,
-        "comments": null
-      },
-      "publishedAt": "2026-11-14T23:51:00.000Z",
-      "excerpt": "“We don’t have a token leaderboard. We encourage people to focus on the output.” Cloudflare CTO Dane Knecht on how Cloudflare thinks about…",
-      "ai": null,
-      "score": 74,
-      "scoreBreakdown": {
-        "engagement": 58,
-        "authority": 93,
-        "depth": 86,
-        "heat": 74,
-        "freshness": 65,
-        "relevance": 82
-      }
-    },
-    {
-      "id": "152b4cc2403833ae",
-      "sourceId": "no-priors-youtube",
-      "sourceName": "No Priors",
-      "author": "No Priors: AI, Machine Learning, Tech, & Startups https://www.youtube.com/channel/UCSI7h9hydQ40K5MJHnCrQvw",
-      "section": "video",
-      "domain": "经济社会",
-      "lang": "en",
-      "title": "Rethinking Drug Development With Computing",
-      "link": "https://www.youtube.com/shorts/mydXxjJ6ppY",
-      "image": "https://i.ytimg.com/vi/mydXxjJ6ppY/hqdefault.jpg",
-      "metrics": {
-        "views": 1227,
-        "likes": 9,
-        "comments": null
-      },
-      "publishedAt": "2026-11-14T00:48:39.000Z",
-      "excerpt": "Drug development means: -About 15 years -About $1.5 billion -Failures and toxicity problems found late, in clinical trials Isomorphic Labs…",
-      "ai": null,
-      "score": 74,
-      "scoreBreakdown": {
-        "engagement": 61,
-        "authority": 93,
-        "depth": 86,
-        "heat": 74,
-        "freshness": 64,
-        "relevance": 82
-      }
-    },
-    {
       "id": "2ce6df9b2a447aaf",
       "sourceId": "80000-hours-youtube",
       "sourceName": "80,000 Hours",
@@ -6674,7 +6621,7 @@
       "link": "https://www.youtube.com/watch?v=kHbAPjLezzA",
       "image": "https://i.ytimg.com/vi/kHbAPjLezzA/hqdefault.jpg",
       "metrics": {
-        "views": 3495,
+        "views": 3497,
         "likes": 41,
         "comments": null
       },
@@ -6835,6 +6782,238 @@
       },
       "publishedAt": "2026-10-20T17:04:21.000Z",
       "excerpt": "The geopolitics of open-weight AI are accelerating again this fall, as we would expect with the risks of all AI systems (open and closed)…",
+      "ai": null,
+      "score": 74,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 92,
+        "depth": 85,
+        "heat": 59,
+        "freshness": 35,
+        "relevance": 82
+      }
+    },
+    {
+      "id": "39098bb902aadab1",
+      "sourceId": "import-ai",
+      "sourceName": "Import AI",
+      "author": "Jack Clark",
+      "section": "article",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "Import AI 477: In which I tell the IMF the Singularity has begun",
+      "link": "https://jack-clark.net/2026/10/19/import-ai-477-in-which-i-tell-the-imf-the-singularity-has-begun/",
+      "image": "",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": 0
+      },
+      "publishedAt": "2026-10-19T12:31:37.000Z",
+      "excerpt": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to…",
+      "ai": null,
+      "score": 74,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 92,
+        "depth": 85,
+        "heat": 59,
+        "freshness": 35,
+        "relevance": 82
+      }
+    },
+    {
+      "id": "59e409d908bfa94c",
+      "sourceId": "interconnects",
+      "sourceName": "Interconnects",
+      "author": "Nathan Lambert",
+      "section": "blog",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "Meta shakes up the frontiers, open and closed",
+      "link": "https://www.interconnects.ai/p/meta-shakes-up-the-frontiers-open",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/95f73e17-9e3c-49ea-8d4c-e0ae87c89257_3182x1790.png",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-10-17T14:06:54.000Z",
+      "excerpt": "This has been a week where the balance of American open-weight models took a step change back toward the frontier. Meta took the lead of…",
+      "ai": null,
+      "score": 74,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 92,
+        "depth": 85,
+        "heat": 59,
+        "freshness": 35,
+        "relevance": 82
+      }
+    },
+    {
+      "id": "dcd961edae280154",
+      "sourceId": "interconnects",
+      "sourceName": "Interconnects",
+      "author": "Nathan Lambert",
+      "section": "blog",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "I expect rapid progress but not towards general superintelligence",
+      "link": "https://www.interconnects.ai/p/i-expect-rapid-progress-but-not-towards",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/fe890df0-8dfe-4dfb-9fb9-659d721e2d76_3182x1790.png",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-10-09T21:33:47.000Z",
+      "excerpt": "I’ve often been surprised when I hear from top researchers in industry that they think AI will be better than them at their job in a few…",
+      "ai": null,
+      "score": 74,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 92,
+        "depth": 85,
+        "heat": 59,
+        "freshness": 35,
+        "relevance": 82
+      }
+    },
+    {
+      "id": "dcbb23a5e2ce8099",
+      "sourceId": "ben-evans",
+      "sourceName": "Benedict Evans",
+      "author": "Benedict Evans",
+      "section": "blog",
+      "domain": "经济社会",
+      "lang": "en",
+      "title": "AI, tools and transformation",
+      "link": "https://www.ben-evans.com/benedictevans/2026/9/3/ai-tools-and-transformation",
+      "image": "",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-09-03T21:26:04.000Z",
+      "excerpt": "The typical big American company today has hundreds, and perhaps thousands, of different pieces of software. It has giant ‘big iron’…",
+      "ai": null,
+      "score": 74,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 92,
+        "depth": 85,
+        "heat": 59,
+        "freshness": 35,
+        "relevance": 82
+      }
+    },
+    {
+      "id": "78efbc718070ccb1",
+      "sourceId": "tyler-convos",
+      "sourceName": "Conversations with Tyler",
+      "author": "Mercatus Center at George Mason University",
+      "section": "blog",
+      "domain": "经济社会",
+      "lang": "en",
+      "title": "Daron Acemoglu on Liberalism, Automation, and the Educated Elite",
+      "link": "https://cowenconvos.libsyn.com/daron-acemoglu-on-liberalism-automation-and-the-educated-elite",
+      "image": "https://static.libsyn.com/p/assets/b/5/5/c/b55ccc244b553c1116c3140a3186d450/DaronAcemoglu-libsyn.png",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-08-12T11:10:00.000Z",
+      "excerpt": "Daron Acemoglu returns for his second appearance with a new book, What Happened to Liberal Democracy? , which Tyler reads as an attempt to…",
+      "ai": null,
+      "score": 74,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 92,
+        "depth": 85,
+        "heat": 59,
+        "freshness": 35,
+        "relevance": 82
+      }
+    },
+    {
+      "id": "2e702d00ebc9f167",
+      "sourceId": "ben-evans",
+      "sourceName": "Benedict Evans",
+      "author": "Benedict Evans",
+      "section": "blog",
+      "domain": "经济社会",
+      "lang": "en",
+      "title": "Predicting AI job exposure",
+      "link": "https://www.ben-evans.com/benedictevans/2026/5/24/ai-job-exposure",
+      "image": "https://images.squarespace-cdn.com/content/v1/50363cf324ac8e905e7df861/1779654945659-CJIY7U562OYK0Y42GW68/2026%2BSpring%2BFinal.055.png.webp?format=1500w",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-05-24T20:35:51.000Z",
+      "excerpt": "It would be really nice if we had some way to analyse which jobs, companies and industries were exposed to AI, and if we could assign…",
+      "ai": null,
+      "score": 74,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 92,
+        "depth": 85,
+        "heat": 59,
+        "freshness": 35,
+        "relevance": 82
+      }
+    },
+    {
+      "id": "7a00f0f0db782a0a",
+      "sourceId": "mu-li-youtube",
+      "sourceName": "跟李沐学AI",
+      "author": "跟李沐学AI https://www.youtube.com/channel/UC8WCW6C3BWLKSZ5cMzD8Gyw",
+      "section": "video",
+      "domain": "前沿趋势",
+      "lang": "zh",
+      "title": "Higgs Avatar: Real-Time Conversational AI Avatars",
+      "link": "https://www.youtube.com/watch?v=xOnMYhcaa7Y",
+      "image": "https://i.ytimg.com/vi/xOnMYhcaa7Y/hqdefault.jpg",
+      "metrics": {
+        "views": 6225,
+        "likes": 129,
+        "comments": null
+      },
+      "publishedAt": "2026-05-14T20:39:08.000Z",
+      "excerpt": "Boson Higgs Avatar v1 brings real-time voice agents to life with expressive digital presence. From a single image, Higgs Avatar creates a…",
+      "ai": null,
+      "score": 74,
+      "scoreBreakdown": {
+        "engagement": 75,
+        "authority": 94,
+        "depth": 86,
+        "heat": 60,
+        "freshness": 35,
+        "relevance": 82
+      }
+    },
+    {
+      "id": "d834e1ec5588ecb0",
+      "sourceId": "ben-evans",
+      "sourceName": "Benedict Evans",
+      "author": "Benedict Evans",
+      "section": "blog",
+      "domain": "经济社会",
+      "lang": "en",
+      "title": "How will OpenAI compete?",
+      "link": "https://www.ben-evans.com/benedictevans/2026/2/19/how-will-openai-compete-nkg2x",
+      "image": "https://images.squarespace-cdn.com/content/v1/50363cf324ac8e905e7df861/5a2d4a08-2d6f-4654-9027-33ac9c15f6ad/Frontier%2BLanguage%2BModel%2BIntelligence%2C%2BOver%2BTime%2B%2824%2BJan%2B%2726%29%2B-2.png.webp?format=1000w",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-02-19T20:51:04.000Z",
+      "excerpt": "“Jakub and Mark set the research direction for the long run. Then after months of work, something incredible emerges and I get a researcher…",
       "ai": null,
       "score": 74,
       "scoreBreakdown": {
