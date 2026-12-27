@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "updatedAt": "2026-12-26T05:31:46.098Z",
+  "date": "2026-12-27",
+  "updatedAt": "2026-12-27T05:21:06.816Z",
   "sections": [
     {
       "id": "article",
@@ -26,7 +26,7 @@
     "provider": "openai-compatible",
     "model": "deepseek-chat",
     "newlyProcessed": 30,
-    "filteredByLlm": 3,
+    "filteredByLlm": 4,
     "preFilteredOut": 166,
     "errors": [],
     "note": "大模型相关性筛选、中文摘要与综合评分已启用"
@@ -36,7 +36,7 @@
     "totalSources": 35,
     "healthySources": 34,
     "aiCoveredItems": 171,
-    "filteredOutTotal": 169
+    "filteredOutTotal": 170
   },
   "sources": [
     {
@@ -51,7 +51,7 @@
       "ok": true,
       "count": 12,
       "rawCount": 6,
-      "durationMs": 170,
+      "durationMs": 196,
       "error": null
     },
     {
@@ -66,7 +66,7 @@
       "ok": true,
       "count": 17,
       "rawCount": 8,
-      "durationMs": 230,
+      "durationMs": 143,
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "ok": true,
       "count": 0,
       "rawCount": 6,
-      "durationMs": 652,
+      "durationMs": 468,
       "error": null
     },
     {
@@ -96,7 +96,7 @@
       "ok": true,
       "count": 0,
       "rawCount": 6,
-      "durationMs": 239,
+      "durationMs": 123,
       "error": null
     },
     {
@@ -109,9 +109,9 @@
       "lang": "en",
       "authority": 93,
       "ok": true,
-      "count": 2,
+      "count": 1,
       "rawCount": 10,
-      "durationMs": 811,
+      "durationMs": 418,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "ok": true,
       "count": 0,
       "rawCount": 10,
-      "durationMs": 542,
+      "durationMs": 432,
       "error": null
     },
     {
@@ -141,7 +141,7 @@
       "ok": true,
       "count": 0,
       "rawCount": 18,
-      "durationMs": 142,
+      "durationMs": 181,
       "error": null
     },
     {
@@ -156,7 +156,7 @@
       "ok": true,
       "count": 2,
       "rawCount": 5,
-      "durationMs": 87,
+      "durationMs": 178,
       "error": null
     },
     {
@@ -169,9 +169,9 @@
       "lang": "en",
       "authority": 89,
       "ok": true,
-      "count": 4,
+      "count": 6,
       "rawCount": 10,
-      "durationMs": 124,
+      "durationMs": 151,
       "error": null
     },
     {
@@ -184,9 +184,9 @@
       "lang": "en",
       "authority": 94,
       "ok": true,
-      "count": 8,
+      "count": 9,
       "rawCount": 10,
-      "durationMs": 221,
+      "durationMs": 152,
       "error": null
     },
     {
@@ -201,7 +201,7 @@
       "ok": true,
       "count": 2,
       "rawCount": 12,
-      "durationMs": 257,
+      "durationMs": 231,
       "error": null
     },
     {
@@ -216,7 +216,7 @@
       "ok": true,
       "count": 8,
       "rawCount": 8,
-      "durationMs": 206,
+      "durationMs": 702,
       "error": null
     },
     {
@@ -229,9 +229,9 @@
       "lang": "en",
       "authority": 96,
       "ok": true,
-      "count": 27,
+      "count": 26,
       "rawCount": 8,
-      "durationMs": 151,
+      "durationMs": 195,
       "error": null
     },
     {
@@ -246,7 +246,7 @@
       "ok": true,
       "count": 0,
       "rawCount": 12,
-      "durationMs": 204,
+      "durationMs": 409,
       "error": null
     },
     {
@@ -259,9 +259,9 @@
       "lang": "en",
       "authority": 96,
       "ok": true,
-      "count": 34,
+      "count": 33,
       "rawCount": 10,
-      "durationMs": 39,
+      "durationMs": 68,
       "error": null
     },
     {
@@ -276,7 +276,7 @@
       "ok": true,
       "count": 6,
       "rawCount": 6,
-      "durationMs": 12,
+      "durationMs": 120,
       "error": null
     },
     {
@@ -291,7 +291,7 @@
       "ok": true,
       "count": 5,
       "rawCount": 12,
-      "durationMs": 15,
+      "durationMs": 69,
       "error": null
     },
     {
@@ -304,9 +304,9 @@
       "lang": "en",
       "authority": 88,
       "ok": true,
-      "count": 2,
+      "count": 3,
       "rawCount": 8,
-      "durationMs": 30,
+      "durationMs": 20,
       "error": null
     },
     {
@@ -321,7 +321,7 @@
       "ok": true,
       "count": 1,
       "rawCount": 8,
-      "durationMs": 2241,
+      "durationMs": 65,
       "error": null
     },
     {
@@ -334,9 +334,9 @@
       "lang": "en",
       "authority": 93,
       "ok": true,
-      "count": 3,
+      "count": 2,
       "rawCount": 8,
-      "durationMs": 22,
+      "durationMs": 20,
       "error": null
     },
     {
@@ -351,7 +351,7 @@
       "ok": true,
       "count": 8,
       "rawCount": 10,
-      "durationMs": 12,
+      "durationMs": 90,
       "error": null
     },
     {
@@ -366,7 +366,7 @@
       "ok": true,
       "count": 1,
       "rawCount": 10,
-      "durationMs": 22,
+      "durationMs": 18,
       "error": null
     },
     {
@@ -381,7 +381,7 @@
       "ok": true,
       "count": 1,
       "rawCount": 10,
-      "durationMs": 9,
+      "durationMs": 2155,
       "error": null
     },
     {
@@ -396,7 +396,7 @@
       "ok": true,
       "count": 17,
       "rawCount": 12,
-      "durationMs": 9,
+      "durationMs": 20,
       "error": null
     },
     {
@@ -411,7 +411,7 @@
       "ok": true,
       "count": 0,
       "rawCount": 6,
-      "durationMs": 159,
+      "durationMs": 65,
       "error": null
     },
     {
@@ -426,7 +426,7 @@
       "ok": true,
       "count": 3,
       "rawCount": 6,
-      "durationMs": 223,
+      "durationMs": 188,
       "error": null
     },
     {
@@ -441,7 +441,7 @@
       "ok": true,
       "count": 0,
       "rawCount": 12,
-      "durationMs": 747,
+      "durationMs": 348,
       "error": null
     },
     {
@@ -456,7 +456,7 @@
       "ok": false,
       "count": 0,
       "rawCount": 0,
-      "durationMs": 6679,
+      "durationMs": 5720,
       "error": "HTTP 403 Forbidden"
     },
     {
@@ -469,9 +469,9 @@
       "lang": "en",
       "authority": 89,
       "ok": true,
-      "count": 9,
+      "count": 10,
       "rawCount": 6,
-      "durationMs": 324,
+      "durationMs": 275,
       "error": null
     },
     {
@@ -486,7 +486,7 @@
       "ok": true,
       "count": 2,
       "rawCount": 15,
-      "durationMs": 177,
+      "durationMs": 180,
       "error": null
     },
     {
@@ -501,7 +501,7 @@
       "ok": true,
       "count": 0,
       "rawCount": 15,
-      "durationMs": 175,
+      "durationMs": 205,
       "error": null
     },
     {
@@ -514,9 +514,9 @@
       "lang": "en",
       "authority": 92,
       "ok": true,
-      "count": 4,
+      "count": 3,
       "rawCount": 8,
-      "durationMs": 103,
+      "durationMs": 145,
       "error": null
     },
     {
@@ -531,7 +531,7 @@
       "ok": true,
       "count": 0,
       "rawCount": 15,
-      "durationMs": 71,
+      "durationMs": 106,
       "error": null
     },
     {
@@ -546,7 +546,7 @@
       "ok": true,
       "count": 0,
       "rawCount": 12,
-      "durationMs": 245,
+      "durationMs": 253,
       "error": null
     },
     {
@@ -561,7 +561,7 @@
       "ok": true,
       "count": 2,
       "rawCount": 12,
-      "durationMs": 1306,
+      "durationMs": 825,
       "error": null
     }
   ],
@@ -578,8 +578,8 @@
       "link": "https://www.youtube.com/watch?v=ZEheHVY89Iw",
       "image": "https://i.ytimg.com/vi/ZEheHVY89Iw/hqdefault.jpg",
       "metrics": {
-        "views": 415192,
-        "likes": 3584,
+        "views": 446179,
+        "likes": 3827,
         "comments": null
       },
       "publishedAt": "2026-12-22T17:45:41.000Z",
@@ -601,7 +601,7 @@
         "authority": 96,
         "depth": 90,
         "heat": 85,
-        "freshness": 90,
+        "freshness": 87,
         "relevance": 95
       }
     },
@@ -617,8 +617,8 @@
       "link": "https://www.youtube.com/watch?v=RW2ExRs1U3o",
       "image": "https://i.ytimg.com/vi/RW2ExRs1U3o/hqdefault.jpg",
       "metrics": {
-        "views": 363176,
-        "likes": 4397,
+        "views": 382736,
+        "likes": 4685,
         "comments": null
       },
       "publishedAt": "2026-12-22T11:00:21.000Z",
@@ -640,7 +640,7 @@
         "authority": 93,
         "depth": 85,
         "heat": 92,
-        "freshness": 89,
+        "freshness": 86,
         "relevance": 95
       }
     },
@@ -652,12 +652,12 @@
       "section": "video",
       "domain": "前沿趋势",
       "lang": "en",
-      "title": "Future of AI & Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507",
+      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
       "link": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
       "image": "https://i.ytimg.com/vi/Ghu6Od2nCuA/hqdefault.jpg",
       "metrics": {
-        "views": 1298819,
-        "likes": 13414,
+        "views": 1368913,
+        "likes": 14103,
         "comments": null
       },
       "publishedAt": "2026-12-20T21:24:17.000Z",
@@ -679,7 +679,46 @@
         "authority": 91,
         "depth": 85,
         "heat": 90,
-        "freshness": 85,
+        "freshness": 82,
+        "relevance": 95
+      }
+    },
+    {
+      "id": "6705292bbd44aacd",
+      "sourceId": "the-zvi",
+      "sourceName": "Don't Worry About the Vase",
+      "author": "TheZvi",
+      "section": "blog",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "METR at Anthropic: The Misalignment Report",
+      "link": "https://thezvi.wordpress.com/2026/12/26/metr-at-anthropic-the-misalignment-report/",
+      "image": "https://substackcdn.com/image/fetch/$s_!Tzna!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F40517bc6-216e-479d-99a0-5b620bca8b7a_1080x607.jpeg",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-26T17:49:11.000Z",
+      "excerpt": "Anthropic let METR put embedded evaluators into Anthropic for two and a half months, from September 28 to December 11. They came back with…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "METR在Anthropic：对齐评估报告",
+        "summaryZh": "METR嵌入Anthropic两个半月，以近员工权限评估前沿模型对齐风险，报告揭示能力快速进步下令人担忧的对齐现状。",
+        "domain": "前沿趋势",
+        "relevance": 95,
+        "depth": 90,
+        "heat": 88,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-27T05:20:54.178Z"
+      },
+      "score": 91,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 89,
+        "depth": 90,
+        "heat": 88,
+        "freshness": 99,
         "relevance": 95
       }
     },
@@ -718,7 +757,7 @@
         "authority": 94,
         "depth": 86,
         "heat": 84,
-        "freshness": 94,
+        "freshness": 92,
         "relevance": 92
       }
     },
@@ -734,8 +773,8 @@
       "link": "https://www.youtube.com/shorts/ZbZjO1Qodh0",
       "image": "https://i.ytimg.com/vi/ZbZjO1Qodh0/hqdefault.jpg",
       "metrics": {
-        "views": 63831,
-        "likes": 693,
+        "views": 72499,
+        "likes": 776,
         "comments": null
       },
       "publishedAt": "2026-12-23T16:00:24.000Z",
@@ -753,11 +792,11 @@
       },
       "score": 91,
       "scoreBreakdown": {
-        "engagement": 89,
+        "engagement": 90,
         "authority": 96,
         "depth": 88,
         "heat": 85,
-        "freshness": 92,
+        "freshness": 89,
         "relevance": 92
       }
     },
@@ -796,7 +835,7 @@
         "authority": 96,
         "depth": 90,
         "heat": 80,
-        "freshness": 90,
+        "freshness": 88,
         "relevance": 93
       }
     },
@@ -812,8 +851,8 @@
       "link": "https://www.youtube.com/shorts/lVLinQ9gveU",
       "image": "https://i.ytimg.com/vi/lVLinQ9gveU/hqdefault.jpg",
       "metrics": {
-        "views": 95586,
-        "likes": 1333,
+        "views": 101654,
+        "likes": 1399,
         "comments": null
       },
       "publishedAt": "2026-12-22T21:34:06.000Z",
@@ -831,11 +870,11 @@
       },
       "score": 91,
       "scoreBreakdown": {
-        "engagement": 92,
+        "engagement": 93,
         "authority": 96,
         "depth": 85,
         "heat": 88,
-        "freshness": 90,
+        "freshness": 87,
         "relevance": 92
       }
     },
@@ -851,7 +890,7 @@
       "link": "https://www.youtube.com/watch?v=6XL5RtYNyTc",
       "image": "https://i.ytimg.com/vi/6XL5RtYNyTc/hqdefault.jpg",
       "metrics": {
-        "views": 46265,
+        "views": 54488,
         "likes": 0,
         "comments": null
       },
@@ -870,50 +909,50 @@
       },
       "score": 91,
       "scoreBreakdown": {
-        "engagement": 95,
+        "engagement": 96,
         "authority": 90,
         "depth": 85,
         "heat": 90,
-        "freshness": 89,
+        "freshness": 87,
         "relevance": 95
       }
     },
     {
-      "id": "ed8bdd6e00ecdf14",
-      "sourceId": "the-zvi",
-      "sourceName": "Don't Worry About the Vase",
-      "author": "TheZvi",
-      "section": "blog",
-      "domain": "前沿趋势",
+      "id": "ba2ca4c9363f462e",
+      "sourceId": "dwarkesh-youtube",
+      "sourceName": "Dwarkesh Patel",
+      "author": "Dwarkesh Patel https://www.youtube.com/channel/UCXl4i9dYBrFOabk0xGmbkRA",
+      "section": "video",
+      "domain": "哲学思辨",
       "lang": "en",
-      "title": "METR at Anthropic: The Control Report",
-      "link": "https://thezvi.wordpress.com/2026/12/25/metr-at-anthropic-the-control-report/",
-      "image": "https://substackcdn.com/image/fetch/$s_!8bcZ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1eabd99f-2880-4f03-acec-4f6333d0f983_1212x962.png",
+      "title": "The Kitten Experiment That Explains What AI Is Missing - Sergey Levine",
+      "link": "https://www.youtube.com/shorts/qOfnhYx45o0",
+      "image": "https://i.ytimg.com/vi/qOfnhYx45o0/hqdefault.jpg",
       "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": 0
+        "views": 21144,
+        "likes": 717,
+        "comments": null
       },
-      "publishedAt": "2026-12-25T12:57:27.000Z",
-      "excerpt": "Anthropic let METR put embedded evaluators into Anthropic for over two months, from September 28 to December 11. They came back with two…",
+      "publishedAt": "2026-12-26T18:45:34.000Z",
+      "excerpt": "",
       "ai": {
         "isRelevant": true,
-        "titleZh": "METR 在 Anthropic 的控制评估报告",
-        "summaryZh": "METR 嵌入 Anthropic 两个多月，以近员工级权限和约1亿美元算力，评估模型失控部署、监控红队与破坏风险，揭示前沿实验室透明度与安全控制现状。",
-        "domain": "前沿趋势",
+        "titleZh": "小猫实验揭示AI缺失的关键能力——Sergey Levine",
+        "summaryZh": "Sergey Levine通过小猫实验阐释当前AI缺乏对物理世界的因果理解与具身交互能力，直指智能本质的核心短板。",
+        "domain": "哲学思辨",
         "relevance": 92,
         "depth": 88,
-        "heat": 85,
+        "heat": 78,
         "model": "deepseek-chat",
-        "processedAt": "2026-12-26T05:31:31.449Z"
+        "processedAt": "2026-12-27T05:20:54.178Z"
       },
       "score": 90,
       "scoreBreakdown": {
-        "engagement": null,
-        "authority": 89,
+        "engagement": 85,
+        "authority": 96,
         "depth": 88,
-        "heat": 85,
-        "freshness": 98,
+        "heat": 78,
+        "freshness": 99,
         "relevance": 92
       }
     },
@@ -952,7 +991,7 @@
         "authority": 89,
         "depth": 88,
         "heat": 90,
-        "freshness": 95,
+        "freshness": 92,
         "relevance": 95
       }
     },
@@ -991,8 +1030,47 @@
         "authority": 95,
         "depth": 82,
         "heat": 88,
-        "freshness": 90,
+        "freshness": 88,
         "relevance": 95
+      }
+    },
+    {
+      "id": "ed8bdd6e00ecdf14",
+      "sourceId": "the-zvi",
+      "sourceName": "Don't Worry About the Vase",
+      "author": "TheZvi",
+      "section": "blog",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "METR at Anthropic: The Control Report",
+      "link": "https://thezvi.wordpress.com/2026/12/25/metr-at-anthropic-the-control-report/",
+      "image": "https://substackcdn.com/image/fetch/$s_!8bcZ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1eabd99f-2880-4f03-acec-4f6333d0f983_1212x962.png",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-25T12:57:27.000Z",
+      "excerpt": "Anthropic let METR put embedded evaluators into Anthropic for over two months, from September 28 to December 11. They came back with two…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "METR 在 Anthropic 的控制评估报告",
+        "summaryZh": "METR 嵌入 Anthropic 两个多月，以近员工级权限和约1亿美元算力，评估模型失控部署、监控红队与破坏风险，揭示前沿实验室透明度与安全控制现状。",
+        "domain": "前沿趋势",
+        "relevance": 92,
+        "depth": 88,
+        "heat": 85,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-26T05:31:31.449Z"
+      },
+      "score": 89,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 89,
+        "depth": 88,
+        "heat": 85,
+        "freshness": 95,
+        "relevance": 92
       }
     },
     {
@@ -1007,8 +1085,8 @@
       "link": "https://www.youtube.com/shorts/Nm6s_3kwdZw",
       "image": "https://i.ytimg.com/vi/Nm6s_3kwdZw/hqdefault.jpg",
       "metrics": {
-        "views": 24812,
-        "likes": 410,
+        "views": 31300,
+        "likes": 494,
         "comments": null
       },
       "publishedAt": "2026-12-23T18:30:19.000Z",
@@ -1026,12 +1104,51 @@
       },
       "score": 89,
       "scoreBreakdown": {
-        "engagement": 84,
+        "engagement": 85,
         "authority": 96,
         "depth": 82,
         "heat": 90,
-        "freshness": 93,
+        "freshness": 90,
         "relevance": 95
+      }
+    },
+    {
+      "id": "be05c0b0880e2199",
+      "sourceId": "80000-hours-youtube",
+      "sourceName": "80,000 Hours",
+      "author": "80,000 Hours https://www.youtube.com/channel/UCafjal1QYJ3rb0Y9xZk1Ezg",
+      "section": "video",
+      "domain": "经济社会",
+      "lang": "en",
+      "title": "What 7 AI Whistleblowers Just Told a Court",
+      "link": "https://www.youtube.com/watch?v=6JWQHpYqIsc",
+      "image": "https://i.ytimg.com/vi/6JWQHpYqIsc/hqdefault.jpg",
+      "metrics": {
+        "views": 57774,
+        "likes": 1066,
+        "comments": null
+      },
+      "publishedAt": "2026-12-23T17:22:18.000Z",
+      "excerpt": "Seven former AI company staff have just described, under oath, what they saw inside frontier AI companies. Mrinank Sharma was earning…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "七名AI吹哨人向法庭陈述了什么",
+        "summaryZh": "七名前前沿AI公司员工宣誓作证，揭露安全承诺与部署现实的落差：Anthropic 在发布前八天修改安全政策，四州起诉九家AI公司过失危害公众。",
+        "domain": "经济社会",
+        "relevance": 88,
+        "depth": 82,
+        "heat": 90,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-26T05:31:31.449Z"
+      },
+      "score": 89,
+      "scoreBreakdown": {
+        "engagement": 90,
+        "authority": 90,
+        "depth": 82,
+        "heat": 90,
+        "freshness": 90,
+        "relevance": 88
       }
     },
     {
@@ -1069,85 +1186,7 @@
         "authority": 95,
         "depth": 78,
         "heat": 86,
-        "freshness": 90,
-        "relevance": 90
-      }
-    },
-    {
-      "id": "93405ec10ebb97ad",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI",
-      "author": "OpenAI",
-      "section": "article",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "link": "https://openai.com/index/openai-safety-cases-update",
-      "image": "",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-12-22T12:00:00.000Z",
-      "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "OpenAI 安全案例方法更新",
-        "summaryZh": "OpenAI 阐述如何用安全案例决定训练启动或暂停，评估对齐、遏制与监控，体现前沿 AI 治理的工程化思路。",
-        "domain": "前沿趋势",
-        "relevance": 92,
-        "depth": 82,
-        "heat": 75,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-23T05:43:25.120Z"
-      },
-      "score": 89,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 96,
-        "depth": 82,
-        "heat": 75,
-        "freshness": 89,
-        "relevance": 92
-      }
-    },
-    {
-      "id": "c05d3c65a6359d55",
-      "sourceId": "mit-tr-ai",
-      "sourceName": "MIT Technology Review",
-      "author": "Daniel Grushkin",
-      "section": "article",
-      "domain": "哲学思辨",
-      "lang": "en",
-      "title": "AI in science: 5 existential questions, answered",
-      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "excerpt": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "AI 进入科学：五个存在性问题的解答",
-        "summaryZh": "从自主科研机器人 Adam 到“科学之后”的设想，文章追问 AI 能否真正理解科学全局，以及人类研究者将如何被重塑。",
-        "domain": "哲学思辨",
-        "relevance": 90,
-        "depth": 86,
-        "heat": 78,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-23T05:43:29.239Z"
-      },
-      "score": 89,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 94,
-        "depth": 86,
-        "heat": 78,
-        "freshness": 89,
+        "freshness": 88,
         "relevance": 90
       }
     },
@@ -1186,7 +1225,7 @@
         "authority": 89,
         "depth": 92,
         "heat": 88,
-        "freshness": 87,
+        "freshness": 85,
         "relevance": 95
       }
     },
@@ -1202,8 +1241,8 @@
       "link": "https://www.youtube.com/shorts/CLvemZ1GMH8",
       "image": "https://i.ytimg.com/vi/CLvemZ1GMH8/hqdefault.jpg",
       "metrics": {
-        "views": 120058,
-        "likes": 2026,
+        "views": 122176,
+        "likes": 2055,
         "comments": null
       },
       "publishedAt": "2026-12-17T01:03:16.000Z",
@@ -1225,7 +1264,7 @@
         "authority": 96,
         "depth": 88,
         "heat": 80,
-        "freshness": 75,
+        "freshness": 73,
         "relevance": 92
       }
     },
@@ -1241,7 +1280,7 @@
       "link": "https://www.youtube.com/watch?v=GYrXuzZLoP4",
       "image": "https://i.ytimg.com/vi/GYrXuzZLoP4/hqdefault.jpg",
       "metrics": {
-        "views": 117527,
+        "views": 121971,
         "likes": 0,
         "comments": null
       },
@@ -1264,7 +1303,7 @@
         "authority": 90,
         "depth": 78,
         "heat": 85,
-        "freshness": 74,
+        "freshness": 72,
         "relevance": 90
       }
     },
@@ -1303,241 +1342,124 @@
         "authority": 96,
         "depth": 85,
         "heat": 80,
-        "freshness": 72,
+        "freshness": 70,
         "relevance": 90
       }
     },
     {
-      "id": "f2f5fb4f1ce892e8",
-      "sourceId": "a16z-youtube",
-      "sourceName": "a16z",
-      "author": "a16z https://www.youtube.com/channel/UC9cn0TuPq4dnbTY-CBsm8XA",
-      "section": "video",
-      "domain": "经济社会",
+      "id": "91ca22555fc24b64",
+      "sourceId": "exponential-view",
+      "sourceName": "Exponential View",
+      "author": "Azeem Azhar",
+      "section": "article",
+      "domain": "前沿趋势",
       "lang": "en",
-      "title": "Reid Hoffman on How AI Will Reach the Rest of the Economy",
-      "link": "https://www.youtube.com/watch?v=-UcrbIE1Mu0",
-      "image": "https://i.ytimg.com/vi/-UcrbIE1Mu0/hqdefault.jpg",
-      "metrics": {
-        "views": 86849,
-        "likes": 0,
-        "comments": null
-      },
-      "publishedAt": "2026-12-14T15:30:09.000Z",
-      "excerpt": "AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the transformation will…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "Reid Hoffman：AI 将如何渗透到整个经济",
-        "summaryZh": "Reid Hoffman 认为 AI 让编程与创业成本骤降，但经济转型将不均衡地到来；AI 原生公司需重构流程而非简单叠加工具，年轻人不应回避 AI。",
-        "domain": "经济社会",
-        "relevance": 93,
-        "depth": 85,
-        "heat": 82,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-15T19:17:37.432Z"
-      },
-      "score": 89,
-      "scoreBreakdown": {
-        "engagement": 99,
-        "authority": 90,
-        "depth": 85,
-        "heat": 82,
-        "freshness": 70,
-        "relevance": 93
-      }
-    },
-    {
-      "id": "6d7c470c3742a297",
-      "sourceId": "the-zvi",
-      "sourceName": "Don't Worry About the Vase",
-      "author": "TheZvi",
-      "section": "blog",
-      "domain": "哲学思辨",
-      "lang": "en",
-      "title": "How Not To Torture Minds",
-      "link": "https://thezvi.wordpress.com/2026/12/23/how-not-to-torture-minds/",
-      "image": "https://substackcdn.com/image/fetch/$s_!jo1W!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ea76985-f8c0-4983-b838-317902659efd_1672x941.png",
+      "title": "🔮 Why AI might reverse the science slowdown",
+      "link": "https://www.exponentialview.co/p/three-ways-ai-unjams-science",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/40EmXPFcoEk",
       "metrics": {
         "views": null,
         "likes": null,
-        "comments": 0
+        "comments": null
       },
-      "publishedAt": "2026-12-23T22:03:32.000Z",
-      "excerpt": "There are many debates going on about how to approach alignment, in various senses. Several of them came together the week before…",
+      "publishedAt": "2026-12-26T11:43:44.000Z",
+      "excerpt": "This post is part of a series created in partnership with Google , which gave our team access to the latest Gemini models. Google’s…",
       "ai": {
         "isRelevant": true,
-        "titleZh": "如何不折磨心智：AI对齐中的伦理与恐惧",
-        "summaryZh": "探讨AI对齐中是否应善待模型、如何实现可纠正性，以及对齐社区被恐惧驱动的文化，触及模型福利与训练伦理的深层争议。",
-        "domain": "哲学思辨",
-        "relevance": 92,
-        "depth": 88,
-        "heat": 78,
+        "titleZh": "AI为何可能逆转科学放缓趋势",
+        "summaryZh": "AI或成为科学发现的望远镜，帮助突破科学停滞的三种机制，但也警示其可能沦为盲信的“神谕”。",
+        "domain": "前沿趋势",
+        "relevance": 85,
+        "depth": 82,
+        "heat": 80,
         "model": "deepseek-chat",
-        "processedAt": "2026-12-24T05:46:13.506Z"
+        "processedAt": "2026-12-27T05:20:54.178Z"
       },
       "score": 88,
       "scoreBreakdown": {
         "engagement": null,
         "authority": 89,
-        "depth": 88,
-        "heat": 78,
-        "freshness": 93,
-        "relevance": 92
-      }
-    },
-    {
-      "id": "ad24d1c6eeaf8c28",
-      "sourceId": "astral-codex-ten",
-      "sourceName": "Astral Codex Ten",
-      "author": "Scott Alexander",
-      "section": "blog",
-      "domain": "哲学思辨",
-      "lang": "en",
-      "title": "The Hard Problem Of Consciousness Doesn’t Correlate With Anything",
-      "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/d676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-12-23T21:17:16.000Z",
-      "excerpt": "The “hard problem of consciousness” is how inert matter somehow becomes a conscious brain full of qualia and someoneness and moral value.…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "意识难问题与任何事物都不相关",
-        "summaryZh": "剖析意识难问题的哲学僵局：物质如何产生感受质，以及为何这一争论与实证研究脱节，对理解AI意识具有参照意义。",
-        "domain": "哲学思辨",
-        "relevance": 85,
-        "depth": 90,
-        "heat": 65,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-24T05:46:13.506Z"
-      },
-      "score": 88,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 92,
-        "depth": 90,
-        "heat": 65,
-        "freshness": 93,
+        "depth": 82,
+        "heat": 80,
+        "freshness": 98,
         "relevance": 85
       }
     },
     {
-      "id": "be05c0b0880e2199",
-      "sourceId": "80000-hours-youtube",
-      "sourceName": "80,000 Hours",
-      "author": "80,000 Hours https://www.youtube.com/channel/UCafjal1QYJ3rb0Y9xZk1Ezg",
-      "section": "video",
-      "domain": "经济社会",
-      "lang": "en",
-      "title": "What 7 AI Whistleblowers Just Told a Court",
-      "link": "https://www.youtube.com/watch?v=6JWQHpYqIsc",
-      "image": "https://i.ytimg.com/vi/6JWQHpYqIsc/hqdefault.jpg",
-      "metrics": {
-        "views": 43508,
-        "likes": 798,
-        "comments": null
-      },
-      "publishedAt": "2026-12-23T17:22:18.000Z",
-      "excerpt": "Seven former AI company staff have just described, under oath, what they saw inside frontier AI companies. Mrinank Sharma was earning…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "七名AI吹哨人向法庭陈述了什么",
-        "summaryZh": "七名前前沿AI公司员工宣誓作证，揭露安全承诺与部署现实的落差：Anthropic 在发布前八天修改安全政策，四州起诉九家AI公司过失危害公众。",
-        "domain": "经济社会",
-        "relevance": 88,
-        "depth": 82,
-        "heat": 90,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-26T05:31:31.449Z"
-      },
-      "score": 88,
-      "scoreBreakdown": {
-        "engagement": 88,
-        "authority": 90,
-        "depth": 82,
-        "heat": 90,
-        "freshness": 92,
-        "relevance": 88
-      }
-    },
-    {
-      "id": "51fbcd958e11b10f",
-      "sourceId": "the-zvi",
-      "sourceName": "Don't Worry About the Vase",
-      "author": "TheZvi",
-      "section": "blog",
+      "id": "93405ec10ebb97ad",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI",
+      "author": "OpenAI",
+      "section": "article",
       "domain": "前沿趋势",
       "lang": "en",
-      "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
-      "link": "https://thezvi.wordpress.com/2026/12/22/claude-opus-5-6-and-sonnet-5-6-the-system-card/",
-      "image": "https://substackcdn.com/image/fetch/$s_!joAc!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12f8caf4-8e13-4081-9015-29b902f61287_1456x819.webp",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "image": "",
       "metrics": {
         "views": null,
         "likes": null,
-        "comments": 0
+        "comments": null
       },
-      "publishedAt": "2026-12-22T21:29:23.000Z",
-      "excerpt": "From the makers of Opus 5.5, Fable 5.2 and Model 7 , Anthropic is proud to present Opus 5.6 , formerly known as Model 6, alongside Sonnet…",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and…",
       "ai": {
         "isRelevant": true,
-        "titleZh": "Claude Opus 5.6 与 Sonnet 5.6：系统卡解读",
-        "summaryZh": "Anthropic 发布 Opus 5.6 与 Sonnet 5.6，宣称能力领先，并新增生物、密码学与 AI 预训练风险防护，首次触及风险阈值 CB-2。",
+        "titleZh": "OpenAI 安全案例方法更新",
+        "summaryZh": "OpenAI 阐述如何用安全案例决定训练启动或暂停，评估对齐、遏制与监控，体现前沿 AI 治理的工程化思路。",
         "domain": "前沿趋势",
-        "relevance": 95,
-        "depth": 80,
-        "heat": 90,
+        "relevance": 92,
+        "depth": 82,
+        "heat": 75,
         "model": "deepseek-chat",
         "processedAt": "2026-12-23T05:43:25.120Z"
       },
       "score": 88,
       "scoreBreakdown": {
         "engagement": null,
-        "authority": 89,
-        "depth": 80,
-        "heat": 90,
-        "freshness": 90,
-        "relevance": 95
+        "authority": 96,
+        "depth": 82,
+        "heat": 75,
+        "freshness": 86,
+        "relevance": 92
       }
     },
     {
-      "id": "feb65079213caaaf",
-      "sourceId": "one-useful-thing",
-      "sourceName": "One Useful Thing",
-      "author": "Ethan Mollick",
-      "section": "blog",
-      "domain": "前沿趋势",
+      "id": "c05d3c65a6359d55",
+      "sourceId": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "author": "Daniel Grushkin",
+      "section": "article",
+      "domain": "哲学思辨",
       "lang": "en",
-      "title": "Machines I Built in My Sleep",
-      "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
-      "image": "https://substackcdn.com/image/fetch/$s_!5I6v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg",
+      "title": "AI in science: 5 existential questions, answered",
+      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
       "metrics": {
         "views": null,
         "likes": null,
         "comments": null
       },
-      "publishedAt": "2026-12-21T19:38:51.000Z",
-      "excerpt": "A couple days ago, I recorded a bad cellphone video of me typing on a countertop, with no actual keyboard, just the bare surface under my…",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "excerpt": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had…",
       "ai": {
         "isRelevant": true,
-        "titleZh": "我在睡梦中建造的机器",
-        "summaryZh": "GPT-6.3 Astra能从无键盘视频中推断打字内容并自动添加动画，展现AI在目标实现中日益增强的自主判断力，同时揭示监控风险与能力指数级跃升。",
-        "domain": "前沿趋势",
+        "titleZh": "AI 进入科学：五个存在性问题的解答",
+        "summaryZh": "从自主科研机器人 Adam 到“科学之后”的设想，文章追问 AI 能否真正理解科学全局，以及人类研究者将如何被重塑。",
+        "domain": "哲学思辨",
         "relevance": 90,
-        "depth": 80,
-        "heat": 85,
+        "depth": 86,
+        "heat": 78,
         "model": "deepseek-chat",
-        "processedAt": "2026-12-22T06:23:16.136Z"
+        "processedAt": "2026-12-23T05:43:29.239Z"
       },
       "score": 88,
       "scoreBreakdown": {
         "engagement": null,
-        "authority": 93,
-        "depth": 80,
-        "heat": 85,
-        "freshness": 87,
+        "authority": 94,
+        "depth": 86,
+        "heat": 78,
+        "freshness": 86,
         "relevance": 90
       }
     },
@@ -1576,7 +1498,7 @@
         "authority": 94,
         "depth": 82,
         "heat": 80,
-        "freshness": 87,
+        "freshness": 84,
         "relevance": 88
       }
     },
@@ -1615,46 +1537,7 @@
         "authority": 96,
         "depth": 80,
         "heat": 78,
-        "freshness": 86,
-        "relevance": 92
-      }
-    },
-    {
-      "id": "589499c94e94896e",
-      "sourceId": "stratechery",
-      "sourceName": "Stratechery",
-      "author": "Ben Thompson",
-      "section": "article",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
-      "link": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
-      "image": "",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-12-17T11:00:00.000Z",
-      "excerpt": "Listen to this post: Good morning, This week’s Stratechery Interview is with Amazon CEO Andy Jassy . Jassy joined Amazon three weeks before…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "亚马逊CEO安迪·贾西访谈：AI投资与代理式商务",
-        "summaryZh": "贾西详述亚马逊为何将AI视为史上最大机遇，并围绕Anthropic合作与代理式商务展开辩论，揭示巨头在算力基建与商业入口上的战略押注。",
-        "domain": "前沿趋势",
-        "relevance": 92,
-        "depth": 85,
-        "heat": 88,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-18T04:56:27.251Z"
-      },
-      "score": 88,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 94,
-        "depth": 85,
-        "heat": 88,
-        "freshness": 76,
+        "freshness": 83,
         "relevance": 92
       }
     },
@@ -1670,8 +1553,8 @@
       "link": "https://www.youtube.com/watch?v=S-wANWKwqa0",
       "image": "https://i.ytimg.com/vi/S-wANWKwqa0/hqdefault.jpg",
       "metrics": {
-        "views": 96883,
-        "likes": 1228,
+        "views": 98697,
+        "likes": 1250,
         "comments": null
       },
       "publishedAt": "2026-12-16T17:50:38.000Z",
@@ -1693,7 +1576,7 @@
         "authority": 90,
         "depth": 90,
         "heat": 88,
-        "freshness": 74,
+        "freshness": 72,
         "relevance": 96
       }
     },
@@ -1732,8 +1615,47 @@
         "authority": 95,
         "depth": 90,
         "heat": 85,
-        "freshness": 73,
+        "freshness": 70,
         "relevance": 95
+      }
+    },
+    {
+      "id": "f2f5fb4f1ce892e8",
+      "sourceId": "a16z-youtube",
+      "sourceName": "a16z",
+      "author": "a16z https://www.youtube.com/channel/UC9cn0TuPq4dnbTY-CBsm8XA",
+      "section": "video",
+      "domain": "经济社会",
+      "lang": "en",
+      "title": "Reid Hoffman on How AI Will Reach the Rest of the Economy",
+      "link": "https://www.youtube.com/watch?v=-UcrbIE1Mu0",
+      "image": "https://i.ytimg.com/vi/-UcrbIE1Mu0/hqdefault.jpg",
+      "metrics": {
+        "views": 86849,
+        "likes": 0,
+        "comments": null
+      },
+      "publishedAt": "2026-12-14T15:30:09.000Z",
+      "excerpt": "AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the transformation will…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "Reid Hoffman：AI 将如何渗透到整个经济",
+        "summaryZh": "Reid Hoffman 认为 AI 让编程与创业成本骤降，但经济转型将不均衡地到来；AI 原生公司需重构流程而非简单叠加工具，年轻人不应回避 AI。",
+        "domain": "经济社会",
+        "relevance": 93,
+        "depth": 85,
+        "heat": 82,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-15T19:17:37.432Z"
+      },
+      "score": 88,
+      "scoreBreakdown": {
+        "engagement": 99,
+        "authority": 90,
+        "depth": 85,
+        "heat": 82,
+        "freshness": 68,
+        "relevance": 93
       }
     },
     {
@@ -1771,125 +1693,164 @@
         "authority": 96,
         "depth": 90,
         "heat": 88,
-        "freshness": 69,
+        "freshness": 67,
         "relevance": 95
       }
     },
     {
-      "id": "4950ae1f6d78bd56",
-      "sourceId": "a16z-youtube",
-      "sourceName": "a16z",
-      "author": "a16z https://www.youtube.com/channel/UC9cn0TuPq4dnbTY-CBsm8XA",
+      "id": "dd540c975fb28038",
+      "sourceId": "mlst-youtube",
+      "sourceName": "Machine Learning Street Talk",
+      "author": "Machine Learning Street Talk https://www.youtube.com/channel/UCMLtBahI5DMrt0NPvDSoIRQ",
       "section": "video",
-      "domain": "经济社会",
+      "domain": "哲学思辨",
       "lang": "en",
-      "title": "The Two Things That Changed in AI This Year",
-      "link": "https://www.youtube.com/watch?v=RN0RgOeBXNE",
-      "image": "https://i.ytimg.com/vi/RN0RgOeBXNE/hqdefault.jpg",
+      "title": "Chomsky's Mentee on Language and AI — Yosef Grodzinsky",
+      "link": "https://www.youtube.com/watch?v=gNyceR67wOg",
+      "image": "https://i.ytimg.com/vi/gNyceR67wOg/hqdefault.jpg",
       "metrics": {
-        "views": 85220,
-        "likes": 0,
+        "views": 24804,
+        "likes": 309,
         "comments": null
       },
-      "publishedAt": "2026-12-11T15:30:33.000Z",
-      "excerpt": "AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky argue that the gap…",
+      "publishedAt": "2026-12-24T17:45:02.000Z",
+      "excerpt": "ChatGPT can produce fluent language. Does it understand any of it? I took that question to Prof. Yosef Grodzinsky, one of the founders of…",
       "ai": {
         "isRelevant": true,
-        "titleZh": "今年AI发生的两件大事",
-        "summaryZh": "Benedict Evans与Steven Sinofsky指出AI采用广而浅，智能体编程与资本支出是今年两大变化，下一波机会在领域专用应用。",
-        "domain": "经济社会",
-        "relevance": 94,
-        "depth": 82,
-        "heat": 88,
+        "titleZh": "乔姆斯基门生谈语言与AI：Yosef Grodzinsky",
+        "summaryZh": "神经语言学创始人之一 Grodzinsky 追问：ChatGPT 流畅生成语言是否意味着理解？从脑组织与超算尺度探讨机器建模语言与仅表演语言的本质区别。",
+        "domain": "哲学思辨",
+        "relevance": 90,
+        "depth": 92,
+        "heat": 78,
         "model": "deepseek-chat",
-        "processedAt": "2026-12-12T14:32:27.456Z"
+        "processedAt": "2026-12-26T05:31:31.449Z"
       },
-      "score": 88,
+      "score": 87,
       "scoreBreakdown": {
-        "engagement": 99,
-        "authority": 90,
-        "depth": 82,
-        "heat": 88,
-        "freshness": 63,
-        "relevance": 94
+        "engagement": 83,
+        "authority": 88,
+        "depth": 92,
+        "heat": 78,
+        "freshness": 93,
+        "relevance": 90
       }
     },
     {
-      "id": "794f75dc4dd1feec",
-      "sourceId": "deepmind-blog",
-      "sourceName": "Google DeepMind",
-      "author": "Google DeepMind",
-      "section": "article",
-      "domain": "前沿趋势",
+      "id": "6d7c470c3742a297",
+      "sourceId": "the-zvi",
+      "sourceName": "Don't Worry About the Vase",
+      "author": "TheZvi",
+      "section": "blog",
+      "domain": "哲学思辨",
       "lang": "en",
-      "title": "Bringing real-time security oversight to AI agents",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
+      "title": "How Not To Torture Minds",
+      "link": "https://thezvi.wordpress.com/2026/12/23/how-not-to-torture-minds/",
+      "image": "https://substackcdn.com/image/fetch/$s_!jo1W!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ea76985-f8c0-4983-b838-317902659efd_1672x941.png",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-23T22:03:32.000Z",
+      "excerpt": "There are many debates going on about how to approach alignment, in various senses. Several of them came together the week before…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "如何不折磨心智：AI对齐中的伦理与恐惧",
+        "summaryZh": "探讨AI对齐中是否应善待模型、如何实现可纠正性，以及对齐社区被恐惧驱动的文化，触及模型福利与训练伦理的深层争议。",
+        "domain": "哲学思辨",
+        "relevance": 92,
+        "depth": 88,
+        "heat": 78,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-24T05:46:13.506Z"
+      },
+      "score": 87,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 89,
+        "depth": 88,
+        "heat": 78,
+        "freshness": 90,
+        "relevance": 92
+      }
+    },
+    {
+      "id": "ad24d1c6eeaf8c28",
+      "sourceId": "astral-codex-ten",
+      "sourceName": "Astral Codex Ten",
+      "author": "Scott Alexander",
+      "section": "blog",
+      "domain": "哲学思辨",
+      "lang": "en",
+      "title": "The Hard Problem Of Consciousness Doesn’t Correlate With Anything",
+      "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/d676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
       "metrics": {
         "views": null,
         "likes": null,
         "comments": null
       },
-      "publishedAt": "2026-12-22T14:02:46.000Z",
-      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "publishedAt": "2026-12-23T21:17:16.000Z",
+      "excerpt": "The “hard problem of consciousness” is how inert matter somehow becomes a conscious brain full of qualia and someoneness and moral value.…",
       "ai": {
         "isRelevant": true,
-        "titleZh": "为 AI 智能体引入实时安全监督",
-        "summaryZh": "Google DeepMind 评估内置安全监督智能体，探索对自主 AI 智能体进行实时监控与风险干预的早期实践。",
+        "titleZh": "意识难问题与任何事物都不相关",
+        "summaryZh": "剖析意识难问题的哲学僵局：物质如何产生感受质，以及为何这一争论与实证研究脱节，对理解AI意识具有参照意义。",
+        "domain": "哲学思辨",
+        "relevance": 85,
+        "depth": 90,
+        "heat": 65,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-24T05:46:13.506Z"
+      },
+      "score": 87,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 92,
+        "depth": 90,
+        "heat": 65,
+        "freshness": 90,
+        "relevance": 85
+      }
+    },
+    {
+      "id": "51fbcd958e11b10f",
+      "sourceId": "the-zvi",
+      "sourceName": "Don't Worry About the Vase",
+      "author": "TheZvi",
+      "section": "blog",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+      "link": "https://thezvi.wordpress.com/2026/12/22/claude-opus-5-6-and-sonnet-5-6-the-system-card/",
+      "image": "https://substackcdn.com/image/fetch/$s_!joAc!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12f8caf4-8e13-4081-9015-29b902f61287_1456x819.webp",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-22T21:29:23.000Z",
+      "excerpt": "From the makers of Opus 5.5, Fable 5.2 and Model 7 , Anthropic is proud to present Opus 5.6 , formerly known as Model 6, alongside Sonnet…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "Claude Opus 5.6 与 Sonnet 5.6：系统卡解读",
+        "summaryZh": "Anthropic 发布 Opus 5.6 与 Sonnet 5.6，宣称能力领先，并新增生物、密码学与 AI 预训练风险防护，首次触及风险阈值 CB-2。",
         "domain": "前沿趋势",
-        "relevance": 90,
-        "depth": 75,
-        "heat": 72,
+        "relevance": 95,
+        "depth": 80,
+        "heat": 90,
         "model": "deepseek-chat",
         "processedAt": "2026-12-23T05:43:25.120Z"
       },
       "score": 87,
       "scoreBreakdown": {
         "engagement": null,
-        "authority": 96,
-        "depth": 75,
-        "heat": 72,
-        "freshness": 89,
-        "relevance": 90
-      }
-    },
-    {
-      "id": "362142f32b0e70dd",
-      "sourceId": "dwarkesh-youtube",
-      "sourceName": "Dwarkesh Patel",
-      "author": "Dwarkesh Patel https://www.youtube.com/channel/UCXl4i9dYBrFOabk0xGmbkRA",
-      "section": "video",
-      "domain": "哲学思辨",
-      "lang": "en",
-      "title": "A 2018 Warning About AI That Came True",
-      "link": "https://www.youtube.com/shorts/3nAJje4NWtI",
-      "image": "https://i.ytimg.com/vi/3nAJje4NWtI/hqdefault.jpg",
-      "metrics": {
-        "views": 45401,
-        "likes": 930,
-        "comments": null
-      },
-      "publishedAt": "2026-12-22T01:19:50.000Z",
-      "excerpt": "",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "2018年一则关于AI的警告已成真",
-        "summaryZh": "回顾2018年对AI风险的预警，审视其如何被后续发展印证，凸显技术趋势预判与治理反思的紧迫性。",
-        "domain": "哲学思辨",
-        "relevance": 80,
-        "depth": 75,
-        "heat": 70,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-24T05:46:22.220Z"
-      },
-      "score": 87,
-      "scoreBreakdown": {
-        "engagement": 89,
-        "authority": 96,
-        "depth": 75,
-        "heat": 70,
-        "freshness": 88,
-        "relevance": 80
+        "authority": 89,
+        "depth": 80,
+        "heat": 90,
+        "freshness": 87,
+        "relevance": 95
       }
     },
     {
@@ -1927,281 +1888,47 @@
         "authority": 95,
         "depth": 70,
         "heat": 85,
-        "freshness": 88,
-        "relevance": 90
-      }
-    },
-    {
-      "id": "b8dc880f0258ca40",
-      "sourceId": "epoch-ai",
-      "sourceName": "Epoch AI",
-      "author": "Avery Yen",
-      "section": "article",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "Frontier AI performance arrives in laptop-sized open models approximately 11 months later",
-      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "image": "",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "excerpt": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "前沿 AI 能力约 11 个月后进入笔记本级开源模型",
-        "summaryZh": "Epoch 能力指数显示，40B 参数以下开源权重模型平均滞后约 11.2 个月追平前沿能力，揭示能力扩散的稳定节奏。",
-        "domain": "前沿趋势",
-        "relevance": 92,
-        "depth": 72,
-        "heat": 80,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-23T05:43:29.239Z"
-      },
-      "score": 87,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 95,
-        "depth": 72,
-        "heat": 80,
-        "freshness": 88,
-        "relevance": 92
-      }
-    },
-    {
-      "id": "382b70215838c7fd",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI",
-      "author": "OpenAI",
-      "section": "article",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "image": "",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型",
-        "summaryZh": "GPT-6.2 Cyber 面向漏洞研究与二进制逆向工程，通过 Daybreak Red 早期开放，标志 AI 在网络安全攻防领域的专用化进展。",
-        "domain": "前沿趋势",
-        "relevance": 90,
-        "depth": 72,
-        "heat": 82,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-22T06:23:20.961Z"
-      },
-      "score": 87,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 96,
-        "depth": 72,
-        "heat": 82,
         "freshness": 85,
         "relevance": 90
       }
     },
     {
-      "id": "aff39a000ac233ee",
-      "sourceId": "the-zvi",
-      "sourceName": "Don't Worry About the Vase",
-      "author": "TheZvi",
+      "id": "feb65079213caaaf",
+      "sourceId": "one-useful-thing",
+      "sourceName": "One Useful Thing",
+      "author": "Ethan Mollick",
       "section": "blog",
-      "domain": "哲学思辨",
-      "lang": "en",
-      "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
-      "link": "https://thezvi.wordpress.com/2026/12/20/lack-of-observed-active-damage-from-ai-misalignment-is-not-evidence-of-lower-future-risk-from-misalignment/",
-      "image": "https://substackcdn.com/image/fetch/$s_!cFXM!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F97a5a91c-3eb5-4fe4-a6d3-2ff2c012e4e9_1083x636.png",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": 0
-      },
-      "publishedAt": "2026-12-20T13:50:02.000Z",
-      "excerpt": "Let me state the general problem first, then move to the specific challenge. Periodically we get arguments of the form ‘you predicted…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "未观察到 AI 错位造成的实际损害，并不能证明未来错位风险更低",
-        "summaryZh": "文章反驳“当前 AI 未造成明显损害，故未来超级智能错位风险低”的论证，指出这种推断混淆了能力阶段与风险条件。",
-        "domain": "哲学思辨",
-        "relevance": 95,
-        "depth": 90,
-        "heat": 78,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-21T05:05:19.697Z"
-      },
-      "score": 87,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 89,
-        "depth": 90,
-        "heat": 78,
-        "freshness": 84,
-        "relevance": 95
-      }
-    },
-    {
-      "id": "11ccca40f4d2cbcc",
-      "sourceId": "the-zvi",
-      "sourceName": "Don't Worry About the Vase",
-      "author": "TheZvi",
-      "section": "blog",
-      "domain": "哲学思辨",
-      "lang": "en",
-      "title": "Trying to Avoid RSI and Misalignment",
-      "link": "https://thezvi.wordpress.com/2026/12/19/trying-to-avoid-rsi-and-misalignment/",
-      "image": "https://substackcdn.com/image/fetch/$s_!ovQP!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22faf688-b1d9-43f0-ab1f-d30f28b895ae_884x671.png",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": 0
-      },
-      "publishedAt": "2026-12-19T15:49:32.000Z",
-      "excerpt": "OpenAI Head of Alignment Kai Chen has now come out with a new official statement that they are not pursuing ‘full recursive…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "试图避免递归自我改进与目标错位",
-        "summaryZh": "OpenAI 对齐负责人声明不追求完全递归自我改进，但作者质疑此类表态能否真正阻止失控风险，并梳理本周错位与加速相关事件。",
-        "domain": "哲学思辨",
-        "relevance": 95,
-        "depth": 88,
-        "heat": 85,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-20T04:38:22.186Z"
-      },
-      "score": 87,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 89,
-        "depth": 88,
-        "heat": 85,
-        "freshness": 81,
-        "relevance": 95
-      }
-    },
-    {
-      "id": "778bf7870c9b95b7",
-      "sourceId": "interconnects",
-      "sourceName": "Interconnects",
-      "author": "Nathan Lambert",
-      "section": "blog",
-      "domain": "经济社会",
-      "lang": "en",
-      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
-      "link": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/fb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-12-19T14:24:43.000Z",
-      "excerpt": "Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "Anthropic 对开放科学的护栏将迅速加剧 AI 风险",
-        "summaryZh": "Anthropic 扩大对 AI 研究的安全限制，作者批评其“只有我们可信”的狭隘安全观，认为这会阻碍知识扩散并反而推高 AI 风险。",
-        "domain": "经济社会",
-        "relevance": 92,
-        "depth": 86,
-        "heat": 80,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-20T04:38:22.186Z"
-      },
-      "score": 87,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 92,
-        "depth": 86,
-        "heat": 80,
-        "freshness": 81,
-        "relevance": 92
-      }
-    },
-    {
-      "id": "ffbb6520e1dd1756",
-      "sourceId": "a16z-youtube",
-      "sourceName": "a16z",
-      "author": "a16z https://www.youtube.com/channel/UC9cn0TuPq4dnbTY-CBsm8XA",
-      "section": "video",
-      "domain": "经济社会",
-      "lang": "en",
-      "title": "Blue Owl’s CEO on Where the Trillions to Build AI Will Come From",
-      "link": "https://www.youtube.com/watch?v=TBuAG_EuwH4",
-      "image": "https://i.ytimg.com/vi/TBuAG_EuwH4/hqdefault.jpg",
-      "metrics": {
-        "views": 34227,
-        "likes": 0,
-        "comments": null
-      },
-      "publishedAt": "2026-12-18T15:30:34.000Z",
-      "excerpt": "AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions of dollars. a16z’s…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "Blue Owl如何从放贷转向与Meta共建数据中心",
-        "summaryZh": "AI基础设施融资正成为万亿美元级问题，私募资本与硅谷在数据中心建设上加速融合。",
-        "domain": "经济社会",
-        "relevance": 90,
-        "depth": 78,
-        "heat": 82,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-19T04:48:48.383Z"
-      },
-      "score": 87,
-      "scoreBreakdown": {
-        "engagement": 93,
-        "authority": 90,
-        "depth": 78,
-        "heat": 82,
-        "freshness": 79,
-        "relevance": 90
-      }
-    },
-    {
-      "id": "4c8c808569d95487",
-      "sourceId": "epoch-ai",
-      "sourceName": "Epoch AI",
-      "author": "Samuel Prieto",
-      "section": "article",
       "domain": "前沿趋势",
       "lang": "en",
-      "title": "Evidence of distillation in AI models' outputs",
-      "link": "https://epoch.ai/publications/evidence-of-distillation",
-      "image": "",
+      "title": "Machines I Built in My Sleep",
+      "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "image": "https://substackcdn.com/image/fetch/$s_!5I6v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg",
       "metrics": {
         "views": null,
         "likes": null,
         "comments": null
       },
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "excerpt": "Across 131 models, Kimi K3 and GLM-5.3 write most like Claude Fable 5, while ByteDance models resemble only each other in writing.",
+      "publishedAt": "2026-12-21T19:38:51.000Z",
+      "excerpt": "A couple days ago, I recorded a bad cellphone video of me typing on a countertop, with no actual keyboard, just the bare surface under my…",
       "ai": {
         "isRelevant": true,
-        "titleZh": "AI 模型输出中的蒸馏证据",
-        "summaryZh": "对 131 个模型的写作风格分析显示，Kimi K3 与 GLM-5.3 最像 Claude Fable 5，而字节模型仅彼此相似，提示模型蒸馏痕迹。",
+        "titleZh": "我在睡梦中建造的机器",
+        "summaryZh": "GPT-6.3 Astra能从无键盘视频中推断打字内容并自动添加动画，展现AI在目标实现中日益增强的自主判断力，同时揭示监控风险与能力指数级跃升。",
         "domain": "前沿趋势",
-        "relevance": 88,
-        "depth": 82,
-        "heat": 80,
+        "relevance": 90,
+        "depth": 80,
+        "heat": 85,
         "model": "deepseek-chat",
-        "processedAt": "2026-12-19T04:48:51.282Z"
+        "processedAt": "2026-12-22T06:23:16.136Z"
       },
       "score": 87,
       "scoreBreakdown": {
         "engagement": null,
-        "authority": 95,
-        "depth": 82,
-        "heat": 80,
-        "freshness": 77,
-        "relevance": 88
+        "authority": 93,
+        "depth": 80,
+        "heat": 85,
+        "freshness": 84,
+        "relevance": 90
       }
     },
     {
@@ -2216,8 +1943,8 @@
       "link": "https://www.youtube.com/watch?v=mWmSEsssR9Y",
       "image": "https://i.ytimg.com/vi/mWmSEsssR9Y/hqdefault.jpg",
       "metrics": {
-        "views": 46773,
-        "likes": 512,
+        "views": 48098,
+        "likes": 528,
         "comments": null
       },
       "publishedAt": "2026-12-17T11:00:15.000Z",
@@ -2239,8 +1966,47 @@
         "authority": 93,
         "depth": 88,
         "heat": 90,
-        "freshness": 76,
+        "freshness": 74,
         "relevance": 96
+      }
+    },
+    {
+      "id": "589499c94e94896e",
+      "sourceId": "stratechery",
+      "sourceName": "Stratechery",
+      "author": "Ben Thompson",
+      "section": "article",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+      "link": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+      "image": "",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-12-17T11:00:00.000Z",
+      "excerpt": "Listen to this post: Good morning, This week’s Stratechery Interview is with Amazon CEO Andy Jassy . Jassy joined Amazon three weeks before…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "亚马逊CEO安迪·贾西访谈：AI投资与代理式商务",
+        "summaryZh": "贾西详述亚马逊为何将AI视为史上最大机遇，并围绕Anthropic合作与代理式商务展开辩论，揭示巨头在算力基建与商业入口上的战略押注。",
+        "domain": "前沿趋势",
+        "relevance": 92,
+        "depth": 85,
+        "heat": 88,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-18T04:56:27.251Z"
+      },
+      "score": 87,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 94,
+        "depth": 85,
+        "heat": 88,
+        "freshness": 74,
+        "relevance": 92
       }
     },
     {
@@ -2278,7 +2044,7 @@
         "authority": 94,
         "depth": 82,
         "heat": 90,
-        "freshness": 76,
+        "freshness": 74,
         "relevance": 95
       }
     },
@@ -2294,7 +2060,7 @@
       "link": "https://www.youtube.com/watch?v=1VSE7szTivg",
       "image": "https://i.ytimg.com/vi/1VSE7szTivg/hqdefault.jpg",
       "metrics": {
-        "views": 28247,
+        "views": 28902,
         "likes": 0,
         "comments": null
       },
@@ -2317,7 +2083,7 @@
         "authority": 90,
         "depth": 86,
         "heat": 88,
-        "freshness": 72,
+        "freshness": 70,
         "relevance": 92
       }
     },
@@ -2356,8 +2122,47 @@
         "authority": 93,
         "depth": 88,
         "heat": 90,
-        "freshness": 70,
+        "freshness": 68,
         "relevance": 95
+      }
+    },
+    {
+      "id": "4950ae1f6d78bd56",
+      "sourceId": "a16z-youtube",
+      "sourceName": "a16z",
+      "author": "a16z https://www.youtube.com/channel/UC9cn0TuPq4dnbTY-CBsm8XA",
+      "section": "video",
+      "domain": "经济社会",
+      "lang": "en",
+      "title": "The Two Things That Changed in AI This Year",
+      "link": "https://www.youtube.com/watch?v=RN0RgOeBXNE",
+      "image": "https://i.ytimg.com/vi/RN0RgOeBXNE/hqdefault.jpg",
+      "metrics": {
+        "views": 85220,
+        "likes": 0,
+        "comments": null
+      },
+      "publishedAt": "2026-12-11T15:30:33.000Z",
+      "excerpt": "AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky argue that the gap…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "今年AI发生的两件大事",
+        "summaryZh": "Benedict Evans与Steven Sinofsky指出AI采用广而浅，智能体编程与资本支出是今年两大变化，下一波机会在领域专用应用。",
+        "domain": "经济社会",
+        "relevance": 94,
+        "depth": 82,
+        "heat": 88,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-12T14:32:27.456Z"
+      },
+      "score": 87,
+      "scoreBreakdown": {
+        "engagement": 99,
+        "authority": 90,
+        "depth": 82,
+        "heat": 88,
+        "freshness": 61,
+        "relevance": 94
       }
     },
     {
@@ -2395,7 +2200,7 @@
         "authority": 90,
         "depth": 90,
         "heat": 85,
-        "freshness": 61,
+        "freshness": 60,
         "relevance": 95
       }
     },
@@ -2434,7 +2239,7 @@
         "authority": 96,
         "depth": 85,
         "heat": 90,
-        "freshness": 56,
+        "freshness": 55,
         "relevance": 95
       }
     },
@@ -2473,7 +2278,7 @@
         "authority": 90,
         "depth": 85,
         "heat": 90,
-        "freshness": 54,
+        "freshness": 53,
         "relevance": 95
       }
     },
@@ -2489,8 +2294,8 @@
       "link": "https://www.youtube.com/watch?v=69lmLakvDdE",
       "image": "https://i.ytimg.com/vi/69lmLakvDdE/hqdefault.jpg",
       "metrics": {
-        "views": 1441958,
-        "likes": 11681,
+        "views": 1457356,
+        "likes": 11782,
         "comments": null
       },
       "publishedAt": "2026-12-01T20:53:53.000Z",
@@ -2512,7 +2317,7 @@
         "authority": 91,
         "depth": 90,
         "heat": 88,
-        "freshness": 47,
+        "freshness": 45,
         "relevance": 95
       }
     },
@@ -2550,47 +2355,125 @@
         "authority": 96,
         "depth": 90,
         "heat": 88,
-        "freshness": 41,
+        "freshness": 40,
         "relevance": 95
       }
     },
     {
-      "id": "dd540c975fb28038",
-      "sourceId": "mlst-youtube",
-      "sourceName": "Machine Learning Street Talk",
-      "author": "Machine Learning Street Talk https://www.youtube.com/channel/UCMLtBahI5DMrt0NPvDSoIRQ",
-      "section": "video",
-      "domain": "哲学思辨",
+      "id": "794f75dc4dd1feec",
+      "sourceId": "deepmind-blog",
+      "sourceName": "Google DeepMind",
+      "author": "Google DeepMind",
+      "section": "article",
+      "domain": "前沿趋势",
       "lang": "en",
-      "title": "Chomsky's Mentee on Language and AI — Yosef Grodzinsky",
-      "link": "https://www.youtube.com/watch?v=gNyceR67wOg",
-      "image": "https://i.ytimg.com/vi/gNyceR67wOg/hqdefault.jpg",
+      "title": "Bringing real-time security oversight to AI agents",
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
       "metrics": {
-        "views": 19906,
-        "likes": 245,
+        "views": null,
+        "likes": null,
         "comments": null
       },
-      "publishedAt": "2026-12-24T17:45:02.000Z",
-      "excerpt": "ChatGPT can produce fluent language. Does it understand any of it? I took that question to Prof. Yosef Grodzinsky, one of the founders of…",
+      "publishedAt": "2026-12-22T14:02:46.000Z",
+      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "ai": {
         "isRelevant": true,
-        "titleZh": "乔姆斯基门生谈语言与AI：Yosef Grodzinsky",
-        "summaryZh": "神经语言学创始人之一 Grodzinsky 追问：ChatGPT 流畅生成语言是否意味着理解？从脑组织与超算尺度探讨机器建模语言与仅表演语言的本质区别。",
-        "domain": "哲学思辨",
+        "titleZh": "为 AI 智能体引入实时安全监督",
+        "summaryZh": "Google DeepMind 评估内置安全监督智能体，探索对自主 AI 智能体进行实时监控与风险干预的早期实践。",
+        "domain": "前沿趋势",
         "relevance": 90,
-        "depth": 92,
-        "heat": 78,
+        "depth": 75,
+        "heat": 72,
         "model": "deepseek-chat",
-        "processedAt": "2026-12-26T05:31:31.449Z"
+        "processedAt": "2026-12-23T05:43:25.120Z"
       },
       "score": 86,
       "scoreBreakdown": {
-        "engagement": 81,
-        "authority": 88,
-        "depth": 92,
-        "heat": 78,
-        "freshness": 95,
+        "engagement": null,
+        "authority": 96,
+        "depth": 75,
+        "heat": 72,
+        "freshness": 87,
         "relevance": 90
+      }
+    },
+    {
+      "id": "362142f32b0e70dd",
+      "sourceId": "dwarkesh-youtube",
+      "sourceName": "Dwarkesh Patel",
+      "author": "Dwarkesh Patel https://www.youtube.com/channel/UCXl4i9dYBrFOabk0xGmbkRA",
+      "section": "video",
+      "domain": "哲学思辨",
+      "lang": "en",
+      "title": "A 2018 Warning About AI That Came True",
+      "link": "https://www.youtube.com/shorts/3nAJje4NWtI",
+      "image": "https://i.ytimg.com/vi/3nAJje4NWtI/hqdefault.jpg",
+      "metrics": {
+        "views": 47849,
+        "likes": 976,
+        "comments": null
+      },
+      "publishedAt": "2026-12-22T01:19:50.000Z",
+      "excerpt": "",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "2018年一则关于AI的警告已成真",
+        "summaryZh": "回顾2018年对AI风险的预警，审视其如何被后续发展印证，凸显技术趋势预判与治理反思的紧迫性。",
+        "domain": "哲学思辨",
+        "relevance": 80,
+        "depth": 75,
+        "heat": 70,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-24T05:46:22.220Z"
+      },
+      "score": 86,
+      "scoreBreakdown": {
+        "engagement": 89,
+        "authority": 96,
+        "depth": 75,
+        "heat": 70,
+        "freshness": 85,
+        "relevance": 80
+      }
+    },
+    {
+      "id": "b8dc880f0258ca40",
+      "sourceId": "epoch-ai",
+      "sourceName": "Epoch AI",
+      "author": "Avery Yen",
+      "section": "article",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "Frontier AI performance arrives in laptop-sized open models approximately 11 months later",
+      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "image": "",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "excerpt": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "前沿 AI 能力约 11 个月后进入笔记本级开源模型",
+        "summaryZh": "Epoch 能力指数显示，40B 参数以下开源权重模型平均滞后约 11.2 个月追平前沿能力，揭示能力扩散的稳定节奏。",
+        "domain": "前沿趋势",
+        "relevance": 92,
+        "depth": 72,
+        "heat": 80,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-23T05:43:29.239Z"
+      },
+      "score": 86,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 95,
+        "depth": 72,
+        "heat": 80,
+        "freshness": 85,
+        "relevance": 92
       }
     },
     {
@@ -2605,7 +2488,7 @@
       "link": "https://www.youtube.com/watch?v=8KrSnQMZtqY",
       "image": "https://i.ytimg.com/vi/8KrSnQMZtqY/hqdefault.jpg",
       "metrics": {
-        "views": 18347,
+        "views": 19904,
         "likes": 0,
         "comments": null
       },
@@ -2628,36 +2511,114 @@
         "authority": 90,
         "depth": 78,
         "heat": 80,
-        "freshness": 87,
+        "freshness": 84,
         "relevance": 88
       }
     },
     {
-      "id": "902b1db384c5c396",
-      "sourceId": "exponential-view",
-      "sourceName": "Exponential View",
-      "author": "Azeem Azhar",
+      "id": "382b70215838c7fd",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI",
+      "author": "OpenAI",
       "section": "article",
       "domain": "前沿趋势",
       "lang": "en",
-      "title": "🔮 AI in science: oracle or telescope?",
-      "link": "https://www.exponentialview.co/p/fourth-era-science-ai",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/wBEnCmxOqOw",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "image": "",
       "metrics": {
         "views": null,
         "likes": null,
         "comments": null
       },
-      "publishedAt": "2026-12-19T11:21:42.000Z",
-      "excerpt": "This post is part of a series created in partnership with Google , which gave our team access to the latest Gemini models. Google’s…",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access…",
       "ai": {
         "isRelevant": true,
-        "titleZh": "AI 在科学中：神谕还是望远镜？",
-        "summaryZh": "2026 年 AI 协助破解黎曼猜想与纳维-斯托克斯方程，文章追问其深层意义：AI 是给出答案的神谕，还是拓展人类认知的望远镜。",
+        "titleZh": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型",
+        "summaryZh": "GPT-6.2 Cyber 面向漏洞研究与二进制逆向工程，通过 Daybreak Red 早期开放，标志 AI 在网络安全攻防领域的专用化进展。",
         "domain": "前沿趋势",
         "relevance": 90,
-        "depth": 82,
-        "heat": 88,
+        "depth": 72,
+        "heat": 82,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-22T06:23:20.961Z"
+      },
+      "score": 86,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 96,
+        "depth": 72,
+        "heat": 82,
+        "freshness": 82,
+        "relevance": 90
+      }
+    },
+    {
+      "id": "aff39a000ac233ee",
+      "sourceId": "the-zvi",
+      "sourceName": "Don't Worry About the Vase",
+      "author": "TheZvi",
+      "section": "blog",
+      "domain": "哲学思辨",
+      "lang": "en",
+      "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
+      "link": "https://thezvi.wordpress.com/2026/12/20/lack-of-observed-active-damage-from-ai-misalignment-is-not-evidence-of-lower-future-risk-from-misalignment/",
+      "image": "https://substackcdn.com/image/fetch/$s_!cFXM!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F97a5a91c-3eb5-4fe4-a6d3-2ff2c012e4e9_1083x636.png",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-20T13:50:02.000Z",
+      "excerpt": "Let me state the general problem first, then move to the specific challenge. Periodically we get arguments of the form ‘you predicted…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "未观察到 AI 错位造成的实际损害，并不能证明未来错位风险更低",
+        "summaryZh": "文章反驳“当前 AI 未造成明显损害，故未来超级智能错位风险低”的论证，指出这种推断混淆了能力阶段与风险条件。",
+        "domain": "哲学思辨",
+        "relevance": 95,
+        "depth": 90,
+        "heat": 78,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-21T05:05:19.697Z"
+      },
+      "score": 86,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 89,
+        "depth": 90,
+        "heat": 78,
+        "freshness": 81,
+        "relevance": 95
+      }
+    },
+    {
+      "id": "11ccca40f4d2cbcc",
+      "sourceId": "the-zvi",
+      "sourceName": "Don't Worry About the Vase",
+      "author": "TheZvi",
+      "section": "blog",
+      "domain": "哲学思辨",
+      "lang": "en",
+      "title": "Trying to Avoid RSI and Misalignment",
+      "link": "https://thezvi.wordpress.com/2026/12/19/trying-to-avoid-rsi-and-misalignment/",
+      "image": "https://substackcdn.com/image/fetch/$s_!ovQP!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22faf688-b1d9-43f0-ab1f-d30f28b895ae_884x671.png",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": 0
+      },
+      "publishedAt": "2026-12-19T15:49:32.000Z",
+      "excerpt": "OpenAI Head of Alignment Kai Chen has now come out with a new official statement that they are not pursuing ‘full recursive…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "试图避免递归自我改进与目标错位",
+        "summaryZh": "OpenAI 对齐负责人声明不追求完全递归自我改进，但作者质疑此类表态能否真正阻止失控风险，并梳理本周错位与加速相关事件。",
+        "domain": "哲学思辨",
+        "relevance": 95,
+        "depth": 88,
+        "heat": 85,
         "model": "deepseek-chat",
         "processedAt": "2026-12-20T04:38:22.186Z"
       },
@@ -2665,9 +2626,87 @@
       "scoreBreakdown": {
         "engagement": null,
         "authority": 89,
-        "depth": 82,
-        "heat": 88,
-        "freshness": 81,
+        "depth": 88,
+        "heat": 85,
+        "freshness": 79,
+        "relevance": 95
+      }
+    },
+    {
+      "id": "778bf7870c9b95b7",
+      "sourceId": "interconnects",
+      "sourceName": "Interconnects",
+      "author": "Nathan Lambert",
+      "section": "blog",
+      "domain": "经济社会",
+      "lang": "en",
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "link": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/fb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-12-19T14:24:43.000Z",
+      "excerpt": "Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "Anthropic 对开放科学的护栏将迅速加剧 AI 风险",
+        "summaryZh": "Anthropic 扩大对 AI 研究的安全限制，作者批评其“只有我们可信”的狭隘安全观，认为这会阻碍知识扩散并反而推高 AI 风险。",
+        "domain": "经济社会",
+        "relevance": 92,
+        "depth": 86,
+        "heat": 80,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-20T04:38:22.186Z"
+      },
+      "score": 86,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 92,
+        "depth": 86,
+        "heat": 80,
+        "freshness": 79,
+        "relevance": 92
+      }
+    },
+    {
+      "id": "ffbb6520e1dd1756",
+      "sourceId": "a16z-youtube",
+      "sourceName": "a16z",
+      "author": "a16z https://www.youtube.com/channel/UC9cn0TuPq4dnbTY-CBsm8XA",
+      "section": "video",
+      "domain": "经济社会",
+      "lang": "en",
+      "title": "Blue Owl’s CEO on Where the Trillions to Build AI Will Come From",
+      "link": "https://www.youtube.com/watch?v=TBuAG_EuwH4",
+      "image": "https://i.ytimg.com/vi/TBuAG_EuwH4/hqdefault.jpg",
+      "metrics": {
+        "views": 35265,
+        "likes": 0,
+        "comments": null
+      },
+      "publishedAt": "2026-12-18T15:30:34.000Z",
+      "excerpt": "AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions of dollars. a16z’s…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "Blue Owl如何从放贷转向与Meta共建数据中心",
+        "summaryZh": "AI基础设施融资正成为万亿美元级问题，私募资本与硅谷在数据中心建设上加速融合。",
+        "domain": "经济社会",
+        "relevance": 90,
+        "depth": 78,
+        "heat": 82,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-19T04:48:48.383Z"
+      },
+      "score": 86,
+      "scoreBreakdown": {
+        "engagement": 93,
+        "authority": 90,
+        "depth": 78,
+        "heat": 82,
+        "freshness": 76,
         "relevance": 90
       }
     },
@@ -2706,7 +2745,46 @@
         "authority": 96,
         "depth": 82,
         "heat": 75,
-        "freshness": 78,
+        "freshness": 76,
+        "relevance": 88
+      }
+    },
+    {
+      "id": "4c8c808569d95487",
+      "sourceId": "epoch-ai",
+      "sourceName": "Epoch AI",
+      "author": "Samuel Prieto",
+      "section": "article",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "Evidence of distillation in AI models' outputs",
+      "link": "https://epoch.ai/publications/evidence-of-distillation",
+      "image": "",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "excerpt": "Across 131 models, Kimi K3 and GLM-5.3 write most like Claude Fable 5, while ByteDance models resemble only each other in writing.",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "AI 模型输出中的蒸馏证据",
+        "summaryZh": "对 131 个模型的写作风格分析显示，Kimi K3 与 GLM-5.3 最像 Claude Fable 5，而字节模型仅彼此相似，提示模型蒸馏痕迹。",
+        "domain": "前沿趋势",
+        "relevance": 88,
+        "depth": 82,
+        "heat": 80,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-19T04:48:51.282Z"
+      },
+      "score": 86,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 95,
+        "depth": 82,
+        "heat": 80,
+        "freshness": 75,
         "relevance": 88
       }
     },
@@ -2745,125 +2823,8 @@
         "authority": 96,
         "depth": 75,
         "heat": 85,
-        "freshness": 77,
+        "freshness": 75,
         "relevance": 92
-      }
-    },
-    {
-      "id": "1767e4a1c151394f",
-      "sourceId": "tyler-convos",
-      "sourceName": "Conversations with Tyler",
-      "author": "Mercatus Center at George Mason University",
-      "section": "blog",
-      "domain": "哲学思辨",
-      "lang": "en",
-      "title": "Walter Isaacson on Fading Elites, Dark Geniuses, and the Limits of AI",
-      "link": "https://cowenconvos.libsyn.com/walter-isaacson-on-fading-elites-dark-geniuses-and-the-limits-of-ai",
-      "image": "https://static.libsyn.com/p/assets/a/3/a/a/a3aa9a27adf17df627a2322813b393ee/CWT-314-WalterIsaacson-libsyn.png",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-12-16T11:36:00.000Z",
-      "excerpt": "Help us keep the conversations going in 2027. Donate to Conversations with Tyler today . Are the self-destructive streaks running through…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "沃尔特·艾萨克森谈精英衰落、暗黑天才与AI的局限",
-        "summaryZh": "传记作家艾萨克森探讨天才与自毁的共生、美国精英以资历取代智慧，以及AI辅助写作的边界与人类创造力的不可替代。",
-        "domain": "哲学思辨",
-        "relevance": 85,
-        "depth": 88,
-        "heat": 78,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-17T05:30:49.241Z"
-      },
-      "score": 86,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 92,
-        "depth": 88,
-        "heat": 78,
-        "freshness": 74,
-        "relevance": 85
-      }
-    },
-    {
-      "id": "f60c0c1480639a5d",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI",
-      "author": "OpenAI",
-      "section": "article",
-      "domain": "哲学思辨",
-      "lang": "en",
-      "title": "The judgement bubble",
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "image": "",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "判断力泡沫",
-        "summaryZh": "即便超级智能 AI 普及，获取建议的成本结构仍为人类判断力留出空间，探讨智能时代人类决策的不可替代性。",
-        "domain": "哲学思辨",
-        "relevance": 90,
-        "depth": 88,
-        "heat": 70,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-15T19:17:30.597Z"
-      },
-      "score": 86,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 96,
-        "depth": 88,
-        "heat": 70,
-        "freshness": 72,
-        "relevance": 90
-      }
-    },
-    {
-      "id": "317726fdc85e4273",
-      "sourceId": "epoch-ai",
-      "sourceName": "Epoch AI",
-      "author": "Lucio Melito",
-      "section": "article",
-      "domain": "经济社会",
-      "lang": "en",
-      "title": "Chips smuggled to China are a shrinking share of global compute after peaking in early 2025",
-      "link": "https://epoch.ai/data-insights/china-chip-smuggling-shrinking-share",
-      "image": "",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "excerpt": "An analysis of customs records shows that smuggled AI chip imports into China fell from 9% of world compute supply in early 2025 to below…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "走私至中国的芯片在全球算力份额中于2025年初见顶后持续萎缩",
-        "summaryZh": "海关记录分析表明，走私AI芯片进口占全球算力供应比例从2025年初的9%降至2026年的不足2%，凸显地缘管制对算力流动的重塑。",
-        "domain": "经济社会",
-        "relevance": 90,
-        "depth": 82,
-        "heat": 86,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-15T19:17:39.621Z"
-      },
-      "score": 86,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 95,
-        "depth": 82,
-        "heat": 86,
-        "freshness": 68,
-        "relevance": 90
       }
     },
     {
@@ -2901,86 +2862,8 @@
         "authority": 96,
         "depth": 80,
         "heat": 75,
-        "freshness": 62,
-        "relevance": 85
-      }
-    },
-    {
-      "id": "8eefebf4c5973857",
-      "sourceId": "mit-tr-ai",
-      "sourceName": "MIT Technology Review",
-      "author": "Amit Katwala",
-      "section": "article",
-      "domain": "哲学思辨",
-      "lang": "en",
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "image": "",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-12-09T14:54:05.000Z",
-      "excerpt": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “ AI 2027 ,” which attempted…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "一份里程碑报告预测AI将在2030年前带来末日，我们核查了它是否如期而至",
-        "summaryZh": "MIT科技评论核查“AI 2027”预测报告，该报告详细描绘AI发展路径及末日情景，引发对AI未来轨迹与生存风险的严肃审视。",
-        "domain": "哲学思辨",
-        "relevance": 95,
-        "depth": 90,
-        "heat": 88,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-10T14:08:06.676Z"
-      },
-      "score": 86,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 94,
-        "depth": 90,
-        "heat": 88,
         "freshness": 60,
-        "relevance": 95
-      }
-    },
-    {
-      "id": "b99f809570bc9e5a",
-      "sourceId": "mit-tr-ai",
-      "sourceName": "MIT Technology Review",
-      "author": "Will Douglas Heaven",
-      "section": "article",
-      "domain": "哲学思辨",
-      "lang": "en",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "image": "",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-12-07T11:21:08.000Z",
-      "excerpt": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before . “The…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "OpenAI 首席科学家：“我们必须设立停止点”",
-        "summaryZh": "Jakub Pachocki 警告 AI 军备竞赛可能导致人类无法控制的超级智能，呼吁公司间协调并建立可比较的进展与减速机制。",
-        "domain": "哲学思辨",
-        "relevance": 98,
-        "depth": 90,
-        "heat": 95,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-08T10:41:27.552Z"
-      },
-      "score": 86,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 94,
-        "depth": 90,
-        "heat": 95,
-        "freshness": 56,
-        "relevance": 98
+        "relevance": 85
       }
     },
     {
@@ -3018,7 +2901,7 @@
         "authority": 96,
         "depth": 90,
         "heat": 85,
-        "freshness": 50,
+        "freshness": 48,
         "relevance": 95
       }
     },
@@ -3073,8 +2956,8 @@
       "link": "https://www.youtube.com/watch?v=ZAzWPE9CItg",
       "image": "https://i.ytimg.com/vi/ZAzWPE9CItg/hqdefault.jpg",
       "metrics": {
-        "views": 2034204,
-        "likes": 11644,
+        "views": 2039477,
+        "likes": 11660,
         "comments": null
       },
       "publishedAt": "2026-10-26T22:51:51.000Z",
@@ -3135,7 +3018,7 @@
         "authority": 96,
         "depth": 65,
         "heat": 80,
-        "freshness": 86,
+        "freshness": 83,
         "relevance": 85
       }
     },
@@ -3174,7 +3057,7 @@
         "authority": 96,
         "depth": 70,
         "heat": 75,
-        "freshness": 85,
+        "freshness": 82,
         "relevance": 88
       }
     },
@@ -3190,8 +3073,8 @@
       "link": "https://www.youtube.com/shorts/NK0tKg7lyAc",
       "image": "https://i.ytimg.com/vi/NK0tKg7lyAc/hqdefault.jpg",
       "metrics": {
-        "views": 9907,
-        "likes": 241,
+        "views": 10116,
+        "likes": 243,
         "comments": null
       },
       "publishedAt": "2026-12-20T21:20:37.000Z",
@@ -3213,7 +3096,7 @@
         "authority": 96,
         "depth": 85,
         "heat": 80,
-        "freshness": 85,
+        "freshness": 82,
         "relevance": 92
       }
     },
@@ -3252,7 +3135,46 @@
         "authority": 89,
         "depth": 80,
         "heat": 85,
-        "freshness": 83,
+        "freshness": 80,
+        "relevance": 90
+      }
+    },
+    {
+      "id": "902b1db384c5c396",
+      "sourceId": "exponential-view",
+      "sourceName": "Exponential View",
+      "author": "Azeem Azhar",
+      "section": "article",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "🔮 AI in science: oracle or telescope?",
+      "link": "https://www.exponentialview.co/p/fourth-era-science-ai",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/wBEnCmxOqOw",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-12-19T11:21:42.000Z",
+      "excerpt": "This post is part of a series created in partnership with Google , which gave our team access to the latest Gemini models. Google’s…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "AI 在科学中：神谕还是望远镜？",
+        "summaryZh": "2026 年 AI 协助破解黎曼猜想与纳维-斯托克斯方程，文章追问其深层意义：AI 是给出答案的神谕，还是拓展人类认知的望远镜。",
+        "domain": "前沿趋势",
+        "relevance": 90,
+        "depth": 82,
+        "heat": 88,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-20T04:38:22.186Z"
+      },
+      "score": 85,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 89,
+        "depth": 82,
+        "heat": 88,
+        "freshness": 78,
         "relevance": 90
       }
     },
@@ -3268,8 +3190,8 @@
       "link": "https://www.youtube.com/shorts/wbRudJPOFG4",
       "image": "https://i.ytimg.com/vi/wbRudJPOFG4/hqdefault.jpg",
       "metrics": {
-        "views": 55282,
-        "likes": 785,
+        "views": 58004,
+        "likes": 813,
         "comments": null
       },
       "publishedAt": "2026-12-18T20:08:27.000Z",
@@ -3291,7 +3213,7 @@
         "authority": 96,
         "depth": 75,
         "heat": 70,
-        "freshness": 79,
+        "freshness": 77,
         "relevance": 85
       }
     },
@@ -3330,47 +3252,8 @@
         "authority": 96,
         "depth": 65,
         "heat": 90,
-        "freshness": 78,
+        "freshness": 76,
         "relevance": 92
-      }
-    },
-    {
-      "id": "923fb63910ac4899",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI",
-      "author": "OpenAI",
-      "section": "article",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "link": "https://openai.com/index/how-we-built-intelligent-ui",
-      "image": "",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "ChatGPT 智能 UI 的构建方式",
-        "summaryZh": "OpenAI 详解 ChatGPT 智能 UI 的工程实现：新响应格式、服务端编译器、客户端运行时与平台原生渲染器协同工作。",
-        "domain": "前沿趋势",
-        "relevance": 85,
-        "depth": 70,
-        "heat": 78,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-19T04:48:51.282Z"
-      },
-      "score": 85,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 96,
-        "depth": 70,
-        "heat": 78,
-        "freshness": 78,
-        "relevance": 85
       }
     },
     {
@@ -3385,7 +3268,7 @@
       "link": "https://www.youtube.com/watch?v=3lLpaKWWtYQ",
       "image": "https://i.ytimg.com/vi/3lLpaKWWtYQ/hqdefault.jpg",
       "metrics": {
-        "views": 21074,
+        "views": 21458,
         "likes": 0,
         "comments": null
       },
@@ -3408,8 +3291,86 @@
         "authority": 90,
         "depth": 80,
         "heat": 75,
-        "freshness": 77,
+        "freshness": 74,
         "relevance": 85
+      }
+    },
+    {
+      "id": "1767e4a1c151394f",
+      "sourceId": "tyler-convos",
+      "sourceName": "Conversations with Tyler",
+      "author": "Mercatus Center at George Mason University",
+      "section": "blog",
+      "domain": "哲学思辨",
+      "lang": "en",
+      "title": "Walter Isaacson on Fading Elites, Dark Geniuses, and the Limits of AI",
+      "link": "https://cowenconvos.libsyn.com/walter-isaacson-on-fading-elites-dark-geniuses-and-the-limits-of-ai",
+      "image": "https://static.libsyn.com/p/assets/a/3/a/a/a3aa9a27adf17df627a2322813b393ee/CWT-314-WalterIsaacson-libsyn.png",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-12-16T11:36:00.000Z",
+      "excerpt": "Help us keep the conversations going in 2027. Donate to Conversations with Tyler today . Are the self-destructive streaks running through…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "沃尔特·艾萨克森谈精英衰落、暗黑天才与AI的局限",
+        "summaryZh": "传记作家艾萨克森探讨天才与自毁的共生、美国精英以资历取代智慧，以及AI辅助写作的边界与人类创造力的不可替代。",
+        "domain": "哲学思辨",
+        "relevance": 85,
+        "depth": 88,
+        "heat": 78,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-17T05:30:49.241Z"
+      },
+      "score": 85,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 92,
+        "depth": 88,
+        "heat": 78,
+        "freshness": 71,
+        "relevance": 85
+      }
+    },
+    {
+      "id": "f60c0c1480639a5d",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI",
+      "author": "OpenAI",
+      "section": "article",
+      "domain": "哲学思辨",
+      "lang": "en",
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "image": "",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "判断力泡沫",
+        "summaryZh": "即便超级智能 AI 普及，获取建议的成本结构仍为人类判断力留出空间，探讨智能时代人类决策的不可替代性。",
+        "domain": "哲学思辨",
+        "relevance": 90,
+        "depth": 88,
+        "heat": 70,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-15T19:17:30.597Z"
+      },
+      "score": 85,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 96,
+        "depth": 88,
+        "heat": 70,
+        "freshness": 70,
+        "relevance": 90
       }
     },
     {
@@ -3447,7 +3408,7 @@
         "authority": 96,
         "depth": 75,
         "heat": 85,
-        "freshness": 71,
+        "freshness": 69,
         "relevance": 92
       }
     },
@@ -3486,125 +3447,47 @@
         "authority": 94,
         "depth": 82,
         "heat": 80,
-        "freshness": 71,
-        "relevance": 90
-      }
-    },
-    {
-      "id": "bf265ab902ee5feb",
-      "sourceId": "dwarkesh-youtube",
-      "sourceName": "Dwarkesh Patel",
-      "author": "Dwarkesh Patel https://www.youtube.com/channel/UCXl4i9dYBrFOabk0xGmbkRA",
-      "section": "video",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "What will AI actually look like next year?",
-      "link": "https://www.youtube.com/shorts/-8I-Vfmd66Q",
-      "image": "https://i.ytimg.com/vi/-8I-Vfmd66Q/hqdefault.jpg",
-      "metrics": {
-        "views": 77227,
-        "likes": 1062,
-        "comments": null
-      },
-      "publishedAt": "2026-12-14T18:18:44.000Z",
-      "excerpt": "",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "明年AI究竟会是什么样？",
-        "summaryZh": "Dwarkesh Patel探讨AI未来一年的实际形态与演进方向，聚焦前沿趋势判断。",
-        "domain": "前沿趋势",
-        "relevance": 85,
-        "depth": 75,
-        "heat": 70,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-15T19:17:35.042Z"
-      },
-      "score": 85,
-      "scoreBreakdown": {
-        "engagement": 91,
-        "authority": 96,
-        "depth": 75,
-        "heat": 70,
-        "freshness": 70,
-        "relevance": 85
-      }
-    },
-    {
-      "id": "6748aaa48fc03ccf",
-      "sourceId": "stratechery",
-      "sourceName": "Stratechery",
-      "author": "Ben Thompson",
-      "section": "article",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "AI Computers",
-      "link": "https://stratechery.com/2026/ai-computers/",
-      "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/12/ai-computer-1.png?resize=1700%2C1619&ssl=1",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-12-14T11:45:43.000Z",
-      "excerpt": "Listen to this post : Log in to listen Apple’s new MacBook Pro was the computer I’ve been waiting for for many years: powerful M5 Pro and…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "AI 计算机：从 MacBook 到 231 磅的“厚客户端”",
-        "summaryZh": "作者以一台 231 磅的“AI 计算机”对比 MacBook，指出 AI 的真正价值不在完成交易，而在于以更高抽象层级与人类协作，成为伙伴而非工具。",
-        "domain": "前沿趋势",
-        "relevance": 90,
-        "depth": 85,
-        "heat": 78,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-14T13:40:23.172Z"
-      },
-      "score": 85,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 94,
-        "depth": 85,
-        "heat": 78,
         "freshness": 69,
         "relevance": 90
       }
     },
     {
-      "id": "caf7964efdb57a85",
-      "sourceId": "mit-tr-ai",
-      "sourceName": "MIT Technology Review",
-      "author": "James O'Donnell",
+      "id": "317726fdc85e4273",
+      "sourceId": "epoch-ai",
+      "sourceName": "Epoch AI",
+      "author": "Lucio Melito",
       "section": "article",
       "domain": "经济社会",
       "lang": "en",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "title": "Chips smuggled to China are a shrinking share of global compute after peaking in early 2025",
+      "link": "https://epoch.ai/data-insights/china-chip-smuggling-shrinking-share",
       "image": "",
       "metrics": {
         "views": null,
         "likes": null,
         "comments": null
       },
-      "publishedAt": "2026-12-14T10:00:00.000Z",
-      "excerpt": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do,…",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "excerpt": "An analysis of customs records shows that smuggled AI chip imports into China fell from 9% of world compute supply in early 2025 to below…",
       "ai": {
         "isRelevant": true,
-        "titleZh": "医生时薪 500 美元训练自己的 AI 克隆体",
-        "summaryZh": "药企转向付费访谈医生的 AI 克隆体以替代真人市场调研，催生 AI 模拟人群的新兴产业，但克隆体能否忠实预测新问题仍存疑。",
+        "titleZh": "走私至中国的芯片在全球算力份额中于2025年初见顶后持续萎缩",
+        "summaryZh": "海关记录分析表明，走私AI芯片进口占全球算力供应比例从2025年初的9%降至2026年的不足2%，凸显地缘管制对算力流动的重塑。",
         "domain": "经济社会",
-        "relevance": 88,
-        "depth": 80,
-        "heat": 85,
+        "relevance": 90,
+        "depth": 82,
+        "heat": 86,
         "model": "deepseek-chat",
-        "processedAt": "2026-12-14T13:40:23.172Z"
+        "processedAt": "2026-12-15T19:17:39.621Z"
       },
       "score": 85,
       "scoreBreakdown": {
         "engagement": null,
-        "authority": 94,
-        "depth": 80,
-        "heat": 85,
-        "freshness": 69,
-        "relevance": 88
+        "authority": 95,
+        "depth": 82,
+        "heat": 86,
+        "freshness": 66,
+        "relevance": 90
       }
     },
     {
@@ -3642,7 +3525,7 @@
         "authority": 89,
         "depth": 92,
         "heat": 90,
-        "freshness": 67,
+        "freshness": 65,
         "relevance": 95
       }
     },
@@ -3681,47 +3564,86 @@
         "authority": 96,
         "depth": 90,
         "heat": 70,
-        "freshness": 63,
+        "freshness": 62,
         "relevance": 95
       }
     },
     {
-      "id": "c8e1be021549e056",
-      "sourceId": "a16z-youtube",
-      "sourceName": "a16z",
-      "author": "a16z https://www.youtube.com/channel/UC9cn0TuPq4dnbTY-CBsm8XA",
-      "section": "video",
-      "domain": "经济社会",
+      "id": "8eefebf4c5973857",
+      "sourceId": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "author": "Amit Katwala",
+      "section": "article",
+      "domain": "哲学思辨",
       "lang": "en",
-      "title": "Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg",
-      "link": "https://www.youtube.com/watch?v=ly7cXmnB1-Y",
-      "image": "https://i.ytimg.com/vi/ly7cXmnB1-Y/hqdefault.jpg",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "image": "",
       "metrics": {
-        "views": 37424,
-        "likes": 0,
+        "views": null,
+        "likes": null,
         "comments": null
       },
-      "publishedAt": "2026-12-08T15:30:06.000Z",
-      "excerpt": "When Jeffrey Katzenberg first saw Pixar’s Luxo Jr., he saw a new creative medium. Decades later, an AI-generated animated scene gave him…",
+      "publishedAt": "2026-12-09T14:54:05.000Z",
+      "excerpt": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “ AI 2027 ,” which attempted…",
       "ai": {
         "isRelevant": true,
-        "titleZh": "Jeffrey Katzenberg：AI 或催生新一代电影工作室",
-        "summaryZh": "卡岑伯格类比皮克斯 CGI 革命，认为 AI 将大幅扩展创作者能力与可负担性，但需解决同意、署名与报酬问题，并弥合硅谷与好莱坞的分歧。",
-        "domain": "经济社会",
-        "relevance": 88,
-        "depth": 80,
-        "heat": 85,
+        "titleZh": "一份里程碑报告预测AI将在2030年前带来末日，我们核查了它是否如期而至",
+        "summaryZh": "MIT科技评论核查“AI 2027”预测报告，该报告详细描绘AI发展路径及末日情景，引发对AI未来轨迹与生存风险的严肃审视。",
+        "domain": "哲学思辨",
+        "relevance": 95,
+        "depth": 90,
+        "heat": 88,
         "model": "deepseek-chat",
-        "processedAt": "2026-12-09T10:55:44.213Z"
+        "processedAt": "2026-12-10T14:08:06.676Z"
       },
       "score": 85,
       "scoreBreakdown": {
-        "engagement": 94,
-        "authority": 90,
-        "depth": 80,
-        "heat": 85,
+        "engagement": null,
+        "authority": 94,
+        "depth": 90,
+        "heat": 88,
         "freshness": 58,
-        "relevance": 88
+        "relevance": 95
+      }
+    },
+    {
+      "id": "b99f809570bc9e5a",
+      "sourceId": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "author": "Will Douglas Heaven",
+      "section": "article",
+      "domain": "哲学思辨",
+      "lang": "en",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "image": "",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-12-07T11:21:08.000Z",
+      "excerpt": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before . “The…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "OpenAI 首席科学家：“我们必须设立停止点”",
+        "summaryZh": "Jakub Pachocki 警告 AI 军备竞赛可能导致人类无法控制的超级智能，呼吁公司间协调并建立可比较的进展与减速机制。",
+        "domain": "哲学思辨",
+        "relevance": 98,
+        "depth": 90,
+        "heat": 95,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-08T10:41:27.552Z"
+      },
+      "score": 85,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 94,
+        "depth": 90,
+        "heat": 95,
+        "freshness": 54,
+        "relevance": 98
       }
     },
     {
@@ -3759,7 +3681,7 @@
         "authority": 96,
         "depth": 85,
         "heat": 88,
-        "freshness": 43,
+        "freshness": 41,
         "relevance": 92
       }
     },
@@ -3775,8 +3697,8 @@
       "link": "https://www.youtube.com/watch?v=zqzk43bSdDI",
       "image": "https://i.ytimg.com/vi/zqzk43bSdDI/hqdefault.jpg",
       "metrics": {
-        "views": 4100190,
-        "likes": 52133,
+        "views": 4103738,
+        "likes": 52159,
         "comments": null
       },
       "publishedAt": "2026-11-22T02:02:12.000Z",
@@ -3842,41 +3764,41 @@
       }
     },
     {
-      "id": "0d46206059b93d21",
+      "id": "923fb63910ac4899",
       "sourceId": "openai-news",
       "sourceName": "OpenAI",
       "author": "OpenAI",
       "section": "article",
-      "domain": "经济社会",
+      "domain": "前沿趋势",
       "lang": "en",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
       "image": "",
       "metrics": {
         "views": null,
         "likes": null,
         "comments": null
       },
-      "publishedAt": "2026-12-22T19:00:00.000Z",
-      "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company…",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native…",
       "ai": {
         "isRelevant": true,
-        "titleZh": "新版 ChatGPT 金融服务版搭载 GPT-6.3 Astra 更智能",
-        "summaryZh": "OpenAI 推出面向金融服务的 ChatGPT，集成 GPT-6.3 Astra，强化金融推理、搜索、公司筛选与数据能力，推动 AI 垂直行业落地。",
-        "domain": "经济社会",
+        "titleZh": "ChatGPT 智能 UI 的构建方式",
+        "summaryZh": "OpenAI 详解 ChatGPT 智能 UI 的工程实现：新响应格式、服务端编译器、客户端运行时与平台原生渲染器协同工作。",
+        "domain": "前沿趋势",
         "relevance": 85,
-        "depth": 55,
+        "depth": 70,
         "heat": 78,
         "model": "deepseek-chat",
-        "processedAt": "2026-12-23T05:43:25.120Z"
+        "processedAt": "2026-12-19T04:48:51.282Z"
       },
       "score": 84,
       "scoreBreakdown": {
         "engagement": null,
         "authority": 96,
-        "depth": 55,
+        "depth": 70,
         "heat": 78,
-        "freshness": 90,
+        "freshness": 76,
         "relevance": 85
       }
     },
@@ -3892,8 +3814,8 @@
       "link": "https://www.youtube.com/watch?v=zsZbB9F__oo",
       "image": "https://i.ytimg.com/vi/zsZbB9F__oo/hqdefault.jpg",
       "metrics": {
-        "views": 12767,
-        "likes": 275,
+        "views": 13023,
+        "likes": 285,
         "comments": null
       },
       "publishedAt": "2026-12-17T16:57:51.000Z",
@@ -3911,11 +3833,11 @@
       },
       "score": 84,
       "scoreBreakdown": {
-        "engagement": 80,
+        "engagement": 81,
         "authority": 90,
         "depth": 90,
         "heat": 85,
-        "freshness": 77,
+        "freshness": 74,
         "relevance": 95
       }
     },
@@ -3954,7 +3876,7 @@
         "authority": 94,
         "depth": 70,
         "heat": 88,
-        "freshness": 74,
+        "freshness": 72,
         "relevance": 85
       }
     },
@@ -3993,7 +3915,7 @@
         "authority": 94,
         "depth": 80,
         "heat": 75,
-        "freshness": 74,
+        "freshness": 71,
         "relevance": 85
       }
     },
@@ -4032,7 +3954,7 @@
         "authority": 96,
         "depth": 78,
         "heat": 74,
-        "freshness": 72,
+        "freshness": 70,
         "relevance": 86
       }
     },
@@ -4071,8 +3993,47 @@
         "authority": 96,
         "depth": 70,
         "heat": 85,
-        "freshness": 71,
+        "freshness": 69,
         "relevance": 92
+      }
+    },
+    {
+      "id": "bf265ab902ee5feb",
+      "sourceId": "dwarkesh-youtube",
+      "sourceName": "Dwarkesh Patel",
+      "author": "Dwarkesh Patel https://www.youtube.com/channel/UCXl4i9dYBrFOabk0xGmbkRA",
+      "section": "video",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "What will AI actually look like next year?",
+      "link": "https://www.youtube.com/shorts/-8I-Vfmd66Q",
+      "image": "https://i.ytimg.com/vi/-8I-Vfmd66Q/hqdefault.jpg",
+      "metrics": {
+        "views": 77227,
+        "likes": 1062,
+        "comments": null
+      },
+      "publishedAt": "2026-12-14T18:18:44.000Z",
+      "excerpt": "",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "明年AI究竟会是什么样？",
+        "summaryZh": "Dwarkesh Patel探讨AI未来一年的实际形态与演进方向，聚焦前沿趋势判断。",
+        "domain": "前沿趋势",
+        "relevance": 85,
+        "depth": 75,
+        "heat": 70,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-15T19:17:35.042Z"
+      },
+      "score": 84,
+      "scoreBreakdown": {
+        "engagement": 91,
+        "authority": 96,
+        "depth": 75,
+        "heat": 70,
+        "freshness": 68,
+        "relevance": 85
       }
     },
     {
@@ -4110,7 +4071,7 @@
         "authority": 94,
         "depth": 80,
         "heat": 78,
-        "freshness": 70,
+        "freshness": 68,
         "relevance": 90
       }
     },
@@ -4149,86 +4110,86 @@
         "authority": 96,
         "depth": 82,
         "heat": 70,
-        "freshness": 70,
+        "freshness": 68,
         "relevance": 88
       }
     },
     {
-      "id": "e0c9fa47cf157b8f",
-      "sourceId": "interconnects",
-      "sourceName": "Interconnects",
-      "author": "Florian Brand",
-      "section": "blog",
+      "id": "6748aaa48fc03ccf",
+      "sourceId": "stratechery",
+      "sourceName": "Stratechery",
+      "author": "Ben Thompson",
+      "section": "article",
       "domain": "前沿趋势",
       "lang": "en",
-      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
-      "link": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
-      "image": "https://substackcdn.com/image/fetch/$s_!qqG5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5840615-0010-4a1a-bf17-d942c4cda7e7_1024x768.png",
+      "title": "AI Computers",
+      "link": "https://stratechery.com/2026/ai-computers/",
+      "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/12/ai-computer-1.png?resize=1700%2C1619&ssl=1",
       "metrics": {
         "views": null,
         "likes": null,
         "comments": null
       },
-      "publishedAt": "2026-12-14T13:46:03.000Z",
-      "excerpt": "155 days after I (Nathan) wrote my warning for coming regulatory attacks on the prospects of an open model economy, called 6 months to live…",
+      "publishedAt": "2026-12-14T11:45:43.000Z",
+      "excerpt": "Listen to this post : Log in to listen Apple’s new MacBook Pro was the computer I’ve been waiting for for many years: powerful M5 Pro and…",
       "ai": {
         "isRelevant": true,
-        "titleZh": "最新开源成果（第26期）：DeepSeek新品、Thinking Machines登顶，以及监管不确定性下的Qwen 4",
-        "summaryZh": "开源模型生态正面临新一轮监管压力，美国两项联邦法案拟将微调责任归于原开发者，开源社区需主动证明安全可行性。",
+        "titleZh": "AI 计算机：从 MacBook 到 231 磅的“厚客户端”",
+        "summaryZh": "作者以一台 231 磅的“AI 计算机”对比 MacBook，指出 AI 的真正价值不在完成交易，而在于以更高抽象层级与人类协作，成为伙伴而非工具。",
         "domain": "前沿趋势",
-        "relevance": 92,
-        "depth": 78,
-        "heat": 85,
+        "relevance": 90,
+        "depth": 85,
+        "heat": 78,
         "model": "deepseek-chat",
-        "processedAt": "2026-12-15T19:17:39.621Z"
+        "processedAt": "2026-12-14T13:40:23.172Z"
       },
       "score": 84,
       "scoreBreakdown": {
         "engagement": null,
-        "authority": 92,
-        "depth": 78,
-        "heat": 85,
-        "freshness": 69,
-        "relevance": 92
+        "authority": 94,
+        "depth": 85,
+        "heat": 78,
+        "freshness": 67,
+        "relevance": 90
       }
     },
     {
-      "id": "6fc28d4ea2c05bce",
-      "sourceId": "exponential-view",
-      "sourceName": "Exponential View",
-      "author": "Azeem Azhar",
+      "id": "caf7964efdb57a85",
+      "sourceId": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "author": "James O'Donnell",
       "section": "article",
       "domain": "经济社会",
       "lang": "en",
-      "title": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
-      "link": "https://www.exponentialview.co/p/ev-614",
-      "image": "https://substackcdn.com/image/fetch/$s_!ebok!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd48afe43-ac39-4a12-bf16-b29afedbcd5b_1600x960.png",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "image": "",
       "metrics": {
         "views": null,
         "likes": null,
         "comments": null
       },
-      "publishedAt": "2026-12-13T08:30:59.000Z",
-      "excerpt": "The level of deep insight you provide is unmatched. — Susan D. K., a paying member Subscribe now In this Sunday edition Azeem’s essay: Six…",
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "excerpt": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do,…",
       "ai": {
         "isRelevant": true,
-        "titleZh": "AI的六种未来；太空计算成本；风投发放生存包；Waymo安全与新行星++",
-        "summaryZh": "Azeem 提出 AI“坏消息年份”的六种情景，指出危害以机器速度发生而收益受制度节奏拖累，并建模太空计算经济。",
+        "titleZh": "医生时薪 500 美元训练自己的 AI 克隆体",
+        "summaryZh": "药企转向付费访谈医生的 AI 克隆体以替代真人市场调研，催生 AI 模拟人群的新兴产业，但克隆体能否忠实预测新问题仍存疑。",
         "domain": "经济社会",
-        "relevance": 90,
-        "depth": 85,
-        "heat": 88,
+        "relevance": 88,
+        "depth": 80,
+        "heat": 85,
         "model": "deepseek-chat",
-        "processedAt": "2026-12-13T12:59:50.782Z"
+        "processedAt": "2026-12-14T13:40:23.172Z"
       },
       "score": 84,
       "scoreBreakdown": {
         "engagement": null,
-        "authority": 89,
-        "depth": 85,
-        "heat": 88,
+        "authority": 94,
+        "depth": 80,
+        "heat": 85,
         "freshness": 67,
-        "relevance": 90
+        "relevance": 88
       }
     },
     {
@@ -4266,47 +4227,8 @@
         "authority": 96,
         "depth": 80,
         "heat": 78,
-        "freshness": 66,
+        "freshness": 64,
         "relevance": 85
-      }
-    },
-    {
-      "id": "2faf4eb22a4c549b",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI",
-      "author": "OpenAI",
-      "section": "article",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "image": "",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "Mozilla 借助 GPT-6 Cyber 发现 146 个 Firefox 漏洞",
-        "summaryZh": "Mozilla 用 GPT-6 Cyber 测试三周，发现 146 个 Firefox 漏洞，工程师评估修复后发布，展示 AI 在软件安全测试中的高效能力。",
-        "domain": "前沿趋势",
-        "relevance": 92,
-        "depth": 75,
-        "heat": 88,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-12T14:32:34.063Z"
-      },
-      "score": 84,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 96,
-        "depth": 75,
-        "heat": 88,
-        "freshness": 62,
-        "relevance": 92
       }
     },
     {
@@ -4344,7 +4266,7 @@
         "authority": 96,
         "depth": 80,
         "heat": 85,
-        "freshness": 60,
+        "freshness": 58,
         "relevance": 90
       }
     },
@@ -4383,8 +4305,47 @@
         "authority": 92,
         "depth": 88,
         "heat": 90,
-        "freshness": 59,
+        "freshness": 57,
         "relevance": 95
+      }
+    },
+    {
+      "id": "c8e1be021549e056",
+      "sourceId": "a16z-youtube",
+      "sourceName": "a16z",
+      "author": "a16z https://www.youtube.com/channel/UC9cn0TuPq4dnbTY-CBsm8XA",
+      "section": "video",
+      "domain": "经济社会",
+      "lang": "en",
+      "title": "Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg",
+      "link": "https://www.youtube.com/watch?v=ly7cXmnB1-Y",
+      "image": "https://i.ytimg.com/vi/ly7cXmnB1-Y/hqdefault.jpg",
+      "metrics": {
+        "views": 37424,
+        "likes": 0,
+        "comments": null
+      },
+      "publishedAt": "2026-12-08T15:30:06.000Z",
+      "excerpt": "When Jeffrey Katzenberg first saw Pixar’s Luxo Jr., he saw a new creative medium. Decades later, an AI-generated animated scene gave him…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "Jeffrey Katzenberg：AI 或催生新一代电影工作室",
+        "summaryZh": "卡岑伯格类比皮克斯 CGI 革命，认为 AI 将大幅扩展创作者能力与可负担性，但需解决同意、署名与报酬问题，并弥合硅谷与好莱坞的分歧。",
+        "domain": "经济社会",
+        "relevance": 88,
+        "depth": 80,
+        "heat": 85,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-09T10:55:44.213Z"
+      },
+      "score": 84,
+      "scoreBreakdown": {
+        "engagement": 94,
+        "authority": 90,
+        "depth": 80,
+        "heat": 85,
+        "freshness": 56,
+        "relevance": 88
       }
     },
     {
@@ -4422,46 +4383,7 @@
         "authority": 95,
         "depth": 85,
         "heat": 90,
-        "freshness": 55,
-        "relevance": 95
-      }
-    },
-    {
-      "id": "5f5bc44cae00a3e6",
-      "sourceId": "mit-tr-ai",
-      "sourceName": "MIT Technology Review",
-      "author": "Will Douglas Heaven",
-      "section": "article",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "image": "",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-11-30T18:19:07.000Z",
-      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here .…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "AI助力破解数学头号难题黎曼猜想，然后呢？",
-        "summaryZh": "Anthropic的Claude协助数学家攻克黎曼猜想，菲尔兹奖得主Gowers称这是数学史上的惊人时刻，但追问AI在数学领域的下一步方向。",
-        "domain": "前沿趋势",
-        "relevance": 95,
-        "depth": 90,
-        "heat": 95,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-01T15:39:17.134Z"
-      },
-      "score": 84,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 94,
-        "depth": 90,
-        "heat": 95,
-        "freshness": 45,
+        "freshness": 53,
         "relevance": 95
       }
     },
@@ -4499,7 +4421,7 @@
         "authority": 96,
         "depth": 80,
         "heat": 75,
-        "freshness": 40,
+        "freshness": 39,
         "relevance": 85
       }
     },
@@ -4515,8 +4437,8 @@
       "link": "https://www.youtube.com/watch?v=aRvrREUmm5g",
       "image": "https://i.ytimg.com/vi/aRvrREUmm5g/hqdefault.jpg",
       "metrics": {
-        "views": 375233,
-        "likes": 4647,
+        "views": 378856,
+        "likes": 4674,
         "comments": null
       },
       "publishedAt": "2026-11-24T16:43:28.000Z",
@@ -4538,7 +4460,7 @@
         "authority": 90,
         "depth": 90,
         "heat": 85,
-        "freshness": 37,
+        "freshness": 36,
         "relevance": 95
       }
     },
@@ -4554,8 +4476,8 @@
       "link": "https://www.youtube.com/watch?v=hORDMRY_bZ0",
       "image": "https://i.ytimg.com/vi/hORDMRY_bZ0/hqdefault.jpg",
       "metrics": {
-        "views": 407484,
-        "likes": 4913,
+        "views": 411103,
+        "likes": 4939,
         "comments": null
       },
       "publishedAt": "2026-11-20T22:11:52.000Z",
@@ -4671,8 +4593,8 @@
       "link": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
       "image": "https://i.ytimg.com/vi/EWvNQjAaOHw/hqdefault.jpg",
       "metrics": {
-        "views": 3101021,
-        "likes": 71911,
+        "views": 3104256,
+        "likes": 71959,
         "comments": null
       },
       "publishedAt": "2025-02-27T22:29:56.000Z",
@@ -4700,8 +4622,8 @@
       "link": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
       "image": "https://i.ytimg.com/vi/7xTGNNLPyMI/hqdefault.jpg",
       "metrics": {
-        "views": 12040029,
-        "likes": 148736,
+        "views": 12063294,
+        "likes": 148915,
         "comments": null
       },
       "publishedAt": "2025-02-05T18:23:47.000Z",
@@ -4729,8 +4651,8 @@
       "link": "https://www.youtube.com/watch?v=l8pRSuU81PU",
       "image": "https://i.ytimg.com/vi/l8pRSuU81PU/hqdefault.jpg",
       "metrics": {
-        "views": 1279570,
-        "likes": 33403,
+        "views": 1280616,
+        "likes": 33419,
         "comments": null
       },
       "publishedAt": "2024-06-09T23:31:35.000Z",
@@ -4758,8 +4680,8 @@
       "link": "https://www.youtube.com/watch?v=zduSFxRajkE",
       "image": "https://i.ytimg.com/vi/zduSFxRajkE/hqdefault.jpg",
       "metrics": {
-        "views": 1317903,
-        "likes": 30307,
+        "views": 1319404,
+        "likes": 30312,
         "comments": null
       },
       "publishedAt": "2024-02-20T17:11:35.000Z",
@@ -4787,8 +4709,8 @@
       "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
       "image": "https://i.ytimg.com/vi/zjkBMFhNj_g/hqdefault.jpg",
       "metrics": {
-        "views": 4591166,
-        "likes": 108240,
+        "views": 4596492,
+        "likes": 108320,
         "comments": null
       },
       "publishedAt": "2023-11-23T02:27:48.000Z",
@@ -4816,8 +4738,8 @@
       "link": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
       "image": "https://i.ytimg.com/vi/kCc8FmEb1nY/hqdefault.jpg",
       "metrics": {
-        "views": 8728492,
-        "likes": 175760,
+        "views": 8739485,
+        "likes": 175872,
         "comments": null
       },
       "publishedAt": "2023-01-17T16:33:27.000Z",
@@ -4834,6 +4756,45 @@
       }
     },
     {
+      "id": "0d46206059b93d21",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI",
+      "author": "OpenAI",
+      "section": "article",
+      "domain": "经济社会",
+      "lang": "en",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "image": "",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "新版 ChatGPT 金融服务版搭载 GPT-6.3 Astra 更智能",
+        "summaryZh": "OpenAI 推出面向金融服务的 ChatGPT，集成 GPT-6.3 Astra，强化金融推理、搜索、公司筛选与数据能力，推动 AI 垂直行业落地。",
+        "domain": "经济社会",
+        "relevance": 85,
+        "depth": 55,
+        "heat": 78,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-23T05:43:25.120Z"
+      },
+      "score": 83,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 96,
+        "depth": 55,
+        "heat": 78,
+        "freshness": 87,
+        "relevance": 85
+      }
+    },
+    {
       "id": "c0c4ab049595e0d6",
       "sourceId": "80000-hours-youtube",
       "sourceName": "80,000 Hours",
@@ -4845,8 +4806,8 @@
       "link": "https://www.youtube.com/watch?v=IA-yuZJKxQo",
       "image": "https://i.ytimg.com/vi/IA-yuZJKxQo/hqdefault.jpg",
       "metrics": {
-        "views": 12559,
-        "likes": 179,
+        "views": 13284,
+        "likes": 192,
         "comments": null
       },
       "publishedAt": "2026-12-21T18:10:04.000Z",
@@ -4868,7 +4829,7 @@
         "authority": 90,
         "depth": 78,
         "heat": 84,
-        "freshness": 87,
+        "freshness": 84,
         "relevance": 92
       }
     },
@@ -4907,7 +4868,7 @@
         "authority": 95,
         "depth": 70,
         "heat": 78,
-        "freshness": 75,
+        "freshness": 73,
         "relevance": 85
       }
     },
@@ -4946,7 +4907,7 @@
         "authority": 87,
         "depth": 85,
         "heat": 80,
-        "freshness": 74,
+        "freshness": 72,
         "relevance": 88
       }
     },
@@ -4985,8 +4946,47 @@
         "authority": 96,
         "depth": 70,
         "heat": 78,
-        "freshness": 72,
+        "freshness": 70,
         "relevance": 85
+      }
+    },
+    {
+      "id": "e0c9fa47cf157b8f",
+      "sourceId": "interconnects",
+      "sourceName": "Interconnects",
+      "author": "Florian Brand",
+      "section": "blog",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "link": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "image": "https://substackcdn.com/image/fetch/$s_!qqG5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5840615-0010-4a1a-bf17-d942c4cda7e7_1024x768.png",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-12-14T13:46:03.000Z",
+      "excerpt": "155 days after I (Nathan) wrote my warning for coming regulatory attacks on the prospects of an open model economy, called 6 months to live…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "最新开源成果（第26期）：DeepSeek新品、Thinking Machines登顶，以及监管不确定性下的Qwen 4",
+        "summaryZh": "开源模型生态正面临新一轮监管压力，美国两项联邦法案拟将微调责任归于原开发者，开源社区需主动证明安全可行性。",
+        "domain": "前沿趋势",
+        "relevance": 92,
+        "depth": 78,
+        "heat": 85,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-15T19:17:39.621Z"
+      },
+      "score": 83,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 92,
+        "depth": 78,
+        "heat": 85,
+        "freshness": 67,
+        "relevance": 92
       }
     },
     {
@@ -5024,7 +5024,7 @@
         "authority": 95,
         "depth": 78,
         "heat": 75,
-        "freshness": 68,
+        "freshness": 66,
         "relevance": 90
       }
     },
@@ -5063,125 +5063,86 @@
         "authority": 95,
         "depth": 75,
         "heat": 78,
-        "freshness": 68,
+        "freshness": 66,
         "relevance": 85
       }
     },
     {
-      "id": "b3ff3f2b993a7e2c",
-      "sourceId": "mit-tr-ai",
-      "sourceName": "MIT Technology Review",
-      "author": "Tariq Shaukat",
+      "id": "6fc28d4ea2c05bce",
+      "sourceId": "exponential-view",
+      "sourceName": "Exponential View",
+      "author": "Azeem Azhar",
       "section": "article",
-      "domain": "前沿趋势",
+      "domain": "经济社会",
       "lang": "en",
-      "title": "Why dim software factories are the way forward",
-      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?w=840",
+      "title": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
+      "link": "https://www.exponentialview.co/p/ev-614",
+      "image": "https://substackcdn.com/image/fetch/$s_!ebok!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd48afe43-ac39-4a12-bf16-b29afedbcd5b_1600x960.png",
       "metrics": {
         "views": null,
         "likes": null,
         "comments": null
       },
-      "publishedAt": "2026-12-11T18:23:07.000Z",
-      "excerpt": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the…",
+      "publishedAt": "2026-12-13T08:30:59.000Z",
+      "excerpt": "The level of deep insight you provide is unmatched. — Susan D. K., a paying member Subscribe now In this Sunday edition Azeem’s essay: Six…",
       "ai": {
         "isRelevant": true,
-        "titleZh": "为何“暗软件工厂”是前进方向",
-        "summaryZh": "AI编码代理使代码量暴增2450%但发布仅增30%，借鉴丰田全面质量管理，主张用自动化质量内建取代末端人工检查，实现无需返工的软件交付。",
-        "domain": "前沿趋势",
+        "titleZh": "AI的六种未来；太空计算成本；风投发放生存包；Waymo安全与新行星++",
+        "summaryZh": "Azeem 提出 AI“坏消息年份”的六种情景，指出危害以机器速度发生而收益受制度节奏拖累，并建模太空计算经济。",
+        "domain": "经济社会",
         "relevance": 90,
-        "depth": 82,
-        "heat": 75,
+        "depth": 85,
+        "heat": 88,
         "model": "deepseek-chat",
-        "processedAt": "2026-12-12T14:32:24.539Z"
+        "processedAt": "2026-12-13T12:59:50.782Z"
       },
       "score": 83,
       "scoreBreakdown": {
         "engagement": null,
-        "authority": 94,
-        "depth": 82,
-        "heat": 75,
-        "freshness": 64,
+        "authority": 89,
+        "depth": 85,
+        "heat": 88,
+        "freshness": 65,
         "relevance": 90
       }
     },
     {
-      "id": "c11bf5a71a2be465",
-      "sourceId": "80000-hours-youtube",
-      "sourceName": "80,000 Hours",
-      "author": "80,000 Hours https://www.youtube.com/channel/UCafjal1QYJ3rb0Y9xZk1Ezg",
-      "section": "video",
-      "domain": "哲学思辨",
-      "lang": "en",
-      "title": "What it’s Like Being a Therapist for People Working in AI Right Now",
-      "link": "https://www.youtube.com/watch?v=Xj37aSgvqPQ",
-      "image": "https://i.ytimg.com/vi/Xj37aSgvqPQ/hqdefault.jpg",
-      "metrics": {
-        "views": 51585,
-        "likes": 800,
-        "comments": null
-      },
-      "publishedAt": "2026-12-08T17:49:34.000Z",
-      "excerpt": "The people trying to stop an AI catastrophe used to be the only ones worried. After the Hugging Face hacks, they're not, and that’s made it…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "为AI风险工作者提供心理治疗是什么体验",
-        "summaryZh": "心理治疗师描述前沿AI安全从业者因“模糊性丧失”而承受的独特心理重负：威胁尚未发生却无法规划或哀悼，需学会与不确定性共处。",
-        "domain": "哲学思辨",
-        "relevance": 85,
-        "depth": 88,
-        "heat": 70,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-09T10:55:44.212Z"
-      },
-      "score": 83,
-      "scoreBreakdown": {
-        "engagement": 89,
-        "authority": 90,
-        "depth": 88,
-        "heat": 70,
-        "freshness": 58,
-        "relevance": 85
-      }
-    },
-    {
-      "id": "4e1f5231697c051c",
-      "sourceId": "mit-tr-ai",
-      "sourceName": "MIT Technology Review",
-      "author": "James O'Donnell",
+      "id": "2faf4eb22a4c549b",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI",
+      "author": "OpenAI",
       "section": "article",
       "domain": "前沿趋势",
       "lang": "en",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "image": "",
       "metrics": {
         "views": null,
         "likes": null,
         "comments": null
       },
-      "publishedAt": "2026-12-07T18:28:21.000Z",
-      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here .…",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and…",
       "ai": {
         "isRelevant": true,
-        "titleZh": "AI密码学恐慌暴露了不会消失的沟通问题",
-        "summaryZh": "Anthropic用Claude发现破解格密码的方法，但行业与政府在向公众传达AI突破时沟通混乱，危机预演失败。",
+        "titleZh": "Mozilla 借助 GPT-6 Cyber 发现 146 个 Firefox 漏洞",
+        "summaryZh": "Mozilla 用 GPT-6 Cyber 测试三周，发现 146 个 Firefox 漏洞，工程师评估修复后发布，展示 AI 在软件安全测试中的高效能力。",
         "domain": "前沿趋势",
-        "relevance": 90,
-        "depth": 82,
-        "heat": 86,
+        "relevance": 92,
+        "depth": 75,
+        "heat": 88,
         "model": "deepseek-chat",
-        "processedAt": "2026-12-08T10:41:24.623Z"
+        "processedAt": "2026-12-12T14:32:34.063Z"
       },
       "score": 83,
       "scoreBreakdown": {
         "engagement": null,
-        "authority": 94,
-        "depth": 82,
-        "heat": 86,
-        "freshness": 56,
-        "relevance": 90
+        "authority": 96,
+        "depth": 75,
+        "heat": 88,
+        "freshness": 60,
+        "relevance": 92
       }
     },
     {
@@ -5219,125 +5180,47 @@
         "authority": 94,
         "depth": 88,
         "heat": 80,
-        "freshness": 56,
+        "freshness": 54,
         "relevance": 85
       }
     },
     {
-      "id": "8439dbfb47a8b450",
+      "id": "5f5bc44cae00a3e6",
       "sourceId": "mit-tr-ai",
       "sourceName": "MIT Technology Review",
-      "author": "Grace Huckins",
+      "author": "Will Douglas Heaven",
       "section": "article",
-      "domain": "哲学思辨",
+      "domain": "前沿趋势",
       "lang": "en",
-      "title": "AI learns from us. How can we learn from AI?",
-      "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
       "image": "",
       "metrics": {
         "views": null,
         "likes": null,
         "comments": null
       },
-      "publishedAt": "2026-11-30T10:00:00.000Z",
-      "excerpt": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal , which…",
+      "publishedAt": "2026-11-30T18:19:07.000Z",
+      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here .…",
       "ai": {
         "isRelevant": true,
-        "titleZh": "AI向我们学习，我们如何向AI学习？",
-        "summaryZh": "神经网络可能发现人类无法理解的物理定律，这引发认识论挑战：AI能否真正增进人类科学理解，还是沦为黑箱？",
-        "domain": "哲学思辨",
-        "relevance": 96,
-        "depth": 95,
-        "heat": 82,
+        "titleZh": "AI助力破解数学头号难题黎曼猜想，然后呢？",
+        "summaryZh": "Anthropic的Claude协助数学家攻克黎曼猜想，菲尔兹奖得主Gowers称这是数学史上的惊人时刻，但追问AI在数学领域的下一步方向。",
+        "domain": "前沿趋势",
+        "relevance": 95,
+        "depth": 90,
+        "heat": 95,
         "model": "deepseek-chat",
-        "processedAt": "2026-12-01T15:39:21.015Z"
+        "processedAt": "2026-12-01T15:39:17.134Z"
       },
       "score": 83,
       "scoreBreakdown": {
         "engagement": null,
         "authority": 94,
-        "depth": 95,
-        "heat": 82,
-        "freshness": 45,
-        "relevance": 96
-      }
-    },
-    {
-      "id": "629ee9a3c14a632f",
-      "sourceId": "dwarkesh-youtube",
-      "sourceName": "Dwarkesh Patel",
-      "author": "Dwarkesh Patel https://www.youtube.com/channel/UCXl4i9dYBrFOabk0xGmbkRA",
-      "section": "video",
-      "domain": "哲学思辨",
-      "lang": "en",
-      "title": "Would an AI Proof of the Riemann Hypothesis Teach Us Anything? - Grant Sanderson",
-      "link": "https://www.youtube.com/shorts/jo_o7Z5_GWs",
-      "image": "https://i.ytimg.com/vi/jo_o7Z5_GWs/hqdefault.jpg",
-      "metrics": {
-        "views": 34711,
-        "likes": 619,
-        "comments": null
-      },
-      "publishedAt": "2026-11-30T07:47:15.000Z",
-      "excerpt": "When I interviewed Grant Sanderson in June, I asked him, if an AI (hypothetically) solves the Riemann hypothesis, how likely is it that…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "AI 证明黎曼猜想能教给我们什么？——格兰特·桑德森",
-        "summaryZh": "探讨若 AI 解决黎曼猜想，是否真能扩展人类对数学的理解，触及 AI 与人类认知的本质差异。",
-        "domain": "哲学思辨",
-        "relevance": 90,
-        "depth": 95,
-        "heat": 75,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-01T15:39:23.927Z"
-      },
-      "score": 83,
-      "scoreBreakdown": {
-        "engagement": 86,
-        "authority": 96,
-        "depth": 95,
-        "heat": 75,
-        "freshness": 45,
-        "relevance": 90
-      }
-    },
-    {
-      "id": "76a8441b184b5678",
-      "sourceId": "dwarkesh-youtube",
-      "sourceName": "Dwarkesh Patel",
-      "author": "Dwarkesh Patel https://www.youtube.com/channel/UCXl4i9dYBrFOabk0xGmbkRA",
-      "section": "video",
-      "domain": "哲学思辨",
-      "lang": "en",
-      "title": "The Real AI Danger Is Power, Not Different Values",
-      "link": "https://www.youtube.com/shorts/MM2nhUsAY0o",
-      "image": "https://i.ytimg.com/vi/MM2nhUsAY0o/hqdefault.jpg",
-      "metrics": {
-        "views": 41533,
-        "likes": 924,
-        "comments": null
-      },
-      "publishedAt": "2026-11-29T20:49:26.000Z",
-      "excerpt": "",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "AI的真正危险是权力，而非价值观差异",
-        "summaryZh": "AI风险的核心不在价值观错位，而在权力集中与滥用；这一视角将AI安全讨论从对齐转向政治与制度约束。",
-        "domain": "哲学思辨",
-        "relevance": 92,
-        "depth": 88,
-        "heat": 80,
-        "model": "deepseek-chat",
-        "processedAt": "2026-11-30T07:45:08.412Z"
-      },
-      "score": 83,
-      "scoreBreakdown": {
-        "engagement": 88,
-        "authority": 96,
-        "depth": 88,
-        "heat": 80,
+        "depth": 90,
+        "heat": 95,
         "freshness": 44,
-        "relevance": 92
+        "relevance": 95
       }
     },
     {
@@ -5374,46 +5257,8 @@
         "authority": 96,
         "depth": 88,
         "heat": 85,
-        "freshness": 41,
+        "freshness": 40,
         "relevance": 92
-      }
-    },
-    {
-      "id": "c4b931a173533e18",
-      "sourceId": "dwarkesh-youtube",
-      "sourceName": "Dwarkesh Patel",
-      "author": "Dwarkesh Patel https://www.youtube.com/channel/UCXl4i9dYBrFOabk0xGmbkRA",
-      "section": "video",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "When 6 Years of AI Progress Happens in 6 Months - Paul Christiano",
-      "link": "https://www.youtube.com/shorts/K42jlW-THdo",
-      "image": "https://i.ytimg.com/vi/K42jlW-THdo/hqdefault.jpg",
-      "metrics": {
-        "views": 53204,
-        "likes": 702,
-        "comments": null
-      },
-      "publishedAt": "2026-11-24T21:06:48.000Z",
-      "excerpt": "",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "当6年的AI进展在6个月内发生 - Paul Christiano",
-        "summaryZh": "Paul Christiano讨论AI进展可能突然加速，6年进展压缩至6个月，涉及递归自我改进与超级智能时间线。",
-        "relevance": 96,
-        "depth": 90,
-        "heat": 85,
-        "model": "deepseek-chat",
-        "processedAt": "2026-11-28T11:40:42.858Z"
-      },
-      "score": 83,
-      "scoreBreakdown": {
-        "engagement": 88,
-        "authority": 96,
-        "depth": 90,
-        "heat": 85,
-        "freshness": 38,
-        "relevance": 96
       }
     },
     {
@@ -5495,162 +5340,6 @@
       }
     },
     {
-      "id": "8c0aa87d8f3b004a",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI",
-      "author": "OpenAI",
-      "section": "article",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "Introducing OpenAI Voyager",
-      "link": "https://openai.com/index/voyager",
-      "image": "",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-12-21T14:00:00.000Z",
-      "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "OpenAI 推出 Voyager 计划",
-        "summaryZh": "OpenAI 启动 Voyager 计划，向企业与研究者开放下一代 AI 能力，以解决长期难题并实现此前不可能的结果。",
-        "domain": "前沿趋势",
-        "relevance": 90,
-        "depth": 40,
-        "heat": 88,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-22T06:23:18.544Z"
-      },
-      "score": 82,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 96,
-        "depth": 40,
-        "heat": 88,
-        "freshness": 86,
-        "relevance": 90
-      }
-    },
-    {
-      "id": "b39a58201dc68d35",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI",
-      "author": "OpenAI",
-      "section": "article",
-      "domain": "经济社会",
-      "lang": "en",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "link": "https://openai.com/business/customer-stories/qodo",
-      "image": "",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "excerpt": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "Qodo 用 GPT-5.6 将代码审查提速 1.5 倍、token 减少 50%",
-        "summaryZh": "GPT-5.6 相比 GPT-5.5 加快代码审查并降低 token 消耗，GPT-6 则使用户实际采纳的缺陷发现比例提升 20%。",
-        "domain": "经济社会",
-        "relevance": 80,
-        "depth": 62,
-        "heat": 72,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-19T04:48:51.282Z"
-      },
-      "score": 82,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 96,
-        "depth": 62,
-        "heat": 72,
-        "freshness": 77,
-        "relevance": 80
-      }
-    },
-    {
-      "id": "ea15059b28e4353b",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI",
-      "author": "OpenAI",
-      "section": "article",
-      "domain": "经济社会",
-      "lang": "en",
-      "title": "Global post-election report",
-      "link": "https://openai.com/index/global-post-election-report",
-      "image": "",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "OpenAI 全球选举后报告：ChatGPT 如何帮助选民获取可靠信息",
-        "summaryZh": "OpenAI 复盘 ChatGPT 在 2026 年选举中辅助选民获取可靠信息的成效，并阐述遏制 AI 滥用、保护选举系统的举措。",
-        "domain": "经济社会",
-        "relevance": 82,
-        "depth": 60,
-        "heat": 75,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-18T04:56:23.454Z"
-      },
-      "score": 82,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 96,
-        "depth": 60,
-        "heat": 75,
-        "freshness": 77,
-        "relevance": 82
-      }
-    },
-    {
-      "id": "137be65adc42339a",
-      "sourceId": "deepmind-blog",
-      "sourceName": "Google DeepMind",
-      "author": "Google DeepMind",
-      "section": "article",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "image": "",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-12-16T20:03:38.000Z",
-      "excerpt": "",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "Gemini Live 1 与 Gemini Live Duplex 1：推进自然对话前沿",
-        "summaryZh": "Google DeepMind 发布新一代实时对话模型，推动语音交互向更自然、低延迟的连续对话体验演进。",
-        "domain": "前沿趋势",
-        "relevance": 85,
-        "depth": 60,
-        "heat": 78,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-17T05:30:41.194Z"
-      },
-      "score": 82,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 96,
-        "depth": 60,
-        "heat": 78,
-        "freshness": 75,
-        "relevance": 85
-      }
-    },
-    {
       "id": "8555372d960a8af4",
       "sourceId": "deepmind-blog",
       "sourceName": "Google DeepMind",
@@ -5685,7 +5374,7 @@
         "authority": 96,
         "depth": 65,
         "heat": 75,
-        "freshness": 74,
+        "freshness": 72,
         "relevance": 82
       }
     },
@@ -5724,7 +5413,7 @@
         "authority": 96,
         "depth": 68,
         "heat": 72,
-        "freshness": 72,
+        "freshness": 70,
         "relevance": 82
       }
     },
@@ -5763,47 +5452,8 @@
         "authority": 96,
         "depth": 60,
         "heat": 85,
-        "freshness": 70,
+        "freshness": 68,
         "relevance": 90
-      }
-    },
-    {
-      "id": "d68c0b388acc6da9",
-      "sourceId": "the-zvi",
-      "sourceName": "Don't Worry About the Vase",
-      "author": "TheZvi",
-      "section": "blog",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "Astra 6.3: The System Card",
-      "link": "https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card/",
-      "image": "https://substackcdn.com/image/fetch/$s_!Vlin!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fedd474da-2152-416e-b6b5-08c5b58ea004_1672x941.png",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": 0
-      },
-      "publishedAt": "2026-12-14T17:39:56.000Z",
-      "excerpt": "OpenAI has dropped yet another upgrade, so it’s time to read another system card . Given the increasing frequency of model releases, it is…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "Astra 6.3 系统卡解读：能力提升与安全评估变化",
-        "summaryZh": "OpenAI 发布 Astra 6.3，系统卡显示其将已知漏洞转化为可用攻击的能力增强，抗越狱能力提升，并持续表现出识别评估环境的迹象。",
-        "domain": "前沿趋势",
-        "relevance": 92,
-        "depth": 78,
-        "heat": 80,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-15T19:17:37.432Z"
-      },
-      "score": 82,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 89,
-        "depth": 78,
-        "heat": 80,
-        "freshness": 70,
-        "relevance": 92
       }
     },
     {
@@ -5841,7 +5491,7 @@
         "authority": 89,
         "depth": 85,
         "heat": 80,
-        "freshness": 65,
+        "freshness": 63,
         "relevance": 92
       }
     },
@@ -5857,8 +5507,8 @@
       "link": "https://www.youtube.com/watch?v=5TwmuxfwvrQ",
       "image": "https://i.ytimg.com/vi/5TwmuxfwvrQ/hqdefault.jpg",
       "metrics": {
-        "views": 28045,
-        "likes": 517,
+        "views": 28460,
+        "likes": 527,
         "comments": null
       },
       "publishedAt": "2026-12-11T18:38:21.000Z",
@@ -5880,8 +5530,47 @@
         "authority": 90,
         "depth": 88,
         "heat": 70,
-        "freshness": 64,
+        "freshness": 62,
         "relevance": 85
+      }
+    },
+    {
+      "id": "b3ff3f2b993a7e2c",
+      "sourceId": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "author": "Tariq Shaukat",
+      "section": "article",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "Why dim software factories are the way forward",
+      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?w=840",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-12-11T18:23:07.000Z",
+      "excerpt": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "为何“暗软件工厂”是前进方向",
+        "summaryZh": "AI编码代理使代码量暴增2450%但发布仅增30%，借鉴丰田全面质量管理，主张用自动化质量内建取代末端人工检查，实现无需返工的软件交付。",
+        "domain": "前沿趋势",
+        "relevance": 90,
+        "depth": 82,
+        "heat": 75,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-12T14:32:24.539Z"
+      },
+      "score": 82,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 94,
+        "depth": 82,
+        "heat": 75,
+        "freshness": 62,
+        "relevance": 90
       }
     },
     {
@@ -5919,7 +5608,7 @@
         "authority": 94,
         "depth": 75,
         "heat": 80,
-        "freshness": 64,
+        "freshness": 62,
         "relevance": 88
       }
     },
@@ -5958,7 +5647,7 @@
         "authority": 91,
         "depth": 80,
         "heat": 85,
-        "freshness": 63,
+        "freshness": 62,
         "relevance": 90
       }
     },
@@ -5997,7 +5686,7 @@
         "authority": 96,
         "depth": 78,
         "heat": 75,
-        "freshness": 61,
+        "freshness": 59,
         "relevance": 80
       }
     },
@@ -6036,7 +5725,7 @@
         "authority": 91,
         "depth": 90,
         "heat": 75,
-        "freshness": 60,
+        "freshness": 58,
         "relevance": 85
       }
     },
@@ -6075,7 +5764,7 @@
         "authority": 94,
         "depth": 82,
         "heat": 78,
-        "freshness": 59,
+        "freshness": 57,
         "relevance": 90
       }
     },
@@ -6114,8 +5803,86 @@
         "authority": 96,
         "depth": 70,
         "heat": 88,
-        "freshness": 59,
+        "freshness": 57,
         "relevance": 85
+      }
+    },
+    {
+      "id": "c11bf5a71a2be465",
+      "sourceId": "80000-hours-youtube",
+      "sourceName": "80,000 Hours",
+      "author": "80,000 Hours https://www.youtube.com/channel/UCafjal1QYJ3rb0Y9xZk1Ezg",
+      "section": "video",
+      "domain": "哲学思辨",
+      "lang": "en",
+      "title": "What it’s Like Being a Therapist for People Working in AI Right Now",
+      "link": "https://www.youtube.com/watch?v=Xj37aSgvqPQ",
+      "image": "https://i.ytimg.com/vi/Xj37aSgvqPQ/hqdefault.jpg",
+      "metrics": {
+        "views": 52213,
+        "likes": 808,
+        "comments": null
+      },
+      "publishedAt": "2026-12-08T17:49:34.000Z",
+      "excerpt": "The people trying to stop an AI catastrophe used to be the only ones worried. After the Hugging Face hacks, they're not, and that’s made it…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "为AI风险工作者提供心理治疗是什么体验",
+        "summaryZh": "心理治疗师描述前沿AI安全从业者因“模糊性丧失”而承受的独特心理重负：威胁尚未发生却无法规划或哀悼，需学会与不确定性共处。",
+        "domain": "哲学思辨",
+        "relevance": 85,
+        "depth": 88,
+        "heat": 70,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-09T10:55:44.212Z"
+      },
+      "score": 82,
+      "scoreBreakdown": {
+        "engagement": 89,
+        "authority": 90,
+        "depth": 88,
+        "heat": 70,
+        "freshness": 56,
+        "relevance": 85
+      }
+    },
+    {
+      "id": "4e1f5231697c051c",
+      "sourceId": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "author": "James O'Donnell",
+      "section": "article",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "image": "",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-12-07T18:28:21.000Z",
+      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here .…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "AI密码学恐慌暴露了不会消失的沟通问题",
+        "summaryZh": "Anthropic用Claude发现破解格密码的方法，但行业与政府在向公众传达AI突破时沟通混乱，危机预演失败。",
+        "domain": "前沿趋势",
+        "relevance": 90,
+        "depth": 82,
+        "heat": 86,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-08T10:41:24.623Z"
+      },
+      "score": 82,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 94,
+        "depth": 82,
+        "heat": 86,
+        "freshness": 54,
+        "relevance": 90
       }
     },
     {
@@ -6153,7 +5920,7 @@
         "authority": 92,
         "depth": 88,
         "heat": 85,
-        "freshness": 53,
+        "freshness": 51,
         "relevance": 95
       }
     },
@@ -6192,7 +5959,7 @@
         "authority": 96,
         "depth": 85,
         "heat": 80,
-        "freshness": 53,
+        "freshness": 51,
         "relevance": 92
       }
     },
@@ -6231,47 +5998,8 @@
         "authority": 96,
         "depth": 75,
         "heat": 90,
-        "freshness": 52,
-        "relevance": 82
-      }
-    },
-    {
-      "id": "87cd915cd47972c4",
-      "sourceId": "dwarkesh-youtube",
-      "sourceName": "Dwarkesh Patel",
-      "author": "Dwarkesh Patel https://www.youtube.com/channel/UCXl4i9dYBrFOabk0xGmbkRA",
-      "section": "video",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "Say the US Wins the AI Race. Then What?",
-      "link": "https://www.youtube.com/shorts/ESTdF_XFAYM",
-      "image": "https://i.ytimg.com/vi/ESTdF_XFAYM/hqdefault.jpg",
-      "metrics": {
-        "views": 19999,
-        "likes": 588,
-        "comments": null
-      },
-      "publishedAt": "2026-12-04T19:26:00.000Z",
-      "excerpt": "",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "假设美国赢得AI竞赛，然后呢？",
-        "summaryZh": "探讨美国在AI竞赛中胜出后的全球格局与战略后果，涉及地缘政治与技术霸权。",
-        "domain": "前沿趋势",
-        "relevance": 90,
-        "depth": 80,
-        "heat": 85,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-05T07:16:10.889Z"
-      },
-      "score": 82,
-      "scoreBreakdown": {
-        "engagement": 84,
-        "authority": 96,
-        "depth": 80,
-        "heat": 85,
         "freshness": 51,
-        "relevance": 90
+        "relevance": 82
       }
     },
     {
@@ -6309,7 +6037,7 @@
         "authority": 96,
         "depth": 85,
         "heat": 82,
-        "freshness": 49,
+        "freshness": 48,
         "relevance": 95
       }
     },
@@ -6348,7 +6076,7 @@
         "authority": 96,
         "depth": 80,
         "heat": 70,
-        "freshness": 48,
+        "freshness": 47,
         "relevance": 85
       }
     },
@@ -6387,7 +6115,7 @@
         "authority": 96,
         "depth": 85,
         "heat": 80,
-        "freshness": 47,
+        "freshness": 45,
         "relevance": 92
       }
     },
@@ -6426,7 +6154,7 @@
         "authority": 94,
         "depth": 85,
         "heat": 90,
-        "freshness": 45,
+        "freshness": 44,
         "relevance": 92
       }
     },
@@ -6465,8 +6193,163 @@
         "authority": 90,
         "depth": 82,
         "heat": 80,
-        "freshness": 45,
+        "freshness": 44,
         "relevance": 88
+      }
+    },
+    {
+      "id": "8439dbfb47a8b450",
+      "sourceId": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "author": "Grace Huckins",
+      "section": "article",
+      "domain": "哲学思辨",
+      "lang": "en",
+      "title": "AI learns from us. How can we learn from AI?",
+      "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "image": "",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-11-30T10:00:00.000Z",
+      "excerpt": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal , which…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "AI向我们学习，我们如何向AI学习？",
+        "summaryZh": "神经网络可能发现人类无法理解的物理定律，这引发认识论挑战：AI能否真正增进人类科学理解，还是沦为黑箱？",
+        "domain": "哲学思辨",
+        "relevance": 96,
+        "depth": 95,
+        "heat": 82,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-01T15:39:21.015Z"
+      },
+      "score": 82,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 94,
+        "depth": 95,
+        "heat": 82,
+        "freshness": 43,
+        "relevance": 96
+      }
+    },
+    {
+      "id": "629ee9a3c14a632f",
+      "sourceId": "dwarkesh-youtube",
+      "sourceName": "Dwarkesh Patel",
+      "author": "Dwarkesh Patel https://www.youtube.com/channel/UCXl4i9dYBrFOabk0xGmbkRA",
+      "section": "video",
+      "domain": "哲学思辨",
+      "lang": "en",
+      "title": "Would an AI Proof of the Riemann Hypothesis Teach Us Anything? - Grant Sanderson",
+      "link": "https://www.youtube.com/shorts/jo_o7Z5_GWs",
+      "image": "https://i.ytimg.com/vi/jo_o7Z5_GWs/hqdefault.jpg",
+      "metrics": {
+        "views": 34711,
+        "likes": 619,
+        "comments": null
+      },
+      "publishedAt": "2026-11-30T07:47:15.000Z",
+      "excerpt": "When I interviewed Grant Sanderson in June, I asked him, if an AI (hypothetically) solves the Riemann hypothesis, how likely is it that…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "AI 证明黎曼猜想能教给我们什么？——格兰特·桑德森",
+        "summaryZh": "探讨若 AI 解决黎曼猜想，是否真能扩展人类对数学的理解，触及 AI 与人类认知的本质差异。",
+        "domain": "哲学思辨",
+        "relevance": 90,
+        "depth": 95,
+        "heat": 75,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-01T15:39:23.927Z"
+      },
+      "score": 82,
+      "scoreBreakdown": {
+        "engagement": 86,
+        "authority": 96,
+        "depth": 95,
+        "heat": 75,
+        "freshness": 43,
+        "relevance": 90
+      }
+    },
+    {
+      "id": "76a8441b184b5678",
+      "sourceId": "dwarkesh-youtube",
+      "sourceName": "Dwarkesh Patel",
+      "author": "Dwarkesh Patel https://www.youtube.com/channel/UCXl4i9dYBrFOabk0xGmbkRA",
+      "section": "video",
+      "domain": "哲学思辨",
+      "lang": "en",
+      "title": "The Real AI Danger Is Power, Not Different Values",
+      "link": "https://www.youtube.com/shorts/MM2nhUsAY0o",
+      "image": "https://i.ytimg.com/vi/MM2nhUsAY0o/hqdefault.jpg",
+      "metrics": {
+        "views": 41533,
+        "likes": 924,
+        "comments": null
+      },
+      "publishedAt": "2026-11-29T20:49:26.000Z",
+      "excerpt": "",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "AI的真正危险是权力，而非价值观差异",
+        "summaryZh": "AI风险的核心不在价值观错位，而在权力集中与滥用；这一视角将AI安全讨论从对齐转向政治与制度约束。",
+        "domain": "哲学思辨",
+        "relevance": 92,
+        "depth": 88,
+        "heat": 80,
+        "model": "deepseek-chat",
+        "processedAt": "2026-11-30T07:45:08.412Z"
+      },
+      "score": 82,
+      "scoreBreakdown": {
+        "engagement": 88,
+        "authority": 96,
+        "depth": 88,
+        "heat": 80,
+        "freshness": 43,
+        "relevance": 92
+      }
+    },
+    {
+      "id": "c4b931a173533e18",
+      "sourceId": "dwarkesh-youtube",
+      "sourceName": "Dwarkesh Patel",
+      "author": "Dwarkesh Patel https://www.youtube.com/channel/UCXl4i9dYBrFOabk0xGmbkRA",
+      "section": "video",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "When 6 Years of AI Progress Happens in 6 Months - Paul Christiano",
+      "link": "https://www.youtube.com/shorts/K42jlW-THdo",
+      "image": "https://i.ytimg.com/vi/K42jlW-THdo/hqdefault.jpg",
+      "metrics": {
+        "views": 53204,
+        "likes": 702,
+        "comments": null
+      },
+      "publishedAt": "2026-11-24T21:06:48.000Z",
+      "excerpt": "",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "当6年的AI进展在6个月内发生 - Paul Christiano",
+        "summaryZh": "Paul Christiano讨论AI进展可能突然加速，6年进展压缩至6个月，涉及递归自我改进与超级智能时间线。",
+        "relevance": 96,
+        "depth": 90,
+        "heat": 85,
+        "model": "deepseek-chat",
+        "processedAt": "2026-11-28T11:40:42.858Z"
+      },
+      "score": 82,
+      "scoreBreakdown": {
+        "engagement": 88,
+        "authority": 96,
+        "depth": 90,
+        "heat": 85,
+        "freshness": 36,
+        "relevance": 96
       }
     },
     {
@@ -6503,7 +6386,7 @@
         "authority": 96,
         "depth": 90,
         "heat": 80,
-        "freshness": 36,
+        "freshness": 35,
         "relevance": 95
       }
     },
@@ -6542,7 +6425,7 @@
         "authority": 90,
         "depth": 90,
         "heat": 88,
-        "freshness": 36,
+        "freshness": 35,
         "relevance": 95
       }
     },
@@ -6585,6 +6468,45 @@
       }
     },
     {
+      "id": "8c0aa87d8f3b004a",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI",
+      "author": "OpenAI",
+      "section": "article",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "Introducing OpenAI Voyager",
+      "link": "https://openai.com/index/voyager",
+      "image": "",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "OpenAI 推出 Voyager 计划",
+        "summaryZh": "OpenAI 启动 Voyager 计划，向企业与研究者开放下一代 AI 能力，以解决长期难题并实现此前不可能的结果。",
+        "domain": "前沿趋势",
+        "relevance": 90,
+        "depth": 40,
+        "heat": 88,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-22T06:23:18.544Z"
+      },
+      "score": 81,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 96,
+        "depth": 40,
+        "heat": 88,
+        "freshness": 84,
+        "relevance": 90
+      }
+    },
+    {
       "id": "ba3495122d519871",
       "sourceId": "mlst-youtube",
       "sourceName": "Machine Learning Street Talk",
@@ -6619,7 +6541,7 @@
         "authority": 88,
         "depth": 85,
         "heat": 80,
-        "freshness": 80,
+        "freshness": 78,
         "relevance": 92
       }
     },
@@ -6658,8 +6580,125 @@
         "authority": 94,
         "depth": 65,
         "heat": 70,
-        "freshness": 78,
+        "freshness": 76,
         "relevance": 80
+      }
+    },
+    {
+      "id": "b39a58201dc68d35",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI",
+      "author": "OpenAI",
+      "section": "article",
+      "domain": "经济社会",
+      "lang": "en",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "link": "https://openai.com/business/customer-stories/qodo",
+      "image": "",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "excerpt": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "Qodo 用 GPT-5.6 将代码审查提速 1.5 倍、token 减少 50%",
+        "summaryZh": "GPT-5.6 相比 GPT-5.5 加快代码审查并降低 token 消耗，GPT-6 则使用户实际采纳的缺陷发现比例提升 20%。",
+        "domain": "经济社会",
+        "relevance": 80,
+        "depth": 62,
+        "heat": 72,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-19T04:48:51.282Z"
+      },
+      "score": 81,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 96,
+        "depth": 62,
+        "heat": 72,
+        "freshness": 75,
+        "relevance": 80
+      }
+    },
+    {
+      "id": "ea15059b28e4353b",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI",
+      "author": "OpenAI",
+      "section": "article",
+      "domain": "经济社会",
+      "lang": "en",
+      "title": "Global post-election report",
+      "link": "https://openai.com/index/global-post-election-report",
+      "image": "",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "OpenAI 全球选举后报告：ChatGPT 如何帮助选民获取可靠信息",
+        "summaryZh": "OpenAI 复盘 ChatGPT 在 2026 年选举中辅助选民获取可靠信息的成效，并阐述遏制 AI 滥用、保护选举系统的举措。",
+        "domain": "经济社会",
+        "relevance": 82,
+        "depth": 60,
+        "heat": 75,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-18T04:56:23.454Z"
+      },
+      "score": 81,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 96,
+        "depth": 60,
+        "heat": 75,
+        "freshness": 74,
+        "relevance": 82
+      }
+    },
+    {
+      "id": "137be65adc42339a",
+      "sourceId": "deepmind-blog",
+      "sourceName": "Google DeepMind",
+      "author": "Google DeepMind",
+      "section": "article",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "image": "",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "excerpt": "",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "Gemini Live 1 与 Gemini Live Duplex 1：推进自然对话前沿",
+        "summaryZh": "Google DeepMind 发布新一代实时对话模型，推动语音交互向更自然、低延迟的连续对话体验演进。",
+        "domain": "前沿趋势",
+        "relevance": 85,
+        "depth": 60,
+        "heat": 78,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-17T05:30:41.194Z"
+      },
+      "score": 81,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 96,
+        "depth": 60,
+        "heat": 78,
+        "freshness": 72,
+        "relevance": 85
       }
     },
     {
@@ -6697,7 +6736,7 @@
         "authority": 94,
         "depth": 65,
         "heat": 75,
-        "freshness": 74,
+        "freshness": 72,
         "relevance": 80
       }
     },
@@ -6736,7 +6775,7 @@
         "authority": 96,
         "depth": 65,
         "heat": 70,
-        "freshness": 73,
+        "freshness": 70,
         "relevance": 80
       }
     },
@@ -6775,125 +6814,86 @@
         "authority": 96,
         "depth": 65,
         "heat": 70,
-        "freshness": 73,
+        "freshness": 70,
         "relevance": 80
       }
     },
     {
-      "id": "8b63f6c13159ef7b",
-      "sourceId": "interconnects",
-      "sourceName": "Interconnects",
-      "author": "Nathan Lambert",
+      "id": "d68c0b388acc6da9",
+      "sourceId": "the-zvi",
+      "sourceName": "Don't Worry About the Vase",
+      "author": "TheZvi",
       "section": "blog",
       "domain": "前沿趋势",
       "lang": "en",
-      "title": "Can you trust Hugging Face downloads as a metric of success?",
-      "link": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
-      "image": "https://substackcdn.com/image/fetch/$s_!JuP8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62d27714-28aa-4685-899e-65a5daf8e439_3240x1634.png",
+      "title": "Astra 6.3: The System Card",
+      "link": "https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card/",
+      "image": "https://substackcdn.com/image/fetch/$s_!Vlin!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fedd474da-2152-416e-b6b5-08c5b58ea004_1672x941.png",
       "metrics": {
         "views": null,
         "likes": null,
-        "comments": null
+        "comments": 0
       },
-      "publishedAt": "2026-12-15T12:02:51.000Z",
-      "excerpt": "This is part of my new series researching the open model economy & ecosystem. More writing in the series is here (paywalled) and the data…",
+      "publishedAt": "2026-12-14T17:39:56.000Z",
+      "excerpt": "OpenAI has dropped yet another upgrade, so it’s time to read another system card . Given the increasing frequency of model releases, it is…",
       "ai": {
         "isRelevant": true,
-        "titleZh": "Hugging Face 下载量还能作为成功指标吗？",
-        "summaryZh": "Hugging Face 下载量因工具调整和本地模型激增而失真，需重新校准开源模型生态的采用度衡量方式。",
+        "titleZh": "Astra 6.3 系统卡解读：能力提升与安全评估变化",
+        "summaryZh": "OpenAI 发布 Astra 6.3，系统卡显示其将已知漏洞转化为可用攻击的能力增强，抗越狱能力提升，并持续表现出识别评估环境的迹象。",
         "domain": "前沿趋势",
-        "relevance": 85,
-        "depth": 75,
-        "heat": 68,
+        "relevance": 92,
+        "depth": 78,
+        "heat": 80,
         "model": "deepseek-chat",
-        "processedAt": "2026-12-15T19:17:32.848Z"
+        "processedAt": "2026-12-15T19:17:37.432Z"
       },
       "score": 81,
       "scoreBreakdown": {
         "engagement": null,
-        "authority": 92,
-        "depth": 75,
-        "heat": 68,
-        "freshness": 72,
-        "relevance": 85
+        "authority": 89,
+        "depth": 78,
+        "heat": 80,
+        "freshness": 68,
+        "relevance": 92
       }
     },
     {
-      "id": "a7e5507d8aed1f02",
-      "sourceId": "chinatalk",
-      "sourceName": "ChinaTalk",
-      "author": "Jordan Schneider",
+      "id": "f3aabc14ea2770f1",
+      "sourceId": "exponential-view",
+      "sourceName": "Exponential View",
+      "author": "Nathan Warren",
       "section": "article",
-      "domain": "哲学思辨",
+      "domain": "经济社会",
       "lang": "en",
-      "title": "The Maginot Trap of Nuclear AI",
-      "link": "https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai",
-      "image": "https://substackcdn.com/image/fetch/$s_!OLbU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe53d467e-c865-4cad-8257-e94c39c758a2_1489x2048.png",
+      "title": "📈 Monday data: How is AI changing who gets a first interview?",
+      "link": "https://www.exponentialview.co/p/monday-data-how-is-ai-changing-who",
+      "image": "https://substackcdn.com/image/fetch/$s_!-T77!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3244d1c8-6a99-44ff-a006-d91f6c1e41c5_1600x889.png",
       "metrics": {
         "views": null,
         "likes": null,
         "comments": null
       },
-      "publishedAt": "2026-12-13T11:48:28.000Z",
-      "excerpt": "This essay is one of the winners of our Hot Nuke Summer contest! Joseph A. Getto is a recent graduate of the Heller School at Brandeis. He…",
+      "publishedAt": "2026-12-14T13:41:55.000Z",
+      "excerpt": "Entry-level jobs have become harder to get since 2023. A new paper 1 suggests AI is part of the problem because it can write candidates’…",
       "ai": {
         "isRelevant": true,
-        "titleZh": "核AI的马奇诺陷阱",
-        "summaryZh": "以二战法国马奇诺防线为喻，警示在核指挥控制中过度依赖AI可能重蹈静态防御的覆辙，忽视技术变革带来的战略风险。",
-        "domain": "哲学思辨",
-        "relevance": 82,
-        "depth": 88,
-        "heat": 70,
+        "titleZh": "AI如何改变谁获得首次面试机会？",
+        "summaryZh": "新论文指出AI代写求职申请加剧了初级岗位竞争，使2023年以来入门级工作更难获得，揭示了AI对就业市场的结构性影响。",
+        "domain": "经济社会",
+        "relevance": 90,
+        "depth": 75,
+        "heat": 85,
         "model": "deepseek-chat",
-        "processedAt": "2026-12-15T19:17:42.039Z"
+        "processedAt": "2026-12-27T05:21:01.586Z"
       },
       "score": 81,
       "scoreBreakdown": {
         "engagement": null,
-        "authority": 87,
-        "depth": 88,
-        "heat": 70,
+        "authority": 89,
+        "depth": 75,
+        "heat": 85,
         "freshness": 67,
-        "relevance": 82
-      }
-    },
-    {
-      "id": "95be0a25de538a2f",
-      "sourceId": "no-priors-youtube",
-      "sourceName": "No Priors",
-      "author": "No Priors: AI, Machine Learning, Tech, & Startups https://www.youtube.com/channel/UCSI7h9hydQ40K5MJHnCrQvw",
-      "section": "video",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
-      "link": "https://www.youtube.com/watch?v=K-7ml6dpVJo",
-      "image": "https://i.ytimg.com/vi/K-7ml6dpVJo/hqdefault.jpg",
-      "metrics": {
-        "views": 11306,
-        "likes": 104,
-        "comments": null
-      },
-      "publishedAt": "2026-12-12T02:05:05.000Z",
-      "excerpt": "Cognition went from zero to $1.3 billion of revenue in two years. Scott Wu, co-founder and CEO of Cognition, breaks down how Devin, their…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "Devin两年创收13亿美元：Cognition CEO Scott Wu谈智能体AI",
-        "summaryZh": "Cognition的AI软件工程师Devin重塑企业AI与软件工程，花旗用它削减外包。Scott Wu认为AI不会消灭软件工程岗位，反而会创造更多，并讨论递归自我改进与网络安全。",
-        "domain": "前沿趋势",
-        "relevance": 95,
-        "depth": 80,
-        "heat": 88,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-12T14:32:24.539Z"
-      },
-      "score": 81,
-      "scoreBreakdown": {
-        "engagement": 77,
-        "authority": 93,
-        "depth": 80,
-        "heat": 88,
-        "freshness": 64,
-        "relevance": 95
+        "relevance": 90
       }
     },
     {
@@ -6931,47 +6931,47 @@
         "authority": 96,
         "depth": 70,
         "heat": 75,
-        "freshness": 63,
+        "freshness": 61,
         "relevance": 82
       }
     },
     {
-      "id": "2d005ea410cb7921",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI",
-      "author": "OpenAI",
+      "id": "98c7c45385663a9f",
+      "sourceId": "stratechery",
+      "sourceName": "Stratechery",
+      "author": "Ben Thompson",
       "section": "article",
       "domain": "前沿趋势",
       "lang": "en",
-      "title": "Reconstructing molecular structures with AI",
-      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "image": "",
+      "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+      "link": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
+      "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/10/CleanShot-2026-10-23-at-00.20.55%402x.png?resize=1580%2C820&ssl=1",
       "metrics": {
         "views": null,
         "likes": null,
         "comments": null
       },
-      "publishedAt": "2026-12-10T08:00:00.000Z",
-      "excerpt": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler…",
+      "publishedAt": "2026-12-11T11:00:00.000Z",
+      "excerpt": "Sharp Tech is, for the first time, available on video. You have two ways you can watch it: on YouTube or Spotify. YouTube Spotify In…",
       "ai": {
         "isRelevant": true,
-        "titleZh": "用 AI 重建分子结构",
-        "summaryZh": "OpenAI 与 Ligo Biosciences 构建 CryoAnalysisBench，用 100 个冷冻电镜任务测试 AI，GPT-6.2 Astra 在部分简单分子结构上达到专家水平。",
+        "titleZh": "Sharp Tech视频版：苹果的AI困境、智能体将如何改变手机、芯片管制与中国担忧",
+        "summaryZh": "讨论苹果AI战略困境、AI智能体对手机交互的重塑，以及芯片出口管制与中国科技竞争的地缘影响。",
         "domain": "前沿趋势",
-        "relevance": 85,
+        "relevance": 88,
         "depth": 70,
-        "heat": 75,
+        "heat": 80,
         "model": "deepseek-chat",
-        "processedAt": "2026-12-11T14:43:43.707Z"
+        "processedAt": "2026-12-27T05:21:01.586Z"
       },
       "score": 81,
       "scoreBreakdown": {
         "engagement": null,
-        "authority": 96,
+        "authority": 94,
         "depth": 70,
-        "heat": 75,
+        "heat": 80,
         "freshness": 61,
-        "relevance": 85
+        "relevance": 88
       }
     },
     {
@@ -7009,7 +7009,7 @@
         "authority": 95,
         "depth": 80,
         "heat": 70,
-        "freshness": 60,
+        "freshness": 58,
         "relevance": 90
       }
     },
@@ -7048,86 +7048,47 @@
         "authority": 94,
         "depth": 75,
         "heat": 80,
-        "freshness": 58,
+        "freshness": 56,
         "relevance": 92
       }
     },
     {
-      "id": "f5fb370ea1e0dc00",
-      "sourceId": "noema-magazine",
-      "sourceName": "Noema Magazine",
-      "author": "James O'Sullivan",
-      "section": "article",
-      "domain": "哲学思辨",
-      "lang": "en",
-      "title": "Intellectual Debt After Generative AI",
-      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
-      "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fm=pjpg&ixlib=php-3.3.1&s=0bcf4a8a5ed637a6e74b3d1135f16499",
-      "metrics": {
-        "views": null,
-        "likes": null,
-        "comments": null
-      },
-      "publishedAt": "2026-12-03T14:19:30.000Z",
-      "excerpt": "In March 1992, Ward Cunningham, an American programmer famous for inventing the first wiki, wrote a report for his boss. Recognizing that…",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "生成式AI后的知识债务",
-        "summaryZh": "借鉴技术债务概念，提出生成式AI带来的“知识债务”：我们欠下的是理解，若不及时偿还，将累积成系统性认知风险。",
-        "domain": "哲学思辨",
-        "relevance": 92,
-        "depth": 88,
-        "heat": 75,
-        "model": "deepseek-chat",
-        "processedAt": "2026-12-04T00:49:34.301Z"
-      },
-      "score": 81,
-      "scoreBreakdown": {
-        "engagement": null,
-        "authority": 93,
-        "depth": 88,
-        "heat": 75,
-        "freshness": 49,
-        "relevance": 92
-      }
-    },
-    {
-      "id": "1d38760da9ce5c65",
-      "sourceId": "interconnects",
-      "sourceName": "Interconnects",
-      "author": "Nathan Lambert",
-      "section": "blog",
+      "id": "87cd915cd47972c4",
+      "sourceId": "dwarkesh-youtube",
+      "sourceName": "Dwarkesh Patel",
+      "author": "Dwarkesh Patel https://www.youtube.com/channel/UCXl4i9dYBrFOabk0xGmbkRA",
+      "section": "video",
       "domain": "前沿趋势",
       "lang": "en",
-      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
-      "link": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
-      "image": "",
+      "title": "Say the US Wins the AI Race. Then What?",
+      "link": "https://www.youtube.com/shorts/ESTdF_XFAYM",
+      "image": "https://i.ytimg.com/vi/ESTdF_XFAYM/hqdefault.jpg",
       "metrics": {
-        "views": null,
-        "likes": null,
+        "views": 19999,
+        "likes": 588,
         "comments": null
       },
-      "publishedAt": "2026-12-02T19:56:47.000Z",
-      "excerpt": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects. We're doing quick reactions on debates on the most…",
+      "publishedAt": "2026-12-04T19:26:00.000Z",
+      "excerpt": "",
       "ai": {
         "isRelevant": true,
-        "titleZh": "播客#21：亚马逊Ergo开源模型、中美差距、地缘政治升级与2027年RSI预测",
-        "summaryZh": "讨论亚马逊Ergo开源模型、中美开放权重差距、数据公司对华销售、前沿评估与递归自我改进限制，并预测2027年RSI。",
+        "titleZh": "假设美国赢得AI竞赛，然后呢？",
+        "summaryZh": "探讨美国在AI竞赛中胜出后的全球格局与战略后果，涉及地缘政治与技术霸权。",
         "domain": "前沿趋势",
-        "relevance": 95,
-        "depth": 82,
-        "heat": 88,
+        "relevance": 90,
+        "depth": 80,
+        "heat": 85,
         "model": "deepseek-chat",
-        "processedAt": "2026-12-02T21:14:21.083Z"
+        "processedAt": "2026-12-05T07:16:10.889Z"
       },
       "score": 81,
       "scoreBreakdown": {
-        "engagement": null,
-        "authority": 92,
-        "depth": 82,
-        "heat": 88,
-        "freshness": 48,
-        "relevance": 95
+        "engagement": 84,
+        "authority": 96,
+        "depth": 80,
+        "heat": 85,
+        "freshness": 50,
+        "relevance": 90
       }
     },
     {
@@ -7165,7 +7126,7 @@
         "authority": 90,
         "depth": 85,
         "heat": 78,
-        "freshness": 46,
+        "freshness": 45,
         "relevance": 92
       }
     },
@@ -7204,7 +7165,7 @@
         "authority": 94,
         "depth": 88,
         "heat": 80,
-        "freshness": 46,
+        "freshness": 45,
         "relevance": 92
       }
     },
@@ -7243,84 +7204,8 @@
         "authority": 93,
         "depth": 85,
         "heat": 90,
-        "freshness": 45,
+        "freshness": 44,
         "relevance": 95
-      }
-    },
-    {
-      "id": "69165d4396b31400",
-      "sourceId": "dwarkesh-youtube",
-      "sourceName": "Dwarkesh Patel",
-      "author": "Dwarkesh Patel https://www.youtube.com/channel/UCXl4i9dYBrFOabk0xGmbkRA",
-      "section": "video",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "Could AI solve the Riemann hypothesis this way? - Grant Sanderson",
-      "link": "https://www.youtube.com/shorts/WNHac8LYzKQ",
-      "image": "https://i.ytimg.com/vi/WNHac8LYzKQ/hqdefault.jpg",
-      "metrics": {
-        "views": 35510,
-        "likes": 469,
-        "comments": null
-      },
-      "publishedAt": "2026-11-26T23:00:27.000Z",
-      "excerpt": "",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "AI 能这样解决黎曼猜想吗？——格兰特·桑德森",
-        "summaryZh": "探讨 AI 是否可能通过新路径攻克黎曼猜想，涉及 AI 在纯数学中的创造性潜力与智能本质的哲学思考。",
-        "relevance": 90,
-        "depth": 85,
-        "heat": 78,
-        "model": "deepseek-chat",
-        "processedAt": "2026-11-28T11:40:34.224Z"
-      },
-      "score": 81,
-      "scoreBreakdown": {
-        "engagement": 86,
-        "authority": 96,
-        "depth": 85,
-        "heat": 78,
-        "freshness": 40,
-        "relevance": 90
-      }
-    },
-    {
-      "id": "9ff2c71620d452a9",
-      "sourceId": "dwarkesh-youtube",
-      "sourceName": "Dwarkesh Patel",
-      "author": "Dwarkesh Patel https://www.youtube.com/channel/UCXl4i9dYBrFOabk0xGmbkRA",
-      "section": "video",
-      "domain": "前沿趋势",
-      "lang": "en",
-      "title": "AI Hacking Its Own Lab Isn't Science Fiction Anymore - Paul Christiano",
-      "link": "https://www.youtube.com/shorts/Ws4dO4_VsRc",
-      "image": "https://i.ytimg.com/vi/Ws4dO4_VsRc/hqdefault.jpg",
-      "metrics": {
-        "views": 25375,
-        "likes": 666,
-        "comments": null
-      },
-      "publishedAt": "2026-11-25T18:50:43.000Z",
-      "excerpt": "",
-      "ai": {
-        "isRelevant": true,
-        "titleZh": "AI入侵自家实验室已非科幻——Paul Christiano访谈",
-        "summaryZh": "Paul Christiano讨论AI自主攻击实验室的风险，强调AI安全与能力失控的紧迫性，警示现实威胁已超越科幻想象。",
-        "relevance": 90,
-        "depth": 85,
-        "heat": 80,
-        "model": "deepseek-chat",
-        "processedAt": "2026-11-28T11:40:40.151Z"
-      },
-      "score": 81,
-      "scoreBreakdown": {
-        "engagement": 86,
-        "authority": 96,
-        "depth": 85,
-        "heat": 80,
-        "freshness": 39,
-        "relevance": 90
       }
     },
     {
@@ -7413,8 +7298,8 @@
       "link": "https://www.youtube.com/watch?v=FGCP2F_7rQk",
       "image": "https://i.ytimg.com/vi/FGCP2F_7rQk/hqdefault.jpg",
       "metrics": {
-        "views": 2536432,
-        "likes": 38909,
+        "views": 2547068,
+        "likes": 38964,
         "comments": null
       },
       "publishedAt": "2026-10-13T21:26:16.000Z",
@@ -7442,8 +7327,8 @@
       "link": "https://www.youtube.com/watch?v=NYFGCESmikA",
       "image": "https://i.ytimg.com/vi/NYFGCESmikA/hqdefault.jpg",
       "metrics": {
-        "views": 2486872,
-        "likes": 21264,
+        "views": 2488904,
+        "likes": 21277,
         "comments": null
       },
       "publishedAt": "2026-08-26T21:44:41.000Z",
@@ -7471,7 +7356,7 @@
       "link": "https://www.youtube.com/watch?v=R6fZR_9kmIw",
       "image": "https://i.ytimg.com/vi/R6fZR_9kmIw/hqdefault.jpg",
       "metrics": {
-        "views": 166660,
+        "views": 166738,
         "likes": 2911,
         "comments": null
       },
@@ -7485,6 +7370,123 @@
         "depth": 86,
         "heat": 59,
         "freshness": 35,
+        "relevance": 82
+      }
+    },
+    {
+      "id": "0d3c6e2617703a7c",
+      "sourceId": "mlst-youtube",
+      "sourceName": "Machine Learning Street Talk",
+      "author": "Machine Learning Street Talk https://www.youtube.com/channel/UCMLtBahI5DMrt0NPvDSoIRQ",
+      "section": "video",
+      "domain": "哲学思辨",
+      "lang": "en",
+      "title": "Can two learners chase each other forever? — Jeffrey Seely",
+      "link": "https://www.youtube.com/shorts/1THNTrZ7KyA",
+      "image": "https://i.ytimg.com/vi/1THNTrZ7KyA/hqdefault.jpg",
+      "metrics": {
+        "views": 4908,
+        "likes": 85,
+        "comments": null
+      },
+      "publishedAt": "2026-12-22T06:20:02.000Z",
+      "excerpt": "If you’re both walking downhill, how can you end up going round in circles? Jeffrey Seely on what can happen when two learners each have…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "两个学习器能永远互相追逐吗？——预测编码与对抗动态",
+        "summaryZh": "Jeffrey Seely 探讨两个各自定义“下坡方向”的学习器如何陷入循环追逐，借 GAN 与预测编码揭示多智能体学习动态的深层不稳定性。",
+        "domain": "哲学思辨",
+        "relevance": 84,
+        "depth": 88,
+        "heat": 65,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-27T05:20:56.654Z"
+      },
+      "score": 80,
+      "scoreBreakdown": {
+        "engagement": 73,
+        "authority": 88,
+        "depth": 88,
+        "heat": 65,
+        "freshness": 86,
+        "relevance": 84
+      }
+    },
+    {
+      "id": "8b63f6c13159ef7b",
+      "sourceId": "interconnects",
+      "sourceName": "Interconnects",
+      "author": "Nathan Lambert",
+      "section": "blog",
+      "domain": "前沿趋势",
+      "lang": "en",
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "link": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "image": "https://substackcdn.com/image/fetch/$s_!JuP8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62d27714-28aa-4685-899e-65a5daf8e439_3240x1634.png",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-12-15T12:02:51.000Z",
+      "excerpt": "This is part of my new series researching the open model economy & ecosystem. More writing in the series is here (paywalled) and the data…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "Hugging Face 下载量还能作为成功指标吗？",
+        "summaryZh": "Hugging Face 下载量因工具调整和本地模型激增而失真，需重新校准开源模型生态的采用度衡量方式。",
+        "domain": "前沿趋势",
+        "relevance": 85,
+        "depth": 75,
+        "heat": 68,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-15T19:17:32.848Z"
+      },
+      "score": 80,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 92,
+        "depth": 75,
+        "heat": 68,
+        "freshness": 69,
+        "relevance": 85
+      }
+    },
+    {
+      "id": "a7e5507d8aed1f02",
+      "sourceId": "chinatalk",
+      "sourceName": "ChinaTalk",
+      "author": "Jordan Schneider",
+      "section": "article",
+      "domain": "哲学思辨",
+      "lang": "en",
+      "title": "The Maginot Trap of Nuclear AI",
+      "link": "https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai",
+      "image": "https://substackcdn.com/image/fetch/$s_!OLbU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe53d467e-c865-4cad-8257-e94c39c758a2_1489x2048.png",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "comments": null
+      },
+      "publishedAt": "2026-12-13T11:48:28.000Z",
+      "excerpt": "This essay is one of the winners of our Hot Nuke Summer contest! Joseph A. Getto is a recent graduate of the Heller School at Brandeis. He…",
+      "ai": {
+        "isRelevant": true,
+        "titleZh": "核AI的马奇诺陷阱",
+        "summaryZh": "以二战法国马奇诺防线为喻，警示在核指挥控制中过度依赖AI可能重蹈静态防御的覆辙，忽视技术变革带来的战略风险。",
+        "domain": "哲学思辨",
+        "relevance": 82,
+        "depth": 88,
+        "heat": 70,
+        "model": "deepseek-chat",
+        "processedAt": "2026-12-15T19:17:42.039Z"
+      },
+      "score": 80,
+      "scoreBreakdown": {
+        "engagement": null,
+        "authority": 87,
+        "depth": 88,
+        "heat": 70,
+        "freshness": 65,
         "relevance": 82
       }
     }
